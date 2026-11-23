@@ -2,7 +2,7 @@
 
 The site of Toriinthecat: one site for every program the trade name has published, publishes and
 will publish. The trade name, the software list, and one section per program. Japanese at `/`,
-English at `/en/`. Plain HTML and one CSS file. A script is allowed (decision 2026-11-06); today only the enlarged screenshots use one (Esc closes them).
+English at `/en/`. Plain HTML and one CSS file. A script is allowed (decision 2026-11-06); today two small inline scripts: Esc closes an enlarged screenshot, and the copy buttons of the install commands (both written by `tools/build.mjs`; the pages work without them).
 
 - Pages: `src/pages/` (one file per page; the first line is a comment with its settings, see `tools/build.mjs`).
 - The software list: `src/software.json` (see below).
