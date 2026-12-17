@@ -2,10 +2,43 @@
   "_comment": "The one list of software on the site. Newest first. The top page, /software/ and each program's side menu are built from it. See README.md, 'Adding a program'.",
   "software": [
     {
+      "id": "piyoleap",
+      "icon": "/assets/icons/piyoleap.png",
+      "name": "piyoleap",
+      "featured": true,
+      "status": "coming",
+      "platforms": {
+        "ja": "モバイルアプリ（Android）",
+        "en": "Mobile app (Android)"
+      },
+      "tagline": {
+        "ja": "学んだ規則で、文鳥の巣が動く。1 回 5 分、見て分かるプログラミング学習アプリ。最初の言語は Rust、教材は最新の安定版に対応。",
+        "en": "Learn to code in Japanese, and move a bird's nest. Five minutes at a time, starting with the latest Rust."
+      },
+      "summary": {
+        "ja": "学んだ規則で、文鳥の巣が動く。1 回 5 分、見て分かるプログラミング学習アプリ。最初の言語は Rust、教材は最新の安定版に対応。",
+        "en": "Learn to code in Japanese, and move a bird's nest. Five minutes at a time, starting with the latest Rust."
+      },
+      "links": [
+        [
+          "index",
+          "概要",
+          "Overview"
+        ]
+      ],
+      "menu": [
+        [
+          "index",
+          "概要",
+          "Overview"
+        ]
+      ]
+    },
+    {
       "id": "vault-zip",
       "icon": "/assets/icons/vault-zip.png",
       "name": "Vault-ZIP",
-      "featured": true,
+      "featured": false,
       "status": "available",
       "platforms": {
         "ja": [

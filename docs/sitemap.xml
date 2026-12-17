@@ -31,6 +31,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toriinthecat.com/let-rust-coding-rpg/"/>
   </url>
   <url>
+    <loc>https://toriinthecat.com/en/piyoleap/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://toriinthecat.com/piyoleap/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toriinthecat.com/en/piyoleap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toriinthecat.com/piyoleap/"/>
+  </url>
+  <url>
     <loc>https://toriinthecat.com/en/security.html</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://toriinthecat.com/security.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toriinthecat.com/en/security.html"/>
@@ -119,6 +125,12 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://toriinthecat.com/let-rust-coding-rpg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://toriinthecat.com/en/let-rust-coding-rpg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://toriinthecat.com/let-rust-coding-rpg/"/>
+  </url>
+  <url>
+    <loc>https://toriinthecat.com/piyoleap/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://toriinthecat.com/piyoleap/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toriinthecat.com/en/piyoleap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toriinthecat.com/piyoleap/"/>
   </url>
   <url>
     <loc>https://toriinthecat.com/privacy-policy.html</loc>
