@@ -115,6 +115,13 @@ table.compare td.yes { background: var(--accent-soft); font-weight: 600; }
 table.compare td.no { color: var(--muted); }
 table.compare th.group { background: var(--bg); text-align: left; font-size: 0.85rem; color: var(--muted); }
 table.compare thead th:nth-child(2) { color: var(--accent); }
+@media (max-width: 720px) {
+  table.compare, table.compare tbody, table.compare tr, table.compare th, table.compare td { display: block; width: auto; }
+  table.compare thead { position: absolute; left: -9999px; }
+  table.compare tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  table.compare th, table.compare td { border-bottom: 0; padding: 4px 10px; }
+  table.compare td::before { content: attr(data-label); display: block; font-size: 0.8rem; font-weight: 400; color: var(--muted); }
+}
 
 /* "Does this sound familiar?" and the maker's note */
 .worries { list-style: none; padding: 0; display: grid; gap: 8px; }

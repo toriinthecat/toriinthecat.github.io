@@ -9,34 +9,34 @@
   </thead>
   <tbody>
     <tr><th colspan="4" class="group">Encryption and passwords</th></tr>
-    <tr><th>Make a password-protected ZIP</th><td class="yes">AES-256 only</td><td class="no">Cannot</td><td>Most can; some default to the old ZipCrypto method</td></tr>
-    <tr><th>Keep a record of passwords</th><td class="yes">Recorded automatically in an encrypted ledger</td><td class="no">No</td><td>Mostly no (you keep track)</td></tr>
-    <tr><th>Open a ZIP you made</th><td class="yes">With the ledger's password, no typing</td><td>Type it each time</td><td>Type it each time</td></tr>
-    <tr><th>Showing a password</th><td class="yes">Only after an identity check; can be kept off screen sharing</td><td>—</td><td>Varies</td></tr>
-    <tr><th>Passwords on the command line</th><td class="yes">Standard input only (not in logs or process lists)</td><td>—</td><td>Often passed as an argument</td></tr>
+    <tr><th>Make a password-protected ZIP</th><td data-label="Vault-ZIP" class="yes">AES-256 only</td><td data-label="Windows built-in ZIP" class="no">Cannot</td><td data-label="Typical compression tools">Most can; some default to the old ZipCrypto method</td></tr>
+    <tr><th>Keep a record of passwords</th><td data-label="Vault-ZIP" class="yes">Recorded automatically in an encrypted ledger</td><td data-label="Windows built-in ZIP" class="no">No</td><td data-label="Typical compression tools">Mostly no (you keep track)</td></tr>
+    <tr><th>Open a ZIP you made</th><td data-label="Vault-ZIP" class="yes">With the ledger's password, no typing</td><td data-label="Windows built-in ZIP">Type it each time</td><td data-label="Typical compression tools">Type it each time</td></tr>
+    <tr><th>Showing a password</th><td data-label="Vault-ZIP" class="yes">Only after an identity check; can be kept off screen sharing</td><td data-label="Windows built-in ZIP">—</td><td data-label="Typical compression tools">Varies</td></tr>
+    <tr><th>Passwords on the command line</th><td data-label="Vault-ZIP" class="yes">Standard input only (not in logs or process lists)</td><td data-label="Windows built-in ZIP">—</td><td data-label="Typical compression tools">Often passed as an argument</td></tr>
 
     <tr><th colspan="4" class="group">Creating</th></tr>
-    <tr><th>Check after writing</th><td class="yes">Every file read back (on by default)</td><td class="no">No</td><td>Many have a manual test</td></tr>
-    <tr><th>Existing files</th><td class="yes">Never overwritten (" (2)" added)</td><td>Asks, then replaces</td><td>Varies</td></tr>
+    <tr><th>Check after writing</th><td data-label="Vault-ZIP" class="yes">Every file read back (on by default)</td><td data-label="Windows built-in ZIP" class="no">No</td><td data-label="Typical compression tools">Many have a manual test</td></tr>
+    <tr><th>Existing files</th><td data-label="Vault-ZIP" class="yes">Never overwritten (" (2)" added)</td><td data-label="Windows built-in ZIP">Asks, then replaces</td><td data-label="Typical compression tools">Varies</td></tr>
 
     <tr><th colspan="4" class="group">Extracting</th></tr>
-    <tr><th>Recognizing the format</th><td class="yes">By content</td><td>ZIP; recent Windows 11 also 7z, RAR, tar (by extension)</td><td>Mostly by extension and content</td></tr>
-    <tr><th>Names that write outside the folder</th><td class="yes">Stopped before writing</td><td>(not tested)</td><td>Most guard against it; versions differ</td></tr>
-    <tr><th>Invisible characters disguising an extension</th><td class="yes">Replaced and reported</td><td>Kept as they are</td><td>Varies</td></tr>
-    <tr><th>ZIP bombs</th><td class="yes">Stopped by counting what is written</td><td>(not tested)</td><td>Varies</td></tr>
-    <tr><th>Old Japanese (Shift_JIS) names</th><td class="yes">Recognized automatically</td><td>Read on Japanese Windows</td><td>Most Japanese tools handle them</td></tr>
-    <tr><th>macOS extra files (__MACOSX)</th><td class="yes">Left out (can be changed)</td><td>Extracted as they are</td><td>Varies</td></tr>
+    <tr><th>Recognizing the format</th><td data-label="Vault-ZIP" class="yes">By content</td><td data-label="Windows built-in ZIP">ZIP; recent Windows 11 also 7z, RAR, tar (by extension)</td><td data-label="Typical compression tools">Mostly by extension and content</td></tr>
+    <tr><th>Names that write outside the folder</th><td data-label="Vault-ZIP" class="yes">Stopped before writing</td><td data-label="Windows built-in ZIP">(not tested)</td><td data-label="Typical compression tools">Most guard against it; versions differ</td></tr>
+    <tr><th>Invisible characters disguising an extension</th><td data-label="Vault-ZIP" class="yes">Replaced and reported</td><td data-label="Windows built-in ZIP">Kept as they are</td><td data-label="Typical compression tools">Varies</td></tr>
+    <tr><th>ZIP bombs</th><td data-label="Vault-ZIP" class="yes">Stopped by counting what is written</td><td data-label="Windows built-in ZIP">(not tested)</td><td data-label="Typical compression tools">Varies</td></tr>
+    <tr><th>Old Japanese (Shift_JIS) names</th><td data-label="Vault-ZIP" class="yes">Recognized automatically</td><td data-label="Windows built-in ZIP">Read on Japanese Windows</td><td data-label="Typical compression tools">Most Japanese tools handle them</td></tr>
+    <tr><th>macOS extra files (__MACOSX)</th><td data-label="Vault-ZIP" class="yes">Left out (can be changed)</td><td data-label="Windows built-in ZIP">Extracted as they are</td><td data-label="Typical compression tools">Varies</td></tr>
 
     <tr><th colspan="4" class="group">Build and network</th></tr>
-    <tr><th>Main language</th><td class="yes">Rust (some components in C/C++)</td><td>—</td><td>Mostly C or C++</td></tr>
-    <tr><th>Automatic connections (update checks, usage reports)</th><td class="yes">None</td><td>Updated as part of Windows</td><td>Many check for updates automatically</td></tr>
-    <tr><th>Ads and tracking</th><td class="yes">None</td><td>—</td><td>Depends on the tool (some free editions show ads)</td></tr>
-    <tr><th>Published fuzzing results</th><td class="yes">Yes</td><td>—</td><td>Varies</td></tr>
-    <tr><th>Component list (SBOM)</th><td class="yes">Included</td><td>—</td><td>Still rare</td></tr>
+    <tr><th>Main language</th><td data-label="Vault-ZIP" class="yes">Rust (some components in C/C++)</td><td data-label="Windows built-in ZIP">—</td><td data-label="Typical compression tools">Mostly C or C++</td></tr>
+    <tr><th>Automatic connections (update checks, usage reports)</th><td data-label="Vault-ZIP" class="yes">None</td><td data-label="Windows built-in ZIP">Updated as part of Windows</td><td data-label="Typical compression tools">Many check for updates automatically</td></tr>
+    <tr><th>Ads and tracking</th><td data-label="Vault-ZIP" class="yes">None</td><td data-label="Windows built-in ZIP">—</td><td data-label="Typical compression tools">Depends on the tool (some free editions show ads)</td></tr>
+    <tr><th>Published fuzzing results</th><td data-label="Vault-ZIP" class="yes">Yes</td><td data-label="Windows built-in ZIP">—</td><td data-label="Typical compression tools">Varies</td></tr>
+    <tr><th>Component list (SBOM)</th><td data-label="Vault-ZIP" class="yes">Included</td><td data-label="Windows built-in ZIP">—</td><td data-label="Typical compression tools">Still rare</td></tr>
 
     <tr><th colspan="4" class="group">In organizations</th></tr>
-    <tr><th>Administrator rules</th><td class="yes">No ZIP without a password, checks always on, and more; Group Policy, Intune</td><td>—</td><td>Varies</td></tr>
-    <tr><th>Price</th><td>Free for individuals and education; organizations 1,000 yen per PC (one-off)</td><td>Part of Windows</td><td>Free to paid</td></tr>
+    <tr><th>Administrator rules</th><td data-label="Vault-ZIP" class="yes">No ZIP without a password, checks always on, and more; Group Policy, Intune</td><td data-label="Windows built-in ZIP">—</td><td data-label="Typical compression tools">Varies</td></tr>
+    <tr><th>Price</th><td data-label="Vault-ZIP">Free for individuals and education; organizations 1,000 yen per PC (one-off)</td><td data-label="Windows built-in ZIP">Part of Windows</td><td data-label="Typical compression tools">Free to paid</td></tr>
   </tbody>
 </table>
 </div>
