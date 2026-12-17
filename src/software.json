@@ -6,7 +6,7 @@
       "icon": "/assets/icons/piyoleap.png",
       "name": "piyoleap",
       "featured": true,
-      "status": "coming",
+      "status": "available",
       "platforms": {
         "ja": "モバイルアプリ（Android）",
         "en": "Mobile app (Android)"
@@ -24,6 +24,13 @@
           "index",
           "概要",
           "Overview"
+        ]
+      ],
+      "stores": [
+        [
+          "Google Play",
+          "Google Play",
+          "https://play.google.com/store/apps/details?id=com.letrust.app"
         ]
       ],
       "menu": [
@@ -173,10 +180,10 @@
       "icon": "/assets/icons/let-rust.png",
       "name": "let Rust CODING RPG",
       "featured": false,
-      "status": "available",
+      "status": "ended",
       "platforms": {
-        "ja": "モバイルアプリ（Android ・ iOS は準備中）",
-        "en": "Mobile app (Android · iOS coming)"
+        "ja": "モバイルアプリ（Android）",
+        "en": "Mobile app (Android)"
       },
       "tagline": {
         "ja": "Rust / Go プログラミングを、RPG形式のバトルや章立て学習、フラッシュカードで学べる教育アプリ。",
@@ -191,13 +198,6 @@
           "index",
           "概要",
           "Overview"
-        ]
-      ],
-      "stores": [
-        [
-          "Google Play",
-          "Google Play",
-          "https://play.google.com/store/apps/details?id=com.letrust.app"
         ]
       ],
       "menu": [
