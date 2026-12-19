@@ -38,6 +38,19 @@
 <h1>Release notes</h1>
 <p class="lead">Newest first.</p>
 
+<h2>0.4.0 <small class="updated">December 20, 2026</small></h2>
+<ul>
+  <li><b>When extracting fails, Vault-ZIP now says why and what to do next</b>, such as "another app is using the file" or "no permission to write here", and shows the destination. If some files were already extracted, it says how many. The small panel on Windows and Linux has a "Try again" button.</li>
+  <li>Fixed extraction failing when another app, such as antivirus software, held a file for a moment. Vault-ZIP now waits briefly and goes on.</li>
+  <li>Fixed files going to the folder from the settings instead of the one you chose when extraction was retried, for example after entering the password again.</li>
+  <li>Fixed jobs requested right after the start that sometimes did not begin, and one failed request keeping the others from starting.</li>
+  <li>After extracting directly into a folder, the result shows what really happened, such as how many files were saved with "(2)" added.</li>
+  <li>ZIP files that grow to an extreme size are now also stopped by the ratio of the whole ZIP.</li>
+  <li>Windows: if the right-click menu could not be updated during installation, the installer says so and tells you how to fix it.</li>
+  <li>Command line: <code>--purge</code> with several PDFs now exits with 4 when an original could not be moved to the Recycle Bin. <code>policy</code> also lists administrator settings it could not read under <code>ignored</code>.</li>
+  <li>The ledger's format is the same as in 0.3.1. 0.3.1 for Windows and Linux is no longer offered.</li>
+</ul>
+
 <h2>0.3.1 <small class="updated">December 19, 2026</small></h2>
 <ul>
   <li>Android: long compress and extract jobs are reworked so that Android is less likely to say the app isn't responding.</li>

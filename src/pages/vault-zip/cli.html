@@ -24,7 +24,8 @@ vault-zip-cli status --json                               # 台帳と備え（�
 <p>ほかに、鍵ごとバックアップ（<code>backup</code>）、台帳の鍵の控え（<code>key-copy</code>）、台帳の自動コピーからの復元（<code>auto-copy</code>）、設定（<code>settings</code>）、ライセンス（<code>license</code>）、管理者のポリシー（<code>policy</code>）のコマンドがあります。<code>vault-zip-cli --help</code> で一覧を見られます。</p>
 
 <h2>パスワードを自分で決めるとき</h2>
-<pre><code>echo 自分で決めたパスワード| vault-zip-cli compress -i memo.txt --pass-stdin --json</code></pre>
+<pre><code>vault-zip-cli compress -i memo.txt --pass-stdin --json</code></pre>
+<p>実行してから、パスワードを打って Enter を押します（案内は出ず、打った文字は画面に見えます）。<code>echo</code> で渡すとコマンドの履歴に残り、ほかのプログラムからも読めることがあるので、使わないでください。</p>
 <p>パスワードは 1〜128 文字の英数字と記号（ASCII）です。作ったパスワードを画面に出す <code>--print-password</code> は、実行の記録に残るので、自動処理では使わないでください。</p>
 
 <h2>元のファイルをごみ箱へ（<code>--purge</code>）</h2>

@@ -24,7 +24,8 @@ vault-zip-cli status --json                              # state of the ledger a
 <p>There are also commands for the backup with key (<code>backup</code>), the ledger key copy (<code>key-copy</code>), restoring from automatic ledger copies (<code>auto-copy</code>), settings (<code>settings</code>), licenses (<code>license</code>) and administrator policies (<code>policy</code>). <code>vault-zip-cli --help</code> lists them all.</p>
 
 <h2>Choosing the password yourself</h2>
-<pre><code>echo your-password| vault-zip-cli compress -i memo.txt --pass-stdin --json</code></pre>
+<pre><code>vault-zip-cli compress -i memo.txt --pass-stdin --json</code></pre>
+<p>Run it, then type the password and press Enter (there is no prompt, and what you type is visible). Do not pass it with <code>echo</code>: it would stay in the command history, and other programs may be able to read it.</p>
 <p>A password is 1–128 printable ASCII characters. <code>--print-password</code> shows a generated password on screen; keep it out of automated flows, because it would end up in run logs.</p>
 
 <h2>Moving the originals to the Recycle Bin (<code>--purge</code>)</h2>
