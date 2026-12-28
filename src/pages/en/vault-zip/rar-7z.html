@@ -1,0 +1,40 @@
+<!-- {"title": "How to open RAR and 7z files on Windows and Android", "bare": true, "description": "Recent Windows 11 opens RAR and 7z files on its own. For password-protected ones, or on Android, Vault-ZIP can extract them. The steps, and what to do when a file does not open.", "nav": "software", "section": "vault-zip", "page": "guide", "crumb": "How to open RAR and 7z files"} -->
+<h1>How to open RAR and 7z files</h1>
+<div class="answer">
+  <p><b>Recent Windows 11 (24H2 or later) opens RAR and 7z files without a password on its own.</b> Double-click the file and take out what is inside (<a href="https://support.microsoft.com/help/14200" rel="noopener">Microsoft Support</a>).</p>
+  <p>Password-protected RAR and 7z files are not supported there. Vault-ZIP opens them on Windows, Linux and Android.</p>
+</div>
+
+<h2>On Windows</h2>
+<ol>
+  <li><a href="/en/vault-zip/download.html">Install Vault-ZIP</a> (free for individuals).</li>
+  <li>Right-click the RAR or 7z file and choose "Extract to folder with same name". A folder with that name is made and the contents go into it. If there is only one item inside, it is taken out without a folder.</li>
+  <li>If the file has a password, you are asked for it. You can keep the password you typed in the ledger.</li>
+</ol>
+<figure class="shot"><img src="/assets/vault-zip/en/main.webp" alt="The main window of Vault-ZIP, with &quot;Extract a file&quot; on the right" loading="lazy"><figcaption>Dropping a file onto the "Extract" side of the window works too</figcaption></figure>
+
+<h2>On a phone (Android)</h2>
+<ol>
+  <li>Install Vault-ZIP from <a href="https://play.google.com/store/apps/details?id=com.vaultzip.app" rel="noopener">Google Play</a>.</li>
+  <li>Tap "Extract a file" and pick the RAR or 7z file. For a file in an email or a chat, tap "Share" and choose "Extract with Vault-ZIP".</li>
+</ol>
+
+<h2>When it does not open</h2>
+<table>
+  <thead><tr><th>What you see</th><th>Why, and what you can do</th></tr></thead>
+  <tbody>
+    <tr><td>Several files with numbers, such as ".part1.rar" or ".7z.001"</td><td>One archive was split into parts. <b>Vault-ZIP does not support these.</b> Use a tool that does, such as 7-Zip</td></tr>
+    <tr><td>The extension is wrong or missing</td><td>Vault-ZIP goes by the content, not the name, so it opens as it is. You can also just find out what the file is</td></tr>
+    <tr><td>It stops and says the file is damaged</td><td>The download may have been cut short. Get the file again</td></tr>
+    <tr><td>LZH or ISO files</td><td>Not opened with the initial settings. On Windows you can set up a tool such as 7-Zip in Vault-ZIP's settings to open them</td></tr>
+  </tbody>
+</table>
+
+<h2>Supported formats</h2>
+<p>ZIP, RAR (1.5 to 7, RAR5), 7z, tar, tar.gz, tar.bz2, tar.xz, tar.zst, gz, bz2, xz, zst, CAB and MSI. RAR and 7z can only be opened; the one format Vault-ZIP creates is ZIP.</p>
+
+<h2>See also</h2>
+<ul>
+  <li><a href="/en/vault-zip/mojibake.html">When file names are garbled after unzipping</a></li>
+  <li><a href="/en/vault-zip/robust.html">How Vault-ZIP is prepared for files you receive</a></li>
+</ul>

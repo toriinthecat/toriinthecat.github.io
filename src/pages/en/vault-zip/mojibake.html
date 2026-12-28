@@ -1,0 +1,37 @@
+<!-- {"title": "Garbled file names after unzipping: how to fix them", "bare": true, "description": "File names from a ZIP turn into nonsense when the tool reads them in the wrong character encoding. Extract the original ZIP again and they come out right. How to tell the cause, and the steps.", "nav": "software", "section": "vault-zip", "page": "guide", "crumb": "Garbled file names"} -->
+<h1>When file names are garbled after unzipping</h1>
+<div class="answer">
+  <p><b>If you still have the original ZIP, extracting it again fixes the names.</b> There is no need to retype them one by one.</p>
+  <p>Names turn into nonsense when the tool that extracted them mistook their character encoding (the way letters are written as data). Vault-ZIP recognizes the encoding and brings back the original names. The contents of the files are not damaged, even when the names are.</p>
+</div>
+
+<h2>How to fix them</h2>
+<ol>
+  <li>Leave the folder with the garbled names as it is.</li>
+  <li>Install <a href="/en/vault-zip/download.html">Vault-ZIP</a>, right-click the original ZIP and choose "Extract to folder with same name". If that folder already exists, a new one with " (2)" is made.</li>
+  <li>Check that the names are right, then clear away the garbled folder.</li>
+</ol>
+
+<h2>What the garbling tells you</h2>
+<p>Take a Japanese file named "見積書.pdf" (a quotation).</p>
+<table>
+  <thead><tr><th>What you see</th><th>Cause</th></tr></thead>
+  <tbody>
+    <tr><td><code>î⌐É╧Åæ.pdf</code></td><td>A name in the old Japanese encoding (Shift_JIS) was read as Western text. This happens when a ZIP made by an older Japanese Windows tool is opened on a system that is not Japanese</td></tr>
+    <tr><td><code>隕狗ｩ肴嶌.pdf</code></td><td>A name in the newer encoding (UTF-8) was read as Shift_JIS. This happens when a ZIP made on a Mac or by a newer tool is opened with an older Japanese one</td></tr>
+    <tr><td>Accents or marks sit apart from their letters</td><td>A Mac may write a letter and its mark as two characters. The name looks the same, but a search may not find it</td></tr>
+  </tbody>
+</table>
+<p>Vault-ZIP handles all three automatically. We made a test ZIP for each with Japanese names and checked that the right names come out (December 2026, Windows version). Other old encodings, such as those for Chinese or Korean, are not recognized.</p>
+
+<h2>Sending a ZIP whose names stay readable</h2>
+<p>Vault-ZIP writes names in UTF-8 and marks them as UTF-8. With that mark, the tool at the other end does not mistake the encoding. We have checked that Japanese names, full-width brackets and emoji show correctly in Windows 11 File Explorer.</p>
+
+<h2>If a folder called "__MACOSX" appears</h2>
+<p>A Mac adds it for its own use. Windows has no use for it, so you can delete it. With the initial settings, Vault-ZIP leaves this folder out when extracting.</p>
+
+<h2>See also</h2>
+<ul>
+  <li><a href="/en/vault-zip/rar-7z.html">How to open RAR and 7z files</a></li>
+  <li><a href="/en/vault-zip/specs.html">How file names are handled, in detail</a></li>
+</ul>

@@ -1,0 +1,91 @@
+<!-- {"title":"Vault-ZIP のダウンロード - 圧縮・解凍ソフト（Windows・Linux・Android）","bare":true,"description":"ZIP・RAR・7z を解凍し、パスワード付き ZIP を作れる Vault-ZIP の最新版のダウンロード。Windows のインストーラー版・ポータブル版・MSI、Linux の deb・AppImage、Android 版（Google Play）と、SHA-256 の一覧。","nav":"software","section":"vault-zip","page":"download","wide":true} -->
+<section class="hero"><div class="in">
+<div class="id"><img src="/assets/icons/vault-zip.webp" alt=""><h1>Vault-ZIP をダウンロード</h1></div>
+<p>最新版 {{version}}（{{date}}）</p>
+<!-- get:vault-zip -->
+<div class="tell" data-for="windows linux android">
+<p data-for="windows"><b>ご注意：まだコード署名がないため、警告が出ることがありますが問題なく使えます。</b> <a href="#first-start">進み方と確かめ方</a></p>
+<p>{{version}} はテスト版です。大切なファイルは、元のファイルのバックアップを取ってからお試しください。問題が見つかったら、<a href="mailto:support@toriinthecat.com">メール</a>でお知らせいただけるとうれしいです。</p>
+</div>
+</div></section>
+<section class="sec alt" id="after" tabindex="-1" data-for="windows"><div class="in">
+<h2>ダウンロードしたら</h2>
+<!-- steps -->
+<p>進む前に、ダウンロード元が <code>dl.toriinthecat.com</code> であることと、ファイルの SHA-256 が<a href="#sha256">下の値</a>と同じであることをご確認ください。</p>
+</div></section>
+<section class="sec"><div class="in">
+<h2>すべての版</h2>
+<!-- files -->
+<h3 id="sha256">SHA-256</h3>
+<!-- sha256 -->
+<p class="note">ダウンロードしたファイルが壊れたり書き換えられたりしていないかは、PowerShell の <code>Get-FileHash ファイル名</code> で表示される値と、上の値が同じかで確かめられます。</p>
+<p class="note">どの配布物にも、使っている部品の一覧（SBOM、CycloneDX 形式）と各部品のライセンスの全文が入っています。</p>
+</div></section>
+<section class="sec alt"><div class="in read">
+<h2 id="first-start">はじめて起動するとき</h2>
+<p>Vault-ZIP には、まだコード署名をしていません。そのため、ダウンロードや起動のときに、<b>Windows やブラウザーの警告が出ることがあります</b>。たくさんの方に使っていただくと、この警告は出にくくなることがあります。</p>
+<ol>
+  <li>「Windows によって PC が保護されました」と出たら、「詳細情報」を押し、「実行」を押します（下の画面）。</li>
+  <li>ダウンロードしたファイルは、上の SHA-256 と同じかを確かめてから実行してください。</li>
+</ol>
+
+<figure class="shot"><img src="/assets/vault-zip/smartscreen1.webp" alt="1. はじめに出る画面。「詳細情報」を押します" loading="lazy"><figcaption>1. はじめに出る画面。「詳細情報」を押します</figcaption></figure>
+<figure class="shot"><img src="/assets/vault-zip/smartscreen2.webp" alt="2.「詳細情報」を押すと、「実行」が出ます。発行元が「不明」と出るのは、署名がないためです" loading="lazy"><figcaption>2.「詳細情報」を押すと、「実行」が出ます。発行元が「不明」と出るのは、署名がないためです</figcaption></figure>
+<p class="note">Windows 11 の「スマート アプリ コントロール」がオンの PC では、署名の無いアプリを起動できないことがあります。</p>
+
+<h2>コマンドでインストールする</h2>
+<p>「コピー」を押して、PowerShell や端末に貼り付けるだけで入れられます。スクリプトは、打ったときだけ <code>dl.toriinthecat.com</code> につながり、署名と SHA-256 を確かめてから入れます。</p>
+<div class="cmd">
+  <div class="cmd-head"><span>Windows（PowerShell。管理者は不要）</span><button type="button" class="cmd-copy" data-copy="irm https://dl.toriinthecat.com/install/install.ps1 -OutFile &quot;$env:TEMP\vz-install.ps1&quot;; powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$env:TEMP\vz-install.ps1&quot;" data-done="コピーしました">コピー</button></div>
+  <pre><code>irm https://dl.toriinthecat.com/install/install.ps1 -OutFile &quot;$env:TEMP\vz-install.ps1&quot;; powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$env:TEMP\vz-install.ps1&quot;</code></pre>
+</div>
+<div class="cmd">
+  <div class="cmd-head"><span>Linux（apt：Debian、Ubuntu、Linux Mint。sudo のパスワードを聞かれます）</span><button type="button" class="cmd-copy" data-copy="curl -fsSL https://dl.toriinthecat.com/apt/vault-zip.gpg | sudo tee /usr/share/keyrings/vault-zip.gpg &gt;/dev/null &amp;&amp; echo &quot;deb [signed-by=/usr/share/keyrings/vault-zip.gpg] https://dl.toriinthecat.com/apt stable main&quot; | sudo tee /etc/apt/sources.list.d/vault-zip.list &gt;/dev/null &amp;&amp; sudo apt update &amp;&amp; sudo apt install -y vault-zip" data-done="コピーしました">コピー</button></div>
+  <pre><code>curl -fsSL https://dl.toriinthecat.com/apt/vault-zip.gpg | sudo tee /usr/share/keyrings/vault-zip.gpg &gt;/dev/null &amp;&amp; echo &quot;deb [signed-by=/usr/share/keyrings/vault-zip.gpg] https://dl.toriinthecat.com/apt stable main&quot; | sudo tee /etc/apt/sources.list.d/vault-zip.list &gt;/dev/null &amp;&amp; sudo apt update &amp;&amp; sudo apt install -y vault-zip</code></pre>
+</div>
+<div class="cmd">
+  <div class="cmd-head"><span>Linux（ほかのディストリビューション。sudo なしで ~/.local に）</span><button type="button" class="cmd-copy" data-copy="curl -fsSL https://dl.toriinthecat.com/install/install.sh | sh -s -- --user" data-done="コピーしました">コピー</button></div>
+  <pre><code>curl -fsSL https://dl.toriinthecat.com/install/install.sh | sh -s -- --user</code></pre>
+</div>
+<details class="cmd-more">
+<summary>詳しい使い方（版の一覧、中身を確かめてから実行する方法）</summary>
+<p>スクリプトを保存して、中身を確かめてから実行することもできます。</p>
+<h3>Windows（PowerShell）</h3>
+<pre><code>iwr https://dl.toriinthecat.com/install/install.ps1 -OutFile install.ps1
+.\install.ps1            # 最新の版（自分だけ。管理者は不要）
+.\install.ps1 -List      # 版の一覧</code></pre>
+<h3>Linux（apt）</h3>
+<pre><code>curl -fsSL https://dl.toriinthecat.com/apt/vault-zip.gpg | sudo tee /usr/share/keyrings/vault-zip.gpg >/dev/null
+echo "deb [signed-by=/usr/share/keyrings/vault-zip.gpg] https://dl.toriinthecat.com/apt stable main" | sudo tee /etc/apt/sources.list.d/vault-zip.list
+sudo apt update &amp;&amp; sudo apt install vault-zip</code></pre>
+<h3>Linux（スクリプト）</h3>
+<pre><code>curl -fsSLO https://dl.toriinthecat.com/install/install.sh
+sh install.sh --user      # sudo なし。AppImage と CLI を ~/.local に
+sh install.sh --list      # 版の一覧</code></pre>
+</details>
+
+<h3>Linux の右クリックメニュー</h3>
+<p>ファイルマネージャーの右クリックに、「Vault-ZIPで圧縮」などの項目が出ます。対応しているのは、Nemo（Linux Mint の Cinnamon）、Dolphin（KDE）、Nautilus（GNOME）、Thunar（Xfce）です。Caja（MATE）には、まだ対応していません。</p>
+<ul>
+  <li>deb で入れると、Nemo と Dolphin の項目はパッケージが入れます。Thunar と Nautilus の項目は、Vault-ZIP を起動したときに、お使いの設定フォルダーへ書き込まれます。パッケージを削除しても残るので、不要になったら設定ファイルから消してください。</li>
+  <li><b>Xfce では、デスクトップ（壁紙の上のアイコン）の右クリックには出ません。</b>Xfce のデスクトップの仕様で、項目を足せないためです。Thunar のウィンドウの中でファイルを右クリックしてください。</li>
+</ul>
+
+<h2>動作環境</h2>
+<table>
+  <tbody>
+    <tr><th>OS</th><td>Windows 10 以上（64 ビット、x64）。ARM 版 Windows では確かめていません。Linux は x64 の Debian 系（Linux Mint 22 など）。</td></tr>
+    <tr><th>必要なもの</th><td>Microsoft Edge WebView2 ランタイム。Windows 11 には入っています。Windows 10 でも、多くの場合は入っています。無い PC では、インストーラーが Microsoft から取得します（このときだけ通信が生じます）。</td></tr>
+    <tr><th>ディスク</th><td>インストール後は約 55 MB です（インストーラー自体は約 15 MB）。台帳と設定は、使った分だけ増えます。</td></tr>
+  </tbody>
+</table>
+
+
+
+<h2>アンインストール</h2>
+<p>「設定」→「アプリ」→「インストールされているアプリ」から Vault-ZIP をアンインストールします。アンインストールしても、パスワードの台帳と設定は残ります（消すかどうかを選ぶ画面はありません）。入れ直せば、そのまま続けて使えます。台帳ごと消したいときは、アンインストールのあとに、台帳のフォルダ（<code>%APPDATA%\VaultZip</code>）を自分で削除してください。削除は元に戻せません。</p>
+<ul>
+  <li><b>Linux</b>：deb は <code>sudo apt remove vault-zip</code>、スクリプトで入れたときは <code>sh install.sh --uninstall</code> で削除します。どちらも台帳（<code>~/.local/share/VaultZip</code>）は残ります。</li>
+  <li><b>Android</b>：アプリをアンインストールすると、台帳も一緒に消えます（台帳は Google のバックアップや機種変更の引き継ぎに含めません）。残したいときは、先に設定の「台帳とバックアップ」→「鍵ごとバックアップ」で書き出し、デバイスの外に保存してください。</li>
+</ul>
+</div></section>

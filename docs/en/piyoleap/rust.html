@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn Rust in Japanese: from three lines to ownership</title>
+<meta name="description" content="For people starting Rust in Japanese: the first program read symbol by symbol, ownership and borrowing in a short example, free material in Japanese, and an app for your phone.">
+<link rel="canonical" href="https://toriinthecat.com/en/piyoleap/rust.html">
+<link rel="alternate" hreflang="ja" href="https://toriinthecat.com/piyoleap/rust.html">
+<link rel="alternate" hreflang="en" href="https://toriinthecat.com/en/piyoleap/rust.html">
+<link rel="alternate" hreflang="x-default" href="https://toriinthecat.com/en/piyoleap/rust.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Toriinthecat">
+<meta property="og:title" content="Learn Rust in Japanese: from three lines to ownership">
+<meta property="og:description" content="For people starting Rust in Japanese: the first program read symbol by symbol, ownership and borrowing in a short example, free material in Japanese, and an app for your phone.">
+<meta property="og:url" content="https://toriinthecat.com/en/piyoleap/rust.html">
+<meta property="og:image" content="https://toriinthecat.com/assets/share/piyoleap-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"piyoleap","item":"https://toriinthecat.com/en/piyoleap/"},{"@type":"ListItem","position":2,"name":"Rust basics","item":"https://toriinthecat.com/en/piyoleap/rust.html"}]}</script>
+<link rel="stylesheet" href="/assets/site.css?v=04ca76635e">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top product"><div class="in">
+  <a class="logo" href="/en/"><img src="/assets/icons/toriinthecat-mark.webp" alt="" width="96" height="96"><b>Tori<span>in</span>thecat</b></a>
+  <nav class="nav" aria-label="Toriinthecat"><a href="/en/software/" aria-current="true">Software</a><a href="/en/#asks">Solve a problem</a><a href="/en/about.html">About</a></nav>
+  <a class="lang" href="/piyoleap/rust.html" hreflang="ja" lang="ja">日本語</a>
+</div></header>
+<nav class="strip" aria-label="piyoleap"><div class="in"><a href="/en/piyoleap/">Overview</a><a href="/en/piyoleap/start.html">Where to start</a><a href="/en/piyoleap/rust.html" aria-current="page">Rust basics</a></div></nav>
+<main id="main">
+<div class="in read">
+<p class="crumb"><a href="/en/piyoleap/"><img src="/assets/icons/piyoleap.webp" alt="" width="144" height="144">piyoleap</a></p>
+<h1>Learn Rust in Japanese: from three lines to ownership</h1>
+<div class="answer"><p><b>You can start Rust entirely in Japanese.</b> The official book has a free Japanese translation by volunteers, and you can run code in the browser, so there is nothing to install at first.</p></div>
+
+<h2>Read your first program, piece by piece</h2>
+<pre class="term">fn main() {
+    println!("Hello");
+}</pre>
+<ul class="files"><li><div><h3><code>fn</code></h3><p>Says that a function starts here. A function is a set of steps.</p></div></li><li><div><h3><code>main</code></h3><p>The function's name. A Rust program starts from the function named main.</p></div></li><li><div><h3><code>{ }</code></h3><p>Mark where the steps begin and end.</p></div></li><li><div><h3><code>println!</code></h3><p>Shows text and ends the line. The ! marks it as a macro.</p></div></li><li><div><h3><code>;</code></h3><p>Ends a statement, much like a full stop.</p></div></li></ul>
+
+<h2 id="ownership">Ownership in plain words</h2>
+<p>In Rust each value has exactly one owner. Here the owner changes from a to b on the second line, so using a on the third line is an error.</p>
+<pre class="term">let a = String::from("seed");
+let b = a;
+println!("{a}");
+
+<b>error[E0382]: borrow of moved value: `a`</b></pre>
+<p>Lend it instead of giving it away, and it works: write the second line as <code>let b = &amp;a;</code>. That is borrowing.</p>
+<p>With a number, <code>let a = 5;</code>, you can still use a after <code>let b = a;</code>. Small values such as numbers are copied when you hand them over.</p>
+<div class="phone"><img src="/assets/piyoleap/shot2.webp" alt="Watching values move in piyoleap (in Japanese)" loading="lazy" width="540" height="1212"></div>
+
+<h2>Free material in Japanese</h2>
+<ul>
+  <li><a href="https://doc.rust-jp.rs/book-ja/" rel="noopener">The Rust Programming Language 日本語版</a>: the official book, translated.</li>
+  <li><a href="https://doc.rust-jp.rs/rust-by-example-ja/" rel="noopener">Rust by Example 日本語版</a>: short examples you can run.</li>
+  <li><a href="https://play.rust-lang.org/" rel="noopener">Rust Playground</a>: runs Rust in the browser.</li>
+</ul>
+<p class="note">The translations can lag behind the English originals. piyoleap is not an official Rust app and is not affiliated with or endorsed by the Rust Foundation or the Rust Project.</p>
+<div class="done"><h2>Try piyoleap</h2><p>The rules you learn move a little bird's nest. Rust from the basics, five minutes at a time.</p><div class="get">
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.letrust.app" rel="noopener">Get it on Google Play<small>Lessons are free · no ads · Android</small></a>
+</div></div>
+
+</div>
+</main>
+<footer class="foot"><div class="in">
+  <p><a href="/en/software/">Software</a> <a href="/en/#asks">Solve a problem</a> <a href="/privacy-policy.html#en">Privacy policy</a> <a href="/tokushoho.html">Legal notice (Japanese)</a> <a href="/en/security.html">Security</a> <a href="/en/support.html">Support</a></p>
+  <p><a href="https://note.com/tori_inthecat" rel="me noopener">note</a> <a href="https://x.com/tori_inthecat" rel="me noopener">X</a> <a href="https://www.instagram.com/tori_inthecat/" rel="me noopener">Instagram</a></p>
+  <p>Contact: <a href="mailto:support@toriinthecat.com">support@toriinthecat.com</a></p>
+  <p>&copy; Toriinthecat</p>
+</div></footer>
+
+</body>
+</html>

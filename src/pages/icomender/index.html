@@ -1,0 +1,44 @@
+<!-- {"title":"Steam のゲームのアイコンが白いときの直し方 - 無料の IcoMender","bare":true,"description":"Steam のゲームのショートカットが白いアイコンになるのは、アイコンのファイルが消えたためです。無料の IcoMender をダブルクリックすると、元のアイコンに戻ります。インストール不要、Windows 10/11 用。","nav":"software","section":"icomender","page":"index","wide":true} -->
+<section class="hero"><div class="in cols">
+<div>
+<!-- id:icomender -->
+<p class="catch">Steam のゲームのアイコンが白いとき、ダブルクリックで元に戻します。</p>
+<!-- get:icomender -->
+<p class="also">Windows 10 / 11 用。管理者の権限も、Steam へのログインも要りません。</p>
+</div>
+<div><!-- picture:icomender --></div>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>アイコンが白くなる理由</h2>
+<p>BleachBit などの掃除ソフトが、Steam ゲームのアイコンのファイルを消してしまうことがあります。ショートカットは残っていても、絵が無いので白い紙に見えます。IcoMender は、その絵だけを元の場所に戻します。</p>
+<h3>くり返さないために</h3>
+<p>掃除ソフトの設定で、<code>C:\Program Files (x86)\Steam\steam\games</code> を対象から外してください。</p>
+</div></section>
+<section class="sec"><div class="in">
+<h2>直し方</h2>
+<ol class="steps"><li><h3>ZIP を展開する</h3><p>右クリックして「すべて展開」を選びます。</p></li><li><h3>IcoMender.cmd をダブルクリック</h3><p>デスクトップ、スタートメニュー、タスクバーを調べて、消えたアイコンを戻します。</p></li><li><h3>まだ白ければ再起動</h3><p>Windows は古いアイコンを覚えているためです。</p></li></ol>
+<div class="tell"><p><b>Windows の警告が出たとき</b></p><p>インターネットから入手したスクリプトには警告が出ます。中身はすべて読める文字なので、<code>IcoMender.ps1</code> をメモ帳で開いて確かめてから実行できます。止められたときは、ZIP を右クリックして「プロパティ」を開き、「許可する」にチェックを入れてから、もう一度展開してください。</p></div>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>すること・しないこと</h2>
+<ul>
+  <li>消えた・壊れたアイコンだけを直します。無事なものはそのままです。</li>
+  <li>ショートカット自体は変えません。書き込むのは、Steam のアイコン用のフォルダーだけです。</li>
+  <li>元のアイコンだけを使います。拡大・描き直し・生成はしません。</li>
+  <li>通信先は Steam の画像の配信元（<code>*.steamstatic.com</code>）だけで、あなたの情報は送りません。ふつうのダウンロードと同じく、IP アドレスと、どのアイコンを求めたかは配信元に伝わります。</li>
+  <li>中身はすべて読める文字で、MIT ライセンスで <a href="https://github.com/toriinthecat/IcoMender" rel="noopener">GitHub</a> に公開しています。</li>
+</ul>
+</div></section>
+<section class="sec"><div class="in">
+<h2>うまくいかないとき</h2>
+<dl class="faq">
+  <dt>「アイコンが見つかりません」と出ます。</dt>
+  <dd>Steam にもう残っていません。ゲームをインストールしてから、もう一度実行してください。ゲーム本体に入っているアイコンを使います。</dd>
+  <dt>「対象外」と出ます。</dt>
+  <dd>ショートカットに Steam のアイコンが設定されていないか、自分で Steam に追加したゲームです。Steam でショートカットを作り直してください。</dd>
+  <dt>ショートカットを別のフォルダーに置いています。</dt>
+  <dd>そのフォルダーを <code>IcoMender.cmd</code> の上へドラッグしてください。</dd>
+</dl>
+<p class="note">細かい指定は <a href="https://github.com/toriinthecat/IcoMender/blob/main/README.ja.md" rel="noopener">GitHub の説明</a>にあります。不具合は support@toriinthecat.com へお知らせください。</p>
+<p class="note">IcoMender は非公式の道具です。Valve とは提携しておらず、後援も承認も受けていません。Steam は、米国および／またはその他の国における Valve Corporation の商標または登録商標です。 <a href="/privacy-policy.html#icomender">プライバシーポリシー</a></p>
+</div></section>

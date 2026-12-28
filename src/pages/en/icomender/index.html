@@ -1,0 +1,44 @@
+<!-- {"title":"Steam game icons turned blank? Fix them with IcoMender (free)","bare":true,"description":"Steam shortcuts turn into blank white pages when their icon files are deleted. IcoMender is a free tool that puts the original icons back with one double-click. Nothing to install. For Windows 10 and 11.","nav":"software","section":"icomender","page":"index","wide":true} -->
+<section class="hero"><div class="in cols">
+<div>
+<!-- id:icomender -->
+<p class="catch">Steam game icons gone blank? One double-click brings them back.</p>
+<!-- get:icomender -->
+<p class="also">For Windows 10 and 11. No administrator rights and no Steam login.</p>
+</div>
+<div><!-- picture:icomender --></div>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>Why the icons turn blank</h2>
+<p>Cleanup tools such as BleachBit sometimes delete the icon files of Steam games. The shortcut is still there, but its picture is gone, so Windows shows a blank page. IcoMender puts just that picture back.</p>
+<h3>To keep it from happening again</h3>
+<p>In your cleanup tool, exclude the folder <code>C:\Program Files (x86)\Steam\steam\games</code>.</p>
+</div></section>
+<section class="sec"><div class="in">
+<h2>How to fix them</h2>
+<ol class="steps"><li><h3>Extract the ZIP</h3><p>Right-click it and choose Extract All.</p></li><li><h3>Double-click IcoMender.cmd</h3><p>It checks your desktop, Start menu and taskbar, and brings the missing icons back.</p></li><li><h3>Still blank? Restart</h3><p>Windows remembers old icons.</p></li></ol>
+<div class="tell"><p><b>If Windows shows a warning</b></p><p>Windows does this for scripts from the internet. The whole program is readable text, so you can open <code>IcoMender.ps1</code> in Notepad and look before you run it. If Windows blocks it, right-click the ZIP, choose Properties, tick Unblock, and extract it again.</p></div>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>What it does and does not do</h2>
+<ul>
+  <li>It only repairs icons that are missing or broken. Icons that are fine stay as they are.</li>
+  <li>It never changes the shortcuts. It only writes to Steam's own icon folder.</li>
+  <li>It uses original icons only. Nothing is upscaled, redrawn or generated.</li>
+  <li>It contacts Steam's image servers (<code>*.steamstatic.com</code>) and nothing else, and sends no information about you. As with any download, the server sees your IP address and which icon is requested.</li>
+  <li>The whole program is readable text, published on <a href="https://github.com/toriinthecat/IcoMender" rel="noopener">GitHub</a> under the MIT License.</li>
+</ul>
+</div></section>
+<section class="sec"><div class="in">
+<h2>If it does not work</h2>
+<dl class="faq">
+  <dt>It says “Not fixed: no icon found”.</dt>
+  <dd>Steam no longer has that icon. Install the game and run IcoMender again, so it can use the icon inside the game.</dd>
+  <dt>It says “Not supported”.</dt>
+  <dd>The shortcut has no Steam icon set, or it is a game you added to Steam by hand. Create the shortcut again in Steam.</dd>
+  <dt>My shortcuts are in another folder.</dt>
+  <dd>Drag that folder onto <code>IcoMender.cmd</code>.</dd>
+</dl>
+<p class="note">The options are described <a href="https://github.com/toriinthecat/IcoMender#readme" rel="noopener">on GitHub</a>. Found a bug? Write to support@toriinthecat.com.</p>
+<p class="note">IcoMender is an unofficial tool. It is not affiliated with, sponsored by or endorsed by Valve. Steam is a trademark and/or registered trademark of Valve Corporation in the U.S. and/or other countries. <a href="/privacy-policy.html#en-icomender">Privacy policy</a></p>
+</div></section>

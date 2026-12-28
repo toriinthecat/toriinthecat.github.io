@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vault-ZIP - 個人は無料の圧縮・解凍ソフト（パスワード付きZIP・RAR・7z）</title>
+<meta name="description" content="パスワード付き ZIP を作れて、RAR・7z も開ける圧縮・解凍ソフト。Windows 10/11・Linux・Android 用。広告なし、個人は仕事で使っても無料。作った ZIP のパスワードは、自動で台帳に残ります。">
+<link rel="canonical" href="https://toriinthecat.com/vault-zip/">
+<link rel="alternate" hreflang="ja" href="https://toriinthecat.com/vault-zip/">
+<link rel="alternate" hreflang="en" href="https://toriinthecat.com/en/vault-zip/">
+<link rel="alternate" hreflang="x-default" href="https://toriinthecat.com/en/vault-zip/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Toriinthecat">
+<meta property="og:title" content="Vault-ZIP - 個人は無料の圧縮・解凍ソフト（パスワード付きZIP・RAR・7z）">
+<meta property="og:description" content="パスワード付き ZIP を作れて、RAR・7z も開ける圧縮・解凍ソフト。Windows 10/11・Linux・Android 用。広告なし、個人は仕事で使っても無料。作った ZIP のパスワードは、自動で台帳に残ります。">
+<meta property="og:url" content="https://toriinthecat.com/vault-zip/">
+<meta property="og:image" content="https://toriinthecat.com/assets/share/vault-zip-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://toriinthecat.com/vault-zip/#software","name":"Vault-ZIP","description":"パスワード付き ZIP を作れて、RAR・7z も開ける圧縮・解凍ソフト。Windows 10/11・Linux・Android 用。広告なし、個人は仕事で使っても無料。作った ZIP のパスワードは、自動で台帳に残ります。","url":"https://toriinthecat.com/vault-zip/","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Linux, Android","image":"https://toriinthecat.com/assets/share/vault-zip-ja.png","downloadUrl":"https://toriinthecat.com/vault-zip/download.html","softwareVersion":"0.6.0","dateModified":"2026-12-27","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY","description":"個人は無料（仕事での利用も）。組織での利用にはライセンスが必要です。"},"sameAs":["https://play.google.com/store/apps/details?id=com.vaultzip.app"],"publisher":{"@type":"Organization","@id":"https://toriinthecat.com/#org","name":"Toriinthecat","url":"https://toriinthecat.com/","logo":"https://toriinthecat.com/assets/icons/toriinthecat.png","email":"support@toriinthecat.com","sameAs":["https://note.com/tori_inthecat","https://x.com/tori_inthecat","https://www.instagram.com/tori_inthecat/"]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vault-ZIP で作った ZIP は、Vault-ZIP が無い PC でも開けますか。","acceptedAnswer":{"@type":"Answer","text":"開けます。AES-256 で暗号化した ZIP に対応したソフトなら、パスワードを入力して開けます。7-Zip と Windows 11 のエクスプローラーで確かめています。"}},{"@type":"Question","name":"ファイルやパスワードがインターネットに送られることはありますか。","acceptedAnswer":{"@type":"Answer","text":"ありません。ファイル、パスワード、台帳の内容を、あなたの操作なしに外へ送ることはなく、アカウントの登録もありません（プライバシー）。"}}]}</script>
+<script>(function(u){var o=/Android|CrOS/.test(u)?"android":/iPhone|iPad|Macintosh/.test(u)?"mac":/Windows/.test(u)?"windows":/Linux|X11/.test(u)?"linux":"";if(o)document.documentElement.setAttribute("data-os",o);})(navigator.userAgent);</script>
+<link rel="stylesheet" href="/assets/site.css?v=04ca76635e">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top product"><div class="in">
+  <a class="logo" href="/"><img src="/assets/icons/toriinthecat-mark.webp" alt="" width="96" height="96"><b>Tori<span>in</span>thecat</b></a>
+  <nav class="nav" aria-label="Toriinthecat"><a href="/software/" aria-current="true">ソフト</a><a href="/#asks">困ったとき</a><a href="/about.html">運営について</a></nav>
+  <a class="lang" href="/en/vault-zip/" hreflang="en" lang="en">English</a>
+</div></header>
+<nav class="strip" aria-label="Vault-ZIP"><div class="in"><a href="/vault-zip/" aria-current="page">概要</a><a href="/vault-zip/download.html">ダウンロード</a><a href="/vault-zip/guide.html">使い方</a><a href="/vault-zip/faq.html">質問</a></div></nav>
+<main id="main">
+<section class="hero"><div class="in cols">
+<div>
+<div class="id"><img src="/assets/icons/vault-zip.webp" alt="" width="144" height="144"><div><small>圧縮・解凍ソフト</small><h1>Vault-ZIP</h1></div></div>
+<p class="catch">シンプルだから、迷わない。<br>普段使いから社内用途まで手が届く。</p>
+<p>パスワード付き ZIP を作り、そのパスワードを自動で記録します。RAR・7z の解凍も、これひとつ。</p>
+<div class="get">
+<a class="btn" data-for="windows" href="https://dl.toriinthecat.com/releases/0.6.0/Vault-ZIP_0.6.0_x64-setup.exe" data-started rel="noopener">Windows 版をダウンロード<small>個人は無料・15.4 MB</small></a>
+<a class="btn" data-for="linux" href="https://dl.toriinthecat.com/releases/0.6.0/Vault-ZIP_0.6.0_amd64.deb" rel="noopener">Linux 版をダウンロード<small>個人は無料・24.2 MB・deb</small></a>
+<a class="btn" data-for="android" href="https://play.google.com/store/apps/details?id=com.vaultzip.app" rel="noopener">Google Play で入手<small>無料・広告なし</small></a>
+<div data-for="mac"><p class="soon">macOS・iOS 版は準備中です。</p><a class="btn sub" href="/vault-zip/download.html#files">Windows・Linux・Android 版</a></div>
+</div>
+<p class="also">広告なし。会員登録なし。 <a href="/vault-zip/download.html#files">ほかの OS・ポータブル版</a></p>
+<div class="tell" data-for="windows linux android">
+<p data-for="windows"><b>ご注意：まだコード署名がないため、警告が出ることがありますが問題なく使えます。</b> <a href="/vault-zip/download.html#first-start">進み方と確かめ方</a></p>
+<p>0.6.0 はテスト版です。大切なファイルは、元のファイルのバックアップを取ってからお試しください。問題が見つかったら、<a href="mailto:support@toriinthecat.com">メール</a>でお知らせいただけるとうれしいです。</p>
+</div>
+</div>
+<div><img src="/assets/vault-zip-hero.webp" alt="Vault-ZIP。圧縮も解凍も、速い。AIでチューニングした圧縮解凍ソフト" width="1024" height="500"></div>
+</div><div class="in"><div class="done" id="after" tabindex="-1" hidden><h2>ダウンロードを始めました。つぎは 3 つだけ</h2><ol class="steps"><li><h3>落ちてきたファイルを開く</h3><p>ブラウザーの右上か、「ダウンロード」フォルダーにあります。</p></li><li><h3>警告が出たら「詳細情報」→「実行」</h3><p>署名がまだ無いために出る画面です。中身を調べた結果ではありません。</p><a class="zoom" href="#zoom-1" title="クリックで拡大"><img src="/assets/vault-zip/smartscreen1.webp" alt="Windows の警告の画面。「詳細情報」を押します" loading="lazy" width="760" height="713"></a></li><li><h3>ファイルを右クリックして圧縮</h3><p>「Vault-ZIPで圧縮」を選ぶだけ。パスワードは自動で台帳に残ります。</p></li></ol></div></div></section>
+<section class="sec alt"><div class="in">
+<h2>忘れても、Vault-ZIP は覚えています</h2>
+<p>作った ZIP のパスワードは、日時・ファイル名・メモと一緒に、暗号化した台帳へ自動で残ります。台帳は、使っているデバイスの中だけに保存します。</p>
+<div class="shots">
+  <figure><a class="zoom" href="#zoom-2" title="クリックで拡大"><img src="/assets/vault-zip/main.webp" alt="Vault-ZIP のメイン画面。左に圧縮、右に展開のボタン" loading="lazy" width="1400" height="454"></a><figcaption>メイン画面。ファイルを置くだけで始まります</figcaption></figure>
+  <figure><a class="zoom" href="#zoom-3" title="クリックで拡大"><img src="/assets/vault-zip/ledger.webp" alt="作った ZIP とパスワードの一覧。パスワードは伏せ字" loading="lazy" width="1400" height="731"></a><figcaption>パスワードの台帳</figcaption></figure>
+  <figure><a class="zoom" href="#zoom-4" title="クリックで拡大"><img src="/assets/vault-zip/quick.webp" alt="右クリックから圧縮したあとの小さな画面" loading="lazy" width="720" height="432"></a><figcaption>右クリックから圧縮したときの小さな画面</figcaption></figure>
+  <figure><a class="zoom" href="#zoom-5" title="クリックで拡大"><img src="/assets/vault-zip/identify.webp" alt="拡張子が .dat のファイルを、中身から PNG と見分けた結果" loading="lazy" width="960" height="610"></a><figcaption>何のファイルか調べた結果</figcaption></figure>
+</div>
+</div></section>
+<section class="sec"><div class="in">
+<h2>圧縮も解凍も、速い</h2>
+<p>広く使われている圧縮ソフト 4 本と、同じ PC、同じファイルでくらべました。</p>
+<ul class="figures">
+  <li><span>圧縮</span><b>4.8〜7.0 倍</b><small>の速さ（平均）</small></li>
+  <li><span>解凍</span><b>3.4〜7.2 倍</b><small>の速さ（平均）</small></li>
+</ul>
+<p class="speed-h">いろいろなファイル 3,122 個、428 MB の圧縮にかかった時間</p>
+<ul class="speed x">
+  <li class="us"><span>Vault-ZIP <small>速度優先（既定）</small></span><span>0.82 秒</span><i style="width:8.0%"></i></li>
+  <li class="us"><span>Vault-ZIP <small>標準</small></span><span>1.09 秒</span><i style="width:10.6%"></i></li>
+  <li><span>ソフトA</span><span>6.21 秒</span><i style="width:59.9%"></i></li>
+  <li><span>ソフトC</span><span>6.80 秒</span><i style="width:65.6%"></i></li>
+  <li><span>ソフトB</span><span>7.65 秒</span><i style="width:73.8%"></i></li>
+  <li><span>ソフトD</span><span>10.4 秒</span><i style="width:100.0%"></i></li>
+</ul>
+<p><b>Windows 11 標準の ZIP 機能とくらべると、圧縮は 10.8&nbsp;倍、解凍は 9.3&nbsp;倍</b>の速さでした（パスワードなしの ZIP、平均）。<a href="/vault-zip/compare.html#windows">くわしい結果&nbsp;→</a></p>
+<p>複数の CPU コアを同時に使い、どの部品をどう組み合わせると速いかを、AI でチューニングしました。AI を使ったのは開発のときだけで、アプリに AI は入っていません。</p>
+<p class="note">2026 年 12 月、作者の PC 1 台（Ryzen 5 5600X、NVMe SSD、Windows 11）での測定です。平均は「標準」での値です。小さいファイルがたくさんあるときの圧縮は、ソフトA のほうが速い結果でした。</p>
+<p><a href="/vault-zip/compare.html#speed">負けた条件も含めた、すべての結果と測り方 →</a></p>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>こんなこと、ありませんか？</h2>
+<ul class="asks">
+  <li><a href="/vault-zip/zip-password.html"><b>パスワード付きの ZIP を作りたいのに、Windows だけでは作れなかった。</b><span>パスワード付き ZIP の作り方</span></a></li>
+  <li><a href="/vault-zip/mojibake.html"><b>届いた ZIP を開いたら、ファイル名が文字化けしていた。</b><span>文字化けの原因と直し方</span></a></li>
+  <li><a href="/vault-zip/forgot-password.html"><b>パスワードを付けた ZIP を、あとで開けなくなってしまった。</b><span>ZIP のパスワードを忘れたとき</span></a></li>
+  <li><a href="/vault-zip/rar-7z.html"><b>RAR や 7z のファイルが届いたけれど、開き方が分からない。</b><span>RAR・7z を解凍する方法</span></a></li>
+  <li><a href="/vault-zip/robust.html"><b>メールで届いたファイル、開いても大丈夫かな、と少し不安になる。</b><span>安心して使ってもらうための工夫</span></a></li>
+</ul>
+</div></section>
+<section class="sec"><div class="in">
+<h2>Vault-ZIP がしてくれること</h2>
+<ul class="pillars">
+  <li><b>シンプル</b>右クリックから 1 回で圧縮。パスワードは自動で台帳に記録されるので、設定しなくてもすぐ使えます。自分の ZIP は、入力しなくても開けます。</li>
+  <li><b>セキュア</b>AES-256 で暗号化し、台帳も暗号化して保存します。作った ZIP は最後まで読み直して、全部のファイルが元どおり取り出せることを確かめます。Rust で書かれています。</li>
+  <li><b>勝手に通信しない</b>更新の自動確認も、使い方の送信もありません。計測では、外への接続は 0 件でした。</li>
+  <li><b>広告なし</b>広告も、利用者を追跡する仕組みも入っていません。</li>
+</ul>
+<p><a href="/vault-zip/robust.html">安心して使ってもらうための工夫 →</a></p>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>対応している形式</h2>
+<table>
+  <tbody>
+    <tr><th>解凍できる</th><td>ZIP、RAR（RAR5 も）、7z、tar、tar.gz、tar.bz2、tar.xz、tar.zst、gz、bz2、xz、zst、CAB、MSI。パスワード付きの ZIP・RAR・7z も、パスワードが分かれば開けます。</td></tr>
+    <tr><th>作れる</th><td>ZIP（AES-256 のパスワード付き、またはパスワードなし）</td></tr>
+    <tr><th>できないこと</th><td>RAR・7z を作ること、複数のファイルに分割された圧縮ファイルを開くこと</td></tr>
+  </tbody>
+</table>
+<p>形式は、拡張子ではなく中身から見分けます（<a href="/vault-zip/specs.html">くわしい機能と仕様 →</a>）。</p>
+</div></section>
+<section class="sec"><div class="in">
+<h2>できること</h2>
+<h3>圧縮する</h3>
+<ul class="features">
+  <li><b>パスワード付きの ZIP を作る</b>AES-256（WinZip AES 形式）で暗号化します。7-Zip や Windows 11 のエクスプローラーなど、この形式に対応したソフトで開けます。</li>
+  <li><b>右クリックからすぐに</b>エクスプローラーの右クリックで、圧縮、展開、調べるができます。Windows 11 の新しいメニューにも出ます。</li>
+  <li><b>PDF にもパスワード</b>PDF に AES-256 のパスワードを付けて、台帳に記録します。</li>
+</ul>
+<h3>解凍する</h3>
+<ul class="features">
+  <li><b>開く前に中身をのぞく</b>ZIP、7z、RAR の中身の一覧を、展開しないで見られます。</li>
+  <li><b>文字化けしにくい</b>古い Windows で作った日本語の名前や、Mac で作った名前も、きれいにそろえて展開します。</li>
+  <li><b>怪しいファイルから守る</b>フォルダーの外に書き出そうとするファイルや、開くと巨大になるファイルを止めます。見えない文字で拡張子をごまかした名前も、置き換えてお知らせします。</li>
+  <li><b>何のファイルか調べる</b>拡張子ではなく中身から、ファイルの種類と、ふつう何のアプリで開くかを教えてくれます。ファイルは開きません。</li>
+  <li><b>だまって上書きしません</b>同じ名前のファイルがあれば、はじめの設定では (2) を付けて両方を残します。上書きするかどうかは、設定で選べます。</li>
+</ul>
+<h3>パスワードを覚えておく</h3>
+<ul class="features">
+  <li><b>パスワードの台帳</b>作った日時、ファイル名、メモと一緒に記録します。台帳は暗号化して、使っているデバイスの中にだけ保存します。</li>
+  <li><b>パスワードを人に見せない</b>表示の前に本人確認。画面共有に写さない設定もあります。コピーしたパスワードは、しばらくすると消えます。</li>
+  <li><b>もしものための備え</b>台帳の鍵の控えと自動コピーでふだんから守り、鍵ごとバックアップで PC の買い替えにも備えられます。</li>
+</ul>
+<h3>仕事で使う</h3>
+<ul class="features">
+  <li><b>お仕事の自動化にも</b>RPA や AI エージェントから使えるコマンドライン版付き。パスワードは記録に残らない方法で渡します。</li>
+  <li><b>持ち運べる版も</b>インストールしないで、フォルダーごと持ち運んで使えるポータブル版があります。</li>
+  <li><b>会社で使うときは</b>パスワードなしの ZIP を禁止するなどのルールを、管理者がまとめて設定できます（ライセンスが必要です）。</li>
+</ul>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>動作環境と料金</h2>
+<table>
+  <tbody>
+    <tr><th>最新版</th><td>0.6.0（2026年12月27日、ビルド 1）</td></tr>
+    <tr><th>対応 OS</th><td>Windows 10 以上（64 ビット、x64）<br>Linux（64 ビット、x64。Debian・Ubuntu・Linux Mint など）<br>Android（Google Play）<br>macOS と iOS は準備中です。どの OS でも、同じ画面の作りと同じ手順で使えます。</td></tr>
+    <tr><th>料金</th><td>個人（お仕事での利用も）と学校は無料です。企業・官公庁・非営利法人などの組織は 1 台につき 1,000 円です（<a href="/vault-zip/license.html">ライセンス</a>）。</td></tr>
+    <tr><th>言語</th><td>日本語と英語（設定で切り替え）</td></tr>
+  </tbody>
+</table>
+<div class="get">
+<a class="btn" data-for="windows" href="https://dl.toriinthecat.com/releases/0.6.0/Vault-ZIP_0.6.0_x64-setup.exe" data-started rel="noopener">Windows 版をダウンロード<small>個人は無料・15.4 MB</small></a>
+<a class="btn" data-for="linux" href="https://dl.toriinthecat.com/releases/0.6.0/Vault-ZIP_0.6.0_amd64.deb" rel="noopener">Linux 版をダウンロード<small>個人は無料・24.2 MB・deb</small></a>
+<a class="btn" data-for="android" href="https://play.google.com/store/apps/details?id=com.vaultzip.app" rel="noopener">Google Play で入手<small>無料・広告なし</small></a>
+<div data-for="mac"><p class="soon">macOS・iOS 版は準備中です。</p><a class="btn sub" href="/vault-zip/download.html#files">Windows・Linux・Android 版</a></div>
+</div>
+<p class="also"><a href="/vault-zip/download.html#files">ほかの OS・ポータブル版</a></p>
+</div></section>
+<section class="sec"><div class="in">
+<h2>よくある質問</h2>
+<dl class="faq">
+  <dt>Vault-ZIP で作った ZIP は、Vault-ZIP が無い PC でも開けますか。</dt>
+  <dd>開けます。AES-256 で暗号化した ZIP に対応したソフトなら、パスワードを入力して開けます。7-Zip と Windows 11 のエクスプローラーで確かめています。</dd>
+  <dt>ファイルやパスワードがインターネットに送られることはありますか。</dt>
+  <dd>ありません。ファイル、パスワード、台帳の内容を、あなたの操作なしに外へ送ることはなく、アカウントの登録もありません（<a href="/vault-zip/privacy.html">プライバシー</a>）。</dd>
+</dl>
+<p><a href="/vault-zip/faq.html">ほかの質問と答え →</a></p>
+
+<div class="maker-note">
+  <p class="maker-note-title">このソフトについて</p>
+  <p>パスワード付きの ZIP は便利ですが、パスワードを忘れたら、中身は誰にも取り出せません。だから Vault-ZIP は「ちゃんと覚えておく」ことから作り始めました。</p>
+  <p>大切なファイルを預けてもらうソフトなので、見えないところこそ、ていねいに作り、確かめています。作り方と確かめ方は、note の開発記に書いています。</p>
+</div>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>知っておいてほしいこと</h2>
+<ul>
+  <li>台帳の鍵、台帳の鍵の控え、鍵ごとバックアップをすべてなくしてしまうと、作者にも台帳は開けません。鍵の控えと自動コピーの 1 組か、鍵ごとバックアップを、ひとつ作っておいてください。</li>
+  <li>ZIP のパスワードを忘れて、台帳にも残っていないときは、作者にも中身を取り出せません。</li>
+</ul>
+
+<div class="support-card">
+  <p class="support-title">応援してくださる方へ</p>
+  <p>Vault-ZIP は、個人なら無料で使えます。気に入っていただけたら、私の活動を応援してもらえるとうれしいです。</p>
+  <p><a href="/support.html">応援のしかた →</a></p>
+</div>
+</div></section>
+<section class="sec"><div class="in"><nav class="more" aria-label="Vault-ZIP のページ"><h2>Vault-ZIP のページ</h2><p><a href="/vault-zip/" aria-current="page">概要</a> <a href="/vault-zip/specs.html">機能と仕様</a> <a href="/vault-zip/robust.html">安心の工夫</a> <a href="/vault-zip/compare.html">くらべてみる</a> <a href="/vault-zip/download.html">ダウンロード</a> <a href="/vault-zip/guide.html">使い方</a> <a href="/vault-zip/cli.html">コマンドライン版</a> <a href="/vault-zip/faq.html">質問</a> <a href="/vault-zip/history.html">更新履歴</a> <a href="/vault-zip/license.html">ライセンス</a> <a href="/vault-zip/privacy.html">プライバシー</a></p></nav></div></section>
+</main>
+<footer class="foot"><div class="in">
+  <p><a href="/software/">ソフト</a> <a href="/#asks">困ったとき</a> <a href="/privacy-policy.html">プライバシーポリシー</a> <a href="/tokushoho.html">特定商取引法に基づく表記</a> <a href="/security.html">セキュリティ</a> <a href="/support.html">応援する</a></p>
+  <p><a href="https://note.com/tori_inthecat" rel="me noopener">note</a> <a href="https://x.com/tori_inthecat" rel="me noopener">X</a> <a href="https://www.instagram.com/tori_inthecat/" rel="me noopener">Instagram</a></p>
+  <p>お問い合わせ: <a href="mailto:support@toriinthecat.com">support@toriinthecat.com</a></p>
+  <p>&copy; Toriinthecat</p>
+</div></footer>
+<a class="lightbox" id="zoom-1" href="#_" aria-label="閉じる"><img src="/assets/vault-zip/smartscreen1.webp" alt="Windows の警告の画面。「詳細情報」を押します" loading="lazy" width="760" height="713"></a>
+<a class="lightbox" id="zoom-2" href="#_" aria-label="閉じる"><img src="/assets/vault-zip/main.webp" alt="Vault-ZIP のメイン画面。左に圧縮、右に展開のボタン" loading="lazy" width="1400" height="454"></a>
+<a class="lightbox" id="zoom-3" href="#_" aria-label="閉じる"><img src="/assets/vault-zip/ledger.webp" alt="作った ZIP とパスワードの一覧。パスワードは伏せ字" loading="lazy" width="1400" height="731"></a>
+<a class="lightbox" id="zoom-4" href="#_" aria-label="閉じる"><img src="/assets/vault-zip/quick.webp" alt="右クリックから圧縮したあとの小さな画面" loading="lazy" width="720" height="432"></a>
+<a class="lightbox" id="zoom-5" href="#_" aria-label="閉じる"><img src="/assets/vault-zip/identify.webp" alt="拡張子が .dat のファイルを、中身から PNG と見分けた結果" loading="lazy" width="960" height="610"></a>
+<script>document.addEventListener("keydown",function(e){if(e.key==="Escape"&&location.hash.indexOf("#zoom-")===0){location.hash="_";}});</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest("[data-started]"),d=a&&a.closest("main").querySelector("#after");if(!d)return;d.hidden=false;d.focus({preventScroll:true});d.scrollIntoView({block:"start"});});</script>
+</body>
+</html>

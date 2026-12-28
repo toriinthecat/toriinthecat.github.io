@@ -1,0 +1,13 @@
+preview/
+
+# Secrets: never committed
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.secret
+*.key
+keys/

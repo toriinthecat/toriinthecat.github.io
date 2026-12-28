@@ -1,0 +1,390 @@
+{
+  "_comment": "The one list of software on the site, in the order of the top page (English puts piyoleap last, see `orderEn`). A new release of a program changes only its `release` here ({v} is the version). See README.md.",
+  "orderEn": [
+    "vault-zip",
+    "icomender",
+    "piyoleap",
+    "let-rust-coding-rpg"
+  ],
+  "software": [
+    {
+      "id": "vault-zip",
+      "name": "Vault-ZIP",
+      "status": "available",
+      "category": "UtilitiesApplication",
+      "icon": "/assets/icons/vault-zip.webp",
+      "kind": {
+        "ja": "圧縮・解凍ソフト",
+        "en": "Zip and unzip tool"
+      },
+      "line": {
+        "ja": "パスワード付き ZIP を作り、そのパスワードまで覚えておく。RAR・7z の解凍も。圧縮も解凍も、平均で Windows 11 標準の 9 倍以上の速さ。",
+        "en": "Makes password-protected ZIPs and remembers every password. Opens RAR and 7z too. On average, over 9 times faster than Windows 11 built-in ZIP."
+      },
+      "systems": [
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "free": {
+        "ja": "個人は無料（仕事での利用も）。組織での利用にはライセンスが必要です。",
+        "en": "Free for individuals, work use included. Organizations need a license."
+      },
+      "picture": {
+        "ja": "/assets/vault-zip-hero.webp",
+        "en": "/assets/vault-zip-hero-en.webp",
+        "alt": {
+          "ja": "Vault-ZIP。圧縮も解凍も、速い。AIでチューニングした圧縮解凍ソフト",
+          "en": "Vault-ZIP. Zip and unzip, fast. A ZIP app tuned with AI"
+        }
+      },
+      "get": [
+        {
+          "for": "windows",
+          "file": "setup",
+          "label": {
+            "ja": "Windows 版をダウンロード",
+            "en": "Download for Windows"
+          },
+          "sub": {
+            "ja": "個人は無料・{mb} MB",
+            "en": "Free for individuals · {mb} MB"
+          }
+        },
+        {
+          "for": "linux",
+          "file": "deb",
+          "label": {
+            "ja": "Linux 版をダウンロード",
+            "en": "Download for Linux"
+          },
+          "sub": {
+            "ja": "個人は無料・{mb} MB・deb",
+            "en": "Free for individuals · {mb} MB · deb"
+          }
+        },
+        {
+          "for": "android",
+          "url": "https://play.google.com/store/apps/details?id=com.vaultzip.app",
+          "label": {
+            "ja": "Google Play で入手",
+            "en": "Get it on Google Play"
+          },
+          "sub": {
+            "ja": "無料・広告なし",
+            "en": "Free · no ads"
+          }
+        },
+        {
+          "for": "mac",
+          "soon": {
+            "ja": "macOS・iOS 版は準備中です。",
+            "en": "The macOS and iOS versions are still in the works."
+          },
+          "page": "download.html#files",
+          "label": {
+            "ja": "Windows・Linux・Android 版",
+            "en": "Windows, Linux and Android"
+          }
+        }
+      ],
+      "also": [
+        [
+          "download.html#files",
+          "ほかの OS・ポータブル版",
+          "Other systems and portable"
+        ]
+      ],
+      "release": {
+        "version": "0.6.0",
+        "build": 1,
+        "date": "2026-12-27",
+        "base": "https://dl.toriinthecat.com/releases/{v}/",
+        "files": [
+          {
+            "key": "setup",
+            "name": "Vault-ZIP_{v}_x64-setup.exe",
+            "mb": "15.4",
+            "sha256": "3bc0712d8630182be9c7e44e12da03d0d36810e7fad1331e80acb0f6e3c5e2bf",
+            "label": {
+              "ja": "Windows（インストーラー版）",
+              "en": "Windows (installer)"
+            },
+            "note": {
+              "ja": "ふつうはこちら。右クリックメニューとダブルクリックで開く設定が使えます。",
+              "en": "Recommended. Adds the right-click menu and lets Vault-ZIP open archives by double-click."
+            }
+          },
+          {
+            "key": "portable",
+            "name": "Vault-ZIP-{v}-portable-win-x64.zip",
+            "mb": "22.3",
+            "sha256": "6590c0bae44bd1edc12c169df0e269a6717af366f80bcc59971182fae24a30c6",
+            "label": {
+              "ja": "Windows（ポータブル版）",
+              "en": "Windows (portable)"
+            },
+            "note": {
+              "ja": "展開したフォルダーの中だけで動きます。台帳もそのフォルダーに作り、パスフレーズで守ります。右クリックメニューは使えません。",
+              "en": "Runs inside its own folder, with the ledger kept there and protected by a passphrase. No right-click menu."
+            }
+          },
+          {
+            "key": "msi",
+            "name": "Vault-ZIP_{v}_x64_ja-JP.msi",
+            "mb": "22.3",
+            "sha256": "bd0a4893a07e02aee3669e5536c0d84f4d3abcf6448a97b8fa10408fecc074cb",
+            "label": {
+              "ja": "Windows（組織向け MSI）",
+              "en": "Windows (MSI for organizations)"
+            },
+            "note": {
+              "ja": "PC ごとのインストール、配布ツールでの一括インストール向け。",
+              "en": "Per-machine installs and deployment tools."
+            }
+          },
+          {
+            "key": "deb",
+            "name": "Vault-ZIP_{v}_amd64.deb",
+            "mb": "24.2",
+            "sha256": "b9dfc14755cedf5ecffa6d9ec90506c9101286b4acb97d6bd6d582f0edc5ac7e",
+            "label": {
+              "ja": "Linux（deb）",
+              "en": "Linux (deb)"
+            },
+            "note": {
+              "ja": "Debian、Ubuntu、Linux Mint など。",
+              "en": "Debian, Ubuntu, Linux Mint and the like."
+            }
+          },
+          {
+            "key": "appimage",
+            "name": "Vault-ZIP_{v}_amd64.AppImage",
+            "mb": "96.9",
+            "sha256": "e3afead28ca9a007603fbc3a058c5438fc8a6f8e8d0650dcd66ecff4b4e52de1",
+            "label": {
+              "ja": "Linux（AppImage）",
+              "en": "Linux (AppImage)"
+            },
+            "note": {
+              "ja": "インストールせずに動かせます。",
+              "en": "Runs without installing."
+            }
+          },
+          {
+            "key": "cli",
+            "name": "vault-zip-cli-{v}-linux-x64.tar.gz",
+            "mb": "9.8",
+            "sha256": "0441f39fd35f622b06a6f8f8091299f48ef0b616402a3cc3005313c50e12c9f2",
+            "label": {
+              "ja": "Linux（コマンドライン）",
+              "en": "Linux (command line)"
+            },
+            "note": {
+              "ja": "画面なしの vault-zip-cli だけ。自動処理向け。",
+              "en": "Only the windowless vault-zip-cli, for automation."
+            }
+          }
+        ]
+      },
+      "strip": [
+        "index",
+        "download",
+        "guide",
+        "faq"
+      ],
+      "menu": [
+        [
+          "index",
+          "概要",
+          "Overview"
+        ],
+        [
+          "specs",
+          "機能と仕様",
+          "Features and specs"
+        ],
+        [
+          "robust",
+          "安心の工夫",
+          "Built with care"
+        ],
+        [
+          "compare",
+          "くらべてみる",
+          "Comparison"
+        ],
+        [
+          "download",
+          "ダウンロード",
+          "Download"
+        ],
+        [
+          "guide",
+          "使い方",
+          "Guide"
+        ],
+        [
+          "cli",
+          "コマンドライン版",
+          "Command line"
+        ],
+        [
+          "faq",
+          "質問",
+          "FAQ"
+        ],
+        [
+          "history",
+          "更新履歴",
+          "Release notes"
+        ],
+        [
+          "license",
+          "ライセンス",
+          "License"
+        ],
+        [
+          "privacy",
+          "プライバシー",
+          "Privacy"
+        ]
+      ]
+    },
+    {
+      "id": "piyoleap",
+      "name": "piyoleap",
+      "status": "available",
+      "category": "EducationalApplication",
+      "icon": "/assets/icons/piyoleap.webp",
+      "kind": {
+        "ja": "プログラミング学習アプリ",
+        "en": "Coding app, lessons in Japanese"
+      },
+      "line": {
+        "ja": "学んだ規則で、文鳥の巣が動く。1 回 5 分、Rust を基礎から。",
+        "en": "The rules you learn move a little bird's nest. Rust from the basics, five minutes at a time."
+      },
+      "systems": [
+        "Android"
+      ],
+      "free": {
+        "ja": "レッスンは無料。もっと深く学ぶ Pro は、アプリ内の買い切りです。",
+        "en": "The lessons are free. Pro, for going deeper, is a one-time purchase in the app."
+      },
+      "picture": {
+        "ja": "/assets/piyoleap/feature.webp",
+        "en": "/assets/piyoleap/en/feature.webp",
+        "alt": {
+          "ja": "朝の丘に立つ 2 羽の文鳥、Tama と Mame",
+          "en": "Tama and Mame, two white birds on a hill in the morning"
+        }
+      },
+      "get": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.letrust.app",
+          "label": {
+            "ja": "Google Play で入手",
+            "en": "Get it on Google Play"
+          },
+          "sub": {
+            "ja": "レッスンは無料・広告なし・Android",
+            "en": "Lessons are free · no ads · Android"
+          }
+        }
+      ],
+      "menu": [
+        [
+          "index",
+          "概要",
+          "Overview"
+        ],
+        [
+          "start",
+          "何から始めるか",
+          "Where to start"
+        ],
+        [
+          "rust",
+          "Rust 入門",
+          "Rust basics"
+        ]
+      ]
+    },
+    {
+      "id": "icomender",
+      "name": "IcoMender",
+      "status": "available",
+      "category": "UtilitiesApplication",
+      "icon": "/assets/icons/icomender.svg",
+      "kind": {
+        "ja": "Steam のアイコンを直す道具",
+        "en": "Repairs Steam game icons"
+      },
+      "line": {
+        "ja": "白くなったショートカットのアイコンを、ダブルクリックで元に戻します。",
+        "en": "Brings blank shortcut icons back with one double-click."
+      },
+      "systems": [
+        "Windows"
+      ],
+      "free": {
+        "ja": "無料（MIT ライセンス）",
+        "en": "Free (MIT License)"
+      },
+      "get": [
+        {
+          "url": "https://github.com/toriinthecat/IcoMender/releases/latest/download/IcoMender.zip",
+          "label": {
+            "ja": "IcoMender をダウンロード",
+            "en": "Download IcoMender"
+          },
+          "sub": {
+            "ja": "無料・21 KB・インストール不要",
+            "en": "Free · 21 KB · nothing to install"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://github.com/toriinthecat/IcoMender"
+      ],
+      "out": [
+        [
+          "GitHub",
+          "https://github.com/toriinthecat/IcoMender"
+        ]
+      ],
+      "menu": [
+        [
+          "index",
+          "概要",
+          "Overview"
+        ]
+      ]
+    },
+    {
+      "id": "let-rust-coding-rpg",
+      "name": "let Rust CODING RPG",
+      "status": "ended",
+      "icon": "/assets/icons/let-rust.webp",
+      "kind": {
+        "ja": "プログラミング学習アプリ",
+        "en": "Coding app"
+      },
+      "line": {
+        "ja": "Rust / Go プログラミングを、RPG形式のバトルや章立て学習、フラッシュカードで学べる教育アプリ。",
+        "en": "An educational app for learning Rust and Go through RPG-style battles, chaptered lessons and flashcards."
+      },
+      "systems": [
+        "Android"
+      ],
+      "menu": [
+        [
+          "index",
+          "概要",
+          "Overview"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プログラミングは何から始める？ 初心者の最初の 3 歩</title>
+<meta name="description" content="プログラミングを始めたいけれど、何からやればいいか分からない人へ。短いプログラムを 1 つ、記号まで読むところから始めます。最初の 3 歩と、作りたい物からの言語の選び方を説明します。">
+<link rel="canonical" href="https://toriinthecat.com/piyoleap/start.html">
+<link rel="alternate" hreflang="ja" href="https://toriinthecat.com/piyoleap/start.html">
+<link rel="alternate" hreflang="en" href="https://toriinthecat.com/en/piyoleap/start.html">
+<link rel="alternate" hreflang="x-default" href="https://toriinthecat.com/en/piyoleap/start.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Toriinthecat">
+<meta property="og:title" content="プログラミングは何から始める？ 初心者の最初の 3 歩">
+<meta property="og:description" content="プログラミングを始めたいけれど、何からやればいいか分からない人へ。短いプログラムを 1 つ、記号まで読むところから始めます。最初の 3 歩と、作りたい物からの言語の選び方を説明します。">
+<meta property="og:url" content="https://toriinthecat.com/piyoleap/start.html">
+<meta property="og:image" content="https://toriinthecat.com/assets/share/piyoleap-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"piyoleap","item":"https://toriinthecat.com/piyoleap/"},{"@type":"ListItem","position":2,"name":"何から始めるか","item":"https://toriinthecat.com/piyoleap/start.html"}]}</script>
+<link rel="stylesheet" href="/assets/site.css?v=04ca76635e">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top product"><div class="in">
+  <a class="logo" href="/"><img src="/assets/icons/toriinthecat-mark.webp" alt="" width="96" height="96"><b>Tori<span>in</span>thecat</b></a>
+  <nav class="nav" aria-label="Toriinthecat"><a href="/software/" aria-current="true">ソフト</a><a href="/#asks">困ったとき</a><a href="/about.html">運営について</a></nav>
+  <a class="lang" href="/en/piyoleap/start.html" hreflang="en" lang="en">English</a>
+</div></header>
+<nav class="strip" aria-label="piyoleap"><div class="in"><a href="/piyoleap/">概要</a><a href="/piyoleap/start.html" aria-current="page">何から始めるか</a><a href="/piyoleap/rust.html">Rust 入門</a></div></nav>
+<main id="main">
+<div class="in read">
+<p class="crumb"><a href="/piyoleap/"><img src="/assets/icons/piyoleap.webp" alt="" width="144" height="144">piyoleap</a></p>
+<h1>プログラミングは、何から始めればいい？</h1>
+<div class="answer"><p><b>短いプログラムを 1 つ、記号まで全部読めるようにするところからです。</b>作りたい物が決まっているなら、それに使う言語を選びます。決まっていなければ、どの言語でも、最初に覚える考え方の多くは同じです。</p></div>
+
+<h2>最初の 3&nbsp;歩</h2>
+<ol class="steps"><li><h3>読む</h3><p>3 行のプログラムを、記号の意味まで読みます。</p></li><li><h3>予想する</h3><p>動かす前に、何が出るかを考えます。外れた所が、次に覚える所です。</p></li><li><h3>少し変える</h3><p>文字や数を 1 か所だけ変えて、どう変わるかを見ます。</p></li></ol>
+
+<h2>たとえば、この 3&nbsp;行</h2>
+<pre class="term">fn main() {
+    println!("おはよう");
+}</pre>
+<ul class="files"><li><div><h3><code>fn</code></h3><p>「ここから関数を作る」という合図です。関数は、手順のまとまりです。</p></div></li><li><div><h3><code>main</code></h3><p>関数の名前です。Rust のプログラムは、main という名前の関数から始まります。</p></div></li><li><div><h3><code>{ }</code></h3><p>手順の始まりと終わりを囲みます。</p></div></li><li><div><h3><code>println!</code></h3><p>文字を画面に出して、改行します。! は、マクロという種類の印です。</p></div></li><li><div><h3><code>;</code></h3><p>1 つの文の終わりです。日本語の「。」に似ています。</p></div></li></ul>
+<p>これは Rust という言語です。<a href="https://play.rust-lang.org/" rel="noopener">Rust Playground</a> に貼り付けて「RUN」を押すと、インストールなしで動かせます。「おはよう」を別の言葉に変えて、もう一度動かしてみてください。</p>
+
+<h2>作りたい物から、言語を選ぶなら</h2>
+<ul class="files"><li><h3>Web ページの動き</h3><b>JavaScript</b></li><li><h3>データの集計、AI</h3><b>Python</b></li><li><h3>小学生と、絵で始める</h3><b>Scratch</b></li><li><h3>速い道具、サーバー、組み込み</h3><b>Rust</b></li></ul>
+<p>Rust は、覚えることが多い言語です。piyoleap は、その Rust を、はじめての人が記号から読めるように作っています。<a href="/piyoleap/rust.html">Rust 入門を読む</a></p>
+<div class="done"><h2>piyoleap を使ってみる</h2><p>学んだ規則で、文鳥の巣が動く。1 回 5 分、Rust を基礎から。</p><div class="get">
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.letrust.app" rel="noopener">Google Play で入手<small>レッスンは無料・広告なし・Android</small></a>
+</div></div>
+
+</div>
+</main>
+<footer class="foot"><div class="in">
+  <p><a href="/software/">ソフト</a> <a href="/#asks">困ったとき</a> <a href="/privacy-policy.html">プライバシーポリシー</a> <a href="/tokushoho.html">特定商取引法に基づく表記</a> <a href="/security.html">セキュリティ</a> <a href="/support.html">応援する</a></p>
+  <p><a href="https://note.com/tori_inthecat" rel="me noopener">note</a> <a href="https://x.com/tori_inthecat" rel="me noopener">X</a> <a href="https://www.instagram.com/tori_inthecat/" rel="me noopener">Instagram</a></p>
+  <p>お問い合わせ: <a href="mailto:support@toriinthecat.com">support@toriinthecat.com</a></p>
+  <p>&copy; Toriinthecat</p>
+</div></footer>
+
+</body>
+</html>

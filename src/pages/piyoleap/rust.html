@@ -1,0 +1,28 @@
+<!-- {"title":"Rust 入門を日本語で：最初の 3 行から所有権まで、わかりやすく","bare":true,"description":"Rust を日本語で学び始める人のためのページです。最初のプログラムの記号を 1 つずつ読み、所有権と借用を短い例で説明します。無料で読める日本語の資料と、スマホで続けられるアプリも紹介します。","nav":"software","section":"piyoleap","page":"rust","crumb":"Rust 入門"} -->
+<h1>Rust を日本語で学ぶ：最初の 3&nbsp;行から、所有権まで</h1>
+<div class="answer"><p><b>Rust は、日本語だけで学び始められます。</b>公式の教科書には、有志による日本語訳があり、無料で読めます。ブラウザーで動かせる場所もあるので、最初はインストールも要りません。</p></div>
+
+<h2>最初のプログラムを、1&nbsp;つずつ読む</h2>
+<pre class="term">fn main() {
+    println!("おはよう");
+}</pre>
+<ul class="files"><li><div><h3><code>fn</code></h3><p>「ここから関数を作る」という合図です。関数は、手順のまとまりです。</p></div></li><li><div><h3><code>main</code></h3><p>関数の名前です。Rust のプログラムは、main という名前の関数から始まります。</p></div></li><li><div><h3><code>{ }</code></h3><p>手順の始まりと終わりを囲みます。</p></div></li><li><div><h3><code>println!</code></h3><p>文字を画面に出して、改行します。! は、マクロという種類の印です。</p></div></li><li><div><h3><code>;</code></h3><p>1 つの文の終わりです。日本語の「。」に似ています。</p></div></li></ul>
+
+<h2 id="ownership">所有権を、わかりやすく</h2>
+<p>Rust では、値に持ち主が 1 人だけいます。次のプログラムは、2 行目で持ち主が a から b に替わるので、3 行目で a を使うとエラーになります。</p>
+<pre class="term">let a = String::from("たね");
+let b = a;
+println!("{a}");
+
+<b>error[E0382]: borrow of moved value: `a`</b></pre>
+<p>b に渡さずに、見せるだけにすると動きます。2 行目を <code>let b = &amp;a;</code> と書きます。これが「借用」です。</p>
+<p>数の <code>let a = 5;</code> なら、<code>let b = a;</code> のあとでも a を使えます。数のような小さな値は、渡すときに写しが作られるためです。</p>
+<div class="phone"><img src="/assets/piyoleap/shot2.webp" alt="piyoleap で、値の動きを図で見る画面" loading="lazy"></div>
+
+<h2>無料で読める、日本語の資料</h2>
+<ul>
+  <li><a href="https://doc.rust-jp.rs/book-ja/" rel="noopener">The Rust Programming Language 日本語版</a>：公式の教科書の翻訳。順番に読むならこれです。</li>
+  <li><a href="https://doc.rust-jp.rs/rust-by-example-ja/" rel="noopener">Rust by Example 日本語版</a>：短い例を動かしながら読めます。</li>
+  <li><a href="https://play.rust-lang.org/" rel="noopener">Rust Playground</a>：ブラウザーで Rust を動かせます（画面は英語）。</li>
+</ul>
+<p class="note">翻訳は、英語の最新版より遅れていることがあります。piyoleap は Rust の公式のアプリではなく、Rust Foundation、Rust プロジェクトとは関係がなく、承認も受けていません。</p>

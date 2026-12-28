@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>更新履歴 - Vault-ZIP - Toriinthecat</title>
+<meta name="description" content="Vault-ZIP の更新履歴。">
+<link rel="canonical" href="https://toriinthecat.com/vault-zip/history.html">
+<link rel="alternate" hreflang="ja" href="https://toriinthecat.com/vault-zip/history.html">
+<link rel="alternate" hreflang="en" href="https://toriinthecat.com/en/vault-zip/history.html">
+<link rel="alternate" hreflang="x-default" href="https://toriinthecat.com/en/vault-zip/history.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Toriinthecat">
+<meta property="og:title" content="更新履歴 - Vault-ZIP - Toriinthecat">
+<meta property="og:description" content="Vault-ZIP の更新履歴。">
+<meta property="og:url" content="https://toriinthecat.com/vault-zip/history.html">
+<meta property="og:image" content="https://toriinthecat.com/assets/share/vault-zip-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Vault-ZIP","item":"https://toriinthecat.com/vault-zip/"},{"@type":"ListItem","position":2,"name":"更新履歴","item":"https://toriinthecat.com/vault-zip/history.html"}]}</script>
+<link rel="stylesheet" href="/assets/site.css?v=04ca76635e">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top product"><div class="in">
+  <a class="logo" href="/"><img src="/assets/icons/toriinthecat-mark.webp" alt="" width="96" height="96"><b>Tori<span>in</span>thecat</b></a>
+  <nav class="nav" aria-label="Toriinthecat"><a href="/software/" aria-current="true">ソフト</a><a href="/#asks">困ったとき</a><a href="/about.html">運営について</a></nav>
+  <a class="lang" href="/en/vault-zip/history.html" hreflang="en" lang="en">English</a>
+</div></header>
+<nav class="strip" aria-label="Vault-ZIP"><div class="in"><a href="/vault-zip/">概要</a><a href="/vault-zip/download.html">ダウンロード</a><a href="/vault-zip/guide.html">使い方</a><a href="/vault-zip/faq.html">質問</a></div></nav>
+<main id="main">
+<div class="in read">
+<p class="crumb"><a href="/vault-zip/"><img src="/assets/icons/vault-zip.webp" alt="" width="144" height="144">Vault-ZIP</a></p>
+<h1>更新履歴</h1>
+<p class="lead">新しい版から順に載せます。</p>
+
+<h2>0.6.0 <small class="updated">2026年12月27日</small></h2>
+<ul>
+  <li><b>Android：アプリを閉じても、画面を消しても、作業が最後まで続くようにしました。</b> 圧縮・展開・PDF の進み具合と結果が通知で分かります。Android 16 以降では、画面の左上に「45%」のように進み具合が出ます。ロック画面の通知には、ファイル名を出しません。</li>
+  <li><b>進み具合の数を、作業の始まりから終わりまでの 1 つの数にしました。</b> 途中で 0% に戻らなくなりました。画面、タスクバー、右下の小さなパネルも同じ数です。</li>
+  <li>Linux：「このアプリについて」に「更新を確認」を付けました。押したときだけ新しい版を調べ、入れ替えのコマンドか公式サイトを案内します。</li>
+  <li>Android：コピーしたパスワードが、Android のコピーの表示に見えないようにしました。</li>
+  <li>Android：選んだファイルの名前が、番号で出ることがあった不具合を直しました。</li>
+  <li>Android：ファイルを選ぶ画面で前のフォルダーに戻ると、元の位置から見られるようにしました。</li>
+  <li>Windows：設定の書き出しなどが、260 文字を超える長い場所で失敗することがあった不具合を直しました。</li>
+  <li>Linux：導入スクリプトで .deb を削除したとき、ファイルマネージャーの右クリックの項目が残らないようにしました。</li>
+  <li>小さなパネルで、質問への答えを送れなかったときに、理由を出すようにしました。</li>
+  <li>英語の表示で、「1 items」のような件数の書き方と、文字の折り返しを直しました。</li>
+  <li>使っている部品を最新の安定版に更新しました。</li>
+  <li>台帳の保存の形式は 0.5.1 と同じです。Windows 版と Linux 版の 0.5.1 は公開を終えました。</li>
+</ul>
+
+<h2>0.5.1 <small class="updated">2026年12月27日</small></h2>
+<ul>
+  <li>Windows：アンインストールの画面で「画面の表示データも消す」を選んだとき、そのデータのフォルダーの中に、ほかのフォルダーへのリンクがあると、リンク先のファイルまで消えることがあった不具合を直しました。リンクだけを消し、リンク先には触らないようにしました。パスワードの台帳は、もともと消す対象ではありません。前の版でこの項目を選んで削除するときは、先に 0.5.1 以降に更新してください。</li>
+  <li>Windows：Visual C++ の実行用の部品（VCRUNTIME140.dll）が入っていないパソコンで、コマンドライン版（vault-zip-cli.exe）が起動しなかった不具合を直しました。Windows 11 の右クリックメニューの部品も、同じ部品がなくても読み込めるようにしました。必要な部品を中に含めたので、別に入れるものはありません。</li>
+  <li>Linux 版と Android 版の動きは、0.5.0 と同じです。版の番号をそろえました。</li>
+</ul>
+
+<h2>0.5.0 <small class="updated">2026年12月27日</small></h2>
+<ul>
+  <li><b>圧縮と展開を高速化しました。</b> 複数の CPU コアを同時に使うようにし、圧縮の計算の部品も新しくしました。Windows では、以前の版と比べて次のようになりました（既定の「速度優先」、AES-256、作った後の確認を含む）。
+    <ul>
+      <li>いろいろなファイルを混ぜたフォルダ（3,122 個、428 MB）：圧縮 <b>約 7 倍</b>（5.7 秒 → 0.8 秒）、展開 <b>約 2.4 倍</b>（4.0 秒 → 1.6 秒）</li>
+      <li>5 GB のファイル 1 つ：圧縮 <b>約 6 倍</b>（35 秒 → 5.5 秒）、展開 <b>約 3 倍</b>（12 秒 → 3.8 秒）</li>
+      <li>小さなファイル 3,000 個（1 個 4 KB）：圧縮 <b>約 10 倍</b>（3.4 秒 → 0.35 秒）、展開 <b>約 3.4 倍</b>（2.8 秒 → 0.8 秒）</li>
+      <li>作者の PC（Ryzen 5 5600X、NVMe SSD）での測定です。効果は、ファイルの中身、PC、ディスクによって変わります。5 GB のファイルは、半分が縮まないデータです。</li>
+    </ul>
+  </li>
+  <li>中身が欠けるように書き換えられた ZIP を、展開せずに止めるようにしました。</li>
+  <li>Android 版も、圧縮と展開を高速化しました。</li>
+  <li>速くするために、使うメモリが増えました（ファイル 1 つの圧縮で約 15 MB → 約 75 MB）。大きなファイルでも、大きさに合わせて増えることはありません。</li>
+  <li>アプリのアイコンを新しくしました。</li>
+  <li>Windows：インストーラーの画面を新しくしました。ボタンを 1 つ押すだけで入れられます。前の版があるときは、同じ場所にそのまま更新します。</li>
+  <li>長いパスワードを表示したとき、途中で切れずに全部読めるようにしました。</li>
+  <li>圧縮の段階の説明を、実際の速さと大きさに合わせました。</li>
+  <li>複数の圧縮ファイルをまとめて展開するとき、1 つが始められなくても残りを続け、始められなかったものを知らせるようにしました。</li>
+  <li>RAR の一部のファイルが、別のファイルの中身で展開されることや、リンクがあると全体が失敗することがあった不具合を直しました。</li>
+  <li>壊れた 7z の展開を、最初の失敗ですぐに止めるようにしました。</li>
+  <li>複数の処理を同時に行うときの、空き容量の確認を直しました。</li>
+  <li>Windows：260 文字を超える長い場所でも、ZIP と PDF の作成、展開したファイルの移動、台帳のバックアップができるようにしました。</li>
+  <li>Windows：アプリのアイコンに落としたファイルを、画面に落としたときと同じように扱うようにしました。</li>
+  <li>Windows、Linux：小さなパネルの「共有」を押したあと、パネルが途中で閉じないようにしました。完了の通知を切っているときに出る文も、実際の動きに合わせました。</li>
+  <li>コマンドライン：出力の受け手が先に閉じても、成功した処理の終了コードが変わらないようにしました。</li>
+  <li>使っている部品を最新の安定版に更新しました。</li>
+  <li>台帳の保存の形式は 0.4.0 と同じです。Windows 版と Linux 版の 0.4.0 は公開を終えました。</li>
+</ul>
+
+<h2>0.4.0 <small class="updated">2026年12月20日</small></h2>
+<ul>
+  <li><b>展開に失敗したとき、理由と次の手が分かるようにしました。</b>「ほかのアプリがファイルを使用中」「この場所に書き込む権限がない」などの理由と、展開先を出します。途中まで展開できたときは、その件数も出します。Windows と Linux の小さなパネルには「もう一度」のボタンを付けました。</li>
+  <li>ファイルをほかのアプリ（ウイルス対策ソフトなど）が一瞬使っているだけで展開が失敗することがあった不具合を直しました。空くまで少し待ってから続けます。</li>
+  <li>パスワードの入れ直しなどで展開をやり直すと、選んだ場所ではなく設定の展開先に出ることがあった不具合を直しました。</li>
+  <li>起動の直後に頼んだ圧縮や展開が始まらないことや、1 件の失敗で残りが始まらないことがあった不具合を直しました。</li>
+  <li>展開先に直接展開したとき、「(2)」を付けて保存した件数など、実際の結果を出すようにしました。</li>
+  <li>極端に大きく膨らむ ZIP を、ZIP 全体の比率でも止めるようにしました。</li>
+  <li>Windows：インストールのときに右クリックメニューの部品が新しくならなかった場合、そのことと直し方を知らせます。</li>
+  <li>コマンドライン：複数の PDF で <code>--purge</code> を使い、ごみ箱へ移せない元のファイルが残ったとき、終了コード 4 を返します。<code>policy</code> は、読み取れなかった管理者の設定も <code>ignored</code> に出します。</li>
+  <li>台帳の保存の形式は 0.3.1 と同じです。Windows 版と Linux 版の 0.3.1 は公開を終えました。</li>
+</ul>
+
+<h2>0.3.1 <small class="updated">2026年12月19日</small></h2>
+<ul>
+  <li>Android：圧縮・展開が長引いたときに「応答なし」と出にくいように、処理を見直しました。</li>
+  <li>Android：ファイルとフォルダを、長押しでまとめて選んで 1 つの ZIP にできます。別のフォルダへ移っても選んだままです（Android 11 以降。「すべてのファイルへのアクセス」の許可が必要です）。</li>
+  <li>Android：はじめての起動で、使い方の案内のあとに、ファイルへのアクセスと新しい ZIP のパスワードを決める画面を出します。どちらも飛ばせます。</li>
+  <li>Windows、Linux：版の番号を Android 版と揃えました。使い方や画面は 0.3.0 と変わりません。</li>
+  <li>台帳の保存の形式は 0.3.0 と同じです。Windows 版と Linux 版の 0.3.0 は公開を終えました。</li>
+</ul>
+
+<h2>0.3.0 <small class="updated">2026年12月18日</small></h2>
+<ul>
+  <li>はじめて起動したときに、使い方の案内（4 枚）を出すようにしました。あとからヘルプの「はじめに」でもう一度見られます。</li>
+  <li>画面の部品を使いやすく揃えました：共有のメニュー、保存したパスワードの削除（閉じるまでは元に戻せます）、作成カードの「クリア」の取り消し、パスワードの方式の選び方、長さの数の入力欄。PDF の作成カードも同じ形にしました。</li>
+  <li>台帳の保存の形式は 0.2.1 と同じです。0.2.1 は公開を終えました。</li>
+</ul>
+<h2>0.2.1 <small class="updated">2026年12月7日</small></h2>
+<ul>
+  <li>使っている部品（Tauri 2.13、ZIP・7z・RAR・PDF の処理の部品など）を最新の安定版に更新しました。使い方や画面は変わりません。</li>
+  <li>台帳の保存の形式は 0.2.0 と同じです。0.2.0 は公開を終えました。</li>
+</ul>
+
+<h2>0.2.0 <small class="updated">2026年11月23日</small></h2>
+<ul>
+  <li><b>Android：バックアップなどを保存できないことがあった不具合を直しました。</b>保存の画面で保存先の一覧（左上の ☰）が出ず、ダウンロードから動けませんでした。ダウンロードのフォルダーが無いデバイスでは、書き出しに失敗していました。内部ストレージの好きな場所へ保存できます。</li>
+  <li>台帳の備えの名前と設定の画面を、何を守るのかが分かるように整理しました：「台帳の鍵の控え」（鍵だけ。旧「回復キー」）と「台帳の自動コピー」（中身だけ。旧「自動バックアップ」）は 2 つで 1 組、「鍵ごとバックアップ」（両方を 1 つのファイルに。旧「丸ごとバックアップ」）は 1 つで戻せます。設定は「自動で守る」「鍵ごとバックアップ」「復元する」の 3 つに分けました。</li>
+  <li>コマンドの名前を変えました：<code>recovery-key export</code> は <code>key-copy export</code>、<code>backup restore</code> は <code>auto-copy restore --key-copy … --copy …</code> です。JSON の警告と <code>status</code> の項目の名前も変わりました（<code>KEY_COPY_MISSING</code> など）。</li>
+  <li>Android：「すべてのファイルへのアクセス」は、スイッチではなく、実際の状態とボタンで表示します。</li>
+  <li>Android：画面の下の「検索」をなくしました。台帳は「台帳」の検索欄、設定は「設定を検索」で探せます。</li>
+  <li>Android：メール文面の設定で、プレビューが画面の右にはみ出していたのを直しました。</li>
+  <li>1.0.0 より前の版では、台帳の保存の形式やコマンドが、前の版との互換なしに変わることがあります。0.1.0 は公開を終えました。</li>
+</ul>
+
+<h2>0.1.0 <small class="updated">2026年11月6日</small></h2>
+<ul>
+  <li>Android 版を Google Play で公開しました。</li>
+  <li>最初の公開版です。</li>
+  <li>パスワード付き（AES-256）の ZIP を作り、取り出せます。パスワードは台帳に残します。</li>
+  <li>PDF にパスワードをかけられます。</li>
+  <li>ファイルを、拡張子ではなく中身から識別します。</li>
+  <li>コマンドライン版（<code>vault-zip-cli</code>）で、自動化にも使えます。</li>
+  <li>画面は日本語と英語で表示できます（設定で切り替え）。</li>
+  <li>新しいアイコンになりました。</li>
+  <li>ポータブル版は、パスフレーズを「なし」にもできます。</li>
+  <li>パスワードの入力欄に、表示を切り替える目のアイコンを付けました。</li>
+  <li>中身が 1 つだけの ZIP は、その名前のフォルダーを作らずに展開します（設定でオフにできます）。</li>
+</ul>
+
+<h3>2026年11月22日の更新（ビルド 7）</h3>
+<ul>
+  <li>右クリックと右ドラッグのメニューで、フォルダーを作って展開する項目の名前を「同名フォルダーに展開」にそろえました。メニューには圧縮ファイルの名前を出しません（Windows、Linux）。</li>
+  <li>設定の「右クリックメニュー」を見やすくしました。右クリック・右ドラッグ・PDF のメニューごとに折りたためるカードにまとめ、各項目に何をするかの説明を付けました。</li>
+</ul>
+
+<h3>2026年11月22日の更新（ビルド 6）</h3>
+<ul>
+  <li>展開先を決まったフォルダーや毎回選ぶ設定にしていても、中身が 1 つのフォルダーだけの圧縮ファイルで「資料\資料」のように二重にならないようにしました。Thumbs.db などの付属ファイルは数えません。</li>
+  <li>同じ名前のフォルダーがあるときも、設定の「同じ名前のファイルがあるとき」（新しい方に番号を付ける・古い方の名前を変える・上書きする）に従うようにしました。</li>
+  <li>右クリックと右ドラッグのメニューに行き先を出しました：「「資料」に展開」と「ここに展開」。1 ファイルだけのときの「個別に圧縮」と、フォルダーだけのときの「何のファイルか調べる」は出しません（Windows 11）。</li>
+  <li>Android 版：設定で「すべてのファイルへのアクセス」をオンにすると、内部ストレージのファイルをその場で展開・圧縮し、元と同じフォルダーに保存できます（保存先を毎回選ばなくてよくなります）。</li>
+  <li>Android 版：ファイルアプリの「アプリで開く」で Vault-ZIP を選べるようにしました。開いた圧縮ファイルは「展開する」を押すまで何も書き出しません。</li>
+</ul>
+<p>そのほかの直し：</p>
+<ul>
+  <li>アプリを閉じる直前に届いた展開の依頼が、実行されずに消えることがある問題を直しました。</li>
+</ul>
+
+<h3>2026年11月19日の更新（ビルド 5）</h3>
+<p>画面を全体に見直しました。</p>
+<ul>
+  <li>圧縮・展開・PDF の結果を、同じ形のカードで表示します。パスワード、注意、詳細が決まった場所に出ます。</li>
+  <li>ZIP を作るとき、パスワードを付けるかどうかを最初の 1 回だけ聞きます（はじめは「付けない」）。付け方は、作成のカードと設定で変えられます。</li>
+  <li>台帳：行ごとにコピーのボタンを付けました。行を選ぶと、パスワード・メモ・ファイル・詳細が横に並びます。並べ替えは選ぶ欄になりました。</li>
+  <li>使い方のページ（F1）と、キーボードの近道の一覧（?）を加えました。Ctrl+1〜4 で画面を切り替えられます。</li>
+  <li>お知らせを表示しておく時間を、設定で選べるようにしました。</li>
+  <li>読み上げソフトとキーボードで使いやすくしました（入力欄の見出し、画面ごとの見出し、閉じたあとの位置）。動きを減らす設定にも従います。</li>
+  <li>Android 版：戻るボタンで、開いた画面や窓を 1 つずつ戻れるようにしました。</li>
+  <li>英語の画面で、日付・数・一覧の書き方を言語に合わせました。</li>
+  <li>使っている部品をすべて最新版にしました（安全上の更新を含みます）。</li>
+</ul>
+<p>そのほかの直し：</p>
+<ul>
+  <li>Windows：更新したときに、右クリックのメニューが古いまま残ることがある問題を直しました。新しいメニューは、サインインし直すと使えます。</li>
+  <li>Android 版：「このアプリについて」にビルド番号が出るようにしました。</li>
+  <li>Android 版：アプリが異常終了したときの報告から、原因を調べやすくしました（外に送るものは増えていません）。</li>
+</ul>
+
+<h3>2026年11月8日の更新（ビルド 4）</h3>
+<ul>
+  <li>設定を、やりたいことごとの 11 の分類に整理しました。スマホでは一覧から選ぶ形になり、設定の検索もできます。あまり変えない項目は「詳細設定」にまとめました。</li>
+  <li>右クリックと右ドラッグのメニューに出す項目を、1 つずつ選べるようにしました（Windows・Linux）。</li>
+  <li>右ドラッグのメニューに「ここに個別に圧縮」を加えました（Windows）。</li>
+  <li>圧縮ファイルの中にリンク（シンボリックリンクなど）があっても、展開を止めずに、リンクだけを作らずに展開するようにしました。作らなかったリンクは一覧で知らせます。</li>
+  <li>Android 版：共有メニューから開いたときに起動しないことがある問題を直しました。PDF の暗号化で扱える大きさを 128 MB までに広げました。</li>
+</ul>
+<nav class="more" aria-label="Vault-ZIP のページ"><h2>Vault-ZIP のページ</h2><p><a href="/vault-zip/">概要</a> <a href="/vault-zip/specs.html">機能と仕様</a> <a href="/vault-zip/robust.html">安心の工夫</a> <a href="/vault-zip/compare.html">くらべてみる</a> <a href="/vault-zip/download.html">ダウンロード</a> <a href="/vault-zip/guide.html">使い方</a> <a href="/vault-zip/cli.html">コマンドライン版</a> <a href="/vault-zip/faq.html">質問</a> <a href="/vault-zip/history.html" aria-current="page">更新履歴</a> <a href="/vault-zip/license.html">ライセンス</a> <a href="/vault-zip/privacy.html">プライバシー</a></p></nav>
+</div>
+</main>
+<footer class="foot"><div class="in">
+  <p><a href="/software/">ソフト</a> <a href="/#asks">困ったとき</a> <a href="/privacy-policy.html">プライバシーポリシー</a> <a href="/tokushoho.html">特定商取引法に基づく表記</a> <a href="/security.html">セキュリティ</a> <a href="/support.html">応援する</a></p>
+  <p><a href="https://note.com/tori_inthecat" rel="me noopener">note</a> <a href="https://x.com/tori_inthecat" rel="me noopener">X</a> <a href="https://www.instagram.com/tori_inthecat/" rel="me noopener">Instagram</a></p>
+  <p>お問い合わせ: <a href="mailto:support@toriinthecat.com">support@toriinthecat.com</a></p>
+  <p>&copy; Toriinthecat</p>
+</div></footer>
+
+</body>
+</html>

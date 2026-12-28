@@ -1,0 +1,138 @@
+<!-- {"title":"Vault-ZIP - zip tool, free for individuals (password ZIP, RAR, 7z)","bare":true,"description":"Makes password-protected ZIPs and opens RAR and 7z. For Windows 10/11, Linux and Android. No ads, free for individuals even at work. The password of every ZIP it makes is kept in an encrypted ledger.","nav":"software","section":"vault-zip","page":"index","wide":true} -->
+<section class="hero"><div class="in cols">
+<div>
+<!-- id:vault-zip -->
+<p class="catch">Simple, so you never get lost.<br>From everyday files to office work, it has you covered.</p>
+<p>Makes password-protected ZIPs and records each password by itself. Opens RAR and 7z too.</p>
+<!-- get:vault-zip -->
+<p class="also">No ads. No account. <a href="/en/vault-zip/download.html#files">Other systems and portable</a></p>
+<div class="tell" data-for="windows linux android">
+<p data-for="windows"><b>Note: there is no code signature yet, so you may see a warning, but it works fine.</b> <a href="/en/vault-zip/download.html#first-start">How to go on, and how to check the file</a></p>
+<p>{{version}} is a test version. Please keep a backup of important files first. If you find a problem, please tell us by <a href="mailto:support@toriinthecat.com">email</a>.</p>
+</div>
+</div>
+<div><!-- picture:vault-zip --></div>
+</div><div class="in"><!-- started --></div></section>
+<section class="sec alt"><div class="in">
+<h2>You may forget the password. Vault-ZIP won't</h2>
+<p>The password of every ZIP goes into an encrypted ledger with the date, the file name and your note. The ledger stays on your device.</p>
+<div class="shots">
+  <figure><img src="/assets/vault-zip/en/main.webp" alt="The main window of Vault-ZIP: Compress on the left, Extract on the right" loading="lazy"><figcaption>Main window. Drop a file to start</figcaption></figure>
+  <figure><img src="/assets/vault-zip/en/ledger.webp" alt="A list of the ZIPs made and their passwords, with the passwords hidden" loading="lazy"><figcaption>Password ledger</figcaption></figure>
+  <figure><img src="/assets/vault-zip/en/quick.webp" alt="The small panel after compressing from a right-click" loading="lazy"><figcaption>The small panel after a right-click</figcaption></figure>
+  <figure><img src="/assets/vault-zip/en/identify.webp" alt="A file named .dat, recognized as PNG from its content" loading="lazy"><figcaption>What a file is</figcaption></figure>
+</div>
+</div></section>
+<section class="sec"><div class="in">
+<h2>Fast at zipping and unzipping</h2>
+<p>We compared it with four widely used compression tools, on the same PC with the same files.</p>
+<ul class="figures">
+  <li><span>Compressing</span><b>4.8–7.0×</b><small>as fast, on average</small></li>
+  <li><span>Extracting</span><b>3.4–7.2×</b><small>as fast, on average</small></li>
+</ul>
+<p class="speed-h">Time to compress 3,122 mixed files, 428 MB</p>
+<ul class="speed x">
+  <li class="us"><span>Vault-ZIP <small>Fast (default)</small></span><span>0.82 s</span><i style="width:8.0%"></i></li>
+  <li class="us"><span>Vault-ZIP <small>Normal</small></span><span>1.09 s</span><i style="width:10.6%"></i></li>
+  <li><span>Tool A</span><span>6.21 s</span><i style="width:59.9%"></i></li>
+  <li><span>Tool C</span><span>6.80 s</span><i style="width:65.6%"></i></li>
+  <li><span>Tool B</span><span>7.65 s</span><i style="width:73.8%"></i></li>
+  <li><span>Tool D</span><span>10.4 s</span><i style="width:100.0%"></i></li>
+</ul>
+<p><b>Against the ZIP feature built into Windows 11, it was 10.8 times faster at compressing and 9.3 times faster at extracting</b> (ZIPs without a password, on average). <a href="/en/vault-zip/compare.html#windows">See the results&nbsp;→</a></p>
+<p>Vault-ZIP uses several CPU cores at once, and we used AI to tune which components to combine, and how, for speed. AI was used only in development; there is no AI in the app.</p>
+<p class="note">Measured in December 2026 on one PC of ours (Ryzen 5 5600X, NVMe SSD, Windows 11). The averages are for the "Normal" level. Tool A was faster at compressing many small files.</p>
+<p><a href="/en/vault-zip/compare.html#speed">Every result, including where it loses, and how we measured →</a></p>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>Does this sound familiar?</h2>
+<!-- asks:vault-zip -->
+</div></section>
+<section class="sec"><div class="in">
+<h2>What Vault-ZIP does for you</h2>
+<ul class="pillars">
+  <li><b>Simple</b>One right-click to compress. Every password goes into the ledger automatically, so it works without setting anything up, and your own ZIP files open without typing.</li>
+  <li><b>Secure</b>AES-256 encryption, and the ledger itself is encrypted. Each new ZIP is read back to make sure every file comes out as it went in. Written in Rust.</li>
+  <li><b>No connection on its own</b>No automatic update check, no usage reports. Measured: zero outside connections.</li>
+  <li><b>No ads</b>No advertising, and nothing that tracks you.</li>
+</ul>
+<p><a href="/en/vault-zip/robust.html">Built with care →</a></p>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>Supported formats</h2>
+<table>
+  <tbody>
+    <tr><th>Extracts</th><td>ZIP, RAR (RAR5 too), 7z, tar, tar.gz, tar.bz2, tar.xz, tar.zst, gz, bz2, xz, zst, CAB and MSI. Password-protected ZIP, RAR and 7z files open too, if you know the password.</td></tr>
+    <tr><th>Creates</th><td>ZIP (with an AES-256 password, or without one)</td></tr>
+    <tr><th>Does not do</th><td>Create RAR or 7z files, or open archives split into several files</td></tr>
+  </tbody>
+</table>
+<p>Formats are recognized by content, not by extension (<a href="/en/vault-zip/specs.html">full features and specs →</a>).</p>
+</div></section>
+<section class="sec"><div class="in">
+<h2>Features</h2>
+<h3>Compress</h3>
+<ul class="features">
+  <li><b>Password-protected ZIP files</b>Encrypted with AES-256 (WinZip AES). They open in tools that support it, such as 7-Zip and Windows 11 File Explorer.</li>
+  <li><b>Straight from a right-click</b>Compress, extract and identify from File Explorer's right-click menu, including the new Windows 11 menu.</li>
+  <li><b>Passwords for PDFs, too</b>Adds an AES-256 password to a PDF and records it in the ledger.</li>
+</ul>
+<h3>Extract</h3>
+<ul class="features">
+  <li><b>See what is inside first</b>Lists the contents of a ZIP, 7z or RAR without extracting.</li>
+  <li><b>Fewer garbled names</b>Japanese names from older Windows tools and names from a Mac are made consistent when extracting.</li>
+  <li><b>Careful with suspicious files</b>Stops files that would be written outside the folder and archives that grow huge when opened. Names that disguise an extension with invisible characters are replaced, and you are told.</li>
+  <li><b>What is this file?</b>Tells a file's type from its content, not its extension, and which apps usually open it. The file is not opened.</li>
+  <li><b>No silent overwriting</b>If a name is taken, the initial setting adds "&nbsp;(2)" and keeps both. You can choose to overwrite in the settings.</li>
+</ul>
+<h3>Remember passwords</h3>
+<ul class="features">
+  <li><b>A password ledger</b>Each password is kept with its date, file name and a note. The ledger is encrypted and stored only on the device you use.</li>
+  <li><b>Passwords kept from other eyes</b>An identity check before a password is shown, and an option to keep it out of screen sharing. A copied password is cleared after a while.</li>
+  <li><b>Ready for the worst</b>A ledger key copy with automatic ledger copies keeps you covered every day; a backup with key moves the ledger to a new PC.</li>
+</ul>
+<h3>Use it at work</h3>
+<ul class="features">
+  <li><b>For automation, too</b>Comes with a command-line version for RPA and AI agents. Passwords are passed in a way that leaves no record.</li>
+  <li><b>A portable version</b>Runs from a folder you can carry around, without installing.</li>
+  <li><b>For organizations</b>Administrators can set rules for everyone, such as "no ZIP without a password" (license required).</li>
+</ul>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>System requirements and price</h2>
+<table>
+  <tbody>
+    <tr><th>Latest version</th><td>{{version}} ({{date}}, build {{build}})</td></tr>
+    <tr><th>Systems</th><td>Windows 10 or later (64-bit, x64)<br>Linux (64-bit, x64; Debian, Ubuntu, Linux Mint and the like)<br>Android (Google Play)<br>macOS and iOS are in preparation. The screens and the steps are the same on every system.</td></tr>
+    <tr><th>Price</th><td>Free for individuals (work use included) and schools. Organizations (companies, government, incorporated non-profits): 1,000 yen per PC (<a href="/en/vault-zip/license.html">license</a>)</td></tr>
+    <tr><th>Language</th><td>Japanese and English (switch in the settings)</td></tr>
+  </tbody>
+</table>
+<!-- get:vault-zip -->
+<!-- also:vault-zip -->
+</div></section>
+<section class="sec"><div class="in">
+<h2>Questions and answers</h2>
+<dl class="faq">
+  <dt>Can a ZIP made by Vault-ZIP be opened on a PC without Vault-ZIP?</dt>
+  <dd>Yes. Any tool that supports AES-256 encrypted ZIP files opens it with the password. We have checked 7-Zip and Windows 11 File Explorer.</dd>
+  <dt>Are my files or passwords sent over the internet?</dt>
+  <dd>No. Vault-ZIP never sends your files, passwords or ledger anywhere without your action, and there is no account (<a href="/en/vault-zip/privacy.html">privacy</a>).</dd>
+</dl>
+<p><a href="/en/vault-zip/faq.html">More questions and answers →</a></p>
+
+<div class="maker-note">
+  <p class="maker-note-title">About this software</p>
+  <p>A ZIP with a password is handy, but if the password is lost, nobody can get the contents back. That is why Vault-ZIP began with remembering it properly.</p>
+  <p>You trust it with files that matter, so we take care over the parts you do not see, and test them. How it is made and tested is in our development journal on note (in Japanese).</p>
+</div>
+</div></section>
+<section class="sec alt"><div class="in">
+<h2>Please note</h2>
+<ul>
+  <li>If the ledger's key, the ledger key copy and every backup with key are lost, nobody can open the ledger, including us. Set up a key copy with automatic copies, or write a backup with key.</li>
+  <li>If you forget a ZIP's password and it is not in the ledger, nobody can get the contents back, including us.</li>
+</ul>
+
+<!-- support:card -->
+</div></section>

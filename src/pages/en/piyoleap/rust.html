@@ -1,0 +1,28 @@
+<!-- {"title":"Learn Rust in Japanese: from three lines to ownership","bare":true,"description":"For people starting Rust in Japanese: the first program read symbol by symbol, ownership and borrowing in a short example, free material in Japanese, and an app for your phone.","nav":"software","section":"piyoleap","page":"rust","crumb":"Rust basics"} -->
+<h1>Learn Rust in Japanese: from three lines to ownership</h1>
+<div class="answer"><p><b>You can start Rust entirely in Japanese.</b> The official book has a free Japanese translation by volunteers, and you can run code in the browser, so there is nothing to install at first.</p></div>
+
+<h2>Read your first program, piece by piece</h2>
+<pre class="term">fn main() {
+    println!("Hello");
+}</pre>
+<ul class="files"><li><div><h3><code>fn</code></h3><p>Says that a function starts here. A function is a set of steps.</p></div></li><li><div><h3><code>main</code></h3><p>The function's name. A Rust program starts from the function named main.</p></div></li><li><div><h3><code>{ }</code></h3><p>Mark where the steps begin and end.</p></div></li><li><div><h3><code>println!</code></h3><p>Shows text and ends the line. The ! marks it as a macro.</p></div></li><li><div><h3><code>;</code></h3><p>Ends a statement, much like a full stop.</p></div></li></ul>
+
+<h2 id="ownership">Ownership in plain words</h2>
+<p>In Rust each value has exactly one owner. Here the owner changes from a to b on the second line, so using a on the third line is an error.</p>
+<pre class="term">let a = String::from("seed");
+let b = a;
+println!("{a}");
+
+<b>error[E0382]: borrow of moved value: `a`</b></pre>
+<p>Lend it instead of giving it away, and it works: write the second line as <code>let b = &amp;a;</code>. That is borrowing.</p>
+<p>With a number, <code>let a = 5;</code>, you can still use a after <code>let b = a;</code>. Small values such as numbers are copied when you hand them over.</p>
+<div class="phone"><img src="/assets/piyoleap/shot2.webp" alt="Watching values move in piyoleap (in Japanese)" loading="lazy"></div>
+
+<h2>Free material in Japanese</h2>
+<ul>
+  <li><a href="https://doc.rust-jp.rs/book-ja/" rel="noopener">The Rust Programming Language 日本語版</a>: the official book, translated.</li>
+  <li><a href="https://doc.rust-jp.rs/rust-by-example-ja/" rel="noopener">Rust by Example 日本語版</a>: short examples you can run.</li>
+  <li><a href="https://play.rust-lang.org/" rel="noopener">Rust Playground</a>: runs Rust in the browser.</li>
+</ul>
+<p class="note">The translations can lag behind the English originals. piyoleap is not an official Rust app and is not affiliated with or endorsed by the Rust Foundation or the Rust Project.</p>

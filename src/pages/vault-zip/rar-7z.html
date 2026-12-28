@@ -1,0 +1,40 @@
+<!-- {"title": "RAR・7z ファイルを解凍する方法（Windows・Android）", "bare": true, "description": "RAR や 7z は、新しい Windows 11 なら標準機能で開けます。パスワード付きのものや Android では、Vault-ZIP で解凍できます。手順と、開けないときの原因を説明します。", "nav": "software", "section": "vault-zip", "page": "guide", "crumb": "RAR・7z を解凍する方法"} -->
+<h1>RAR・7z ファイルを解凍する方法</h1>
+<div class="answer">
+  <p><b>新しい Windows 11（24H2 以降）なら、パスワードの付いていない RAR と 7z は、標準の機能で開けます。</b>ダブルクリックして、中身を取り出してください（<a href="https://support.microsoft.com/help/14200" rel="noopener">Microsoft サポート</a>）。</p>
+  <p>パスワード付きの RAR・7z は、標準の機能では対応外です。Vault-ZIP なら、Windows でも、Linux でも、Android でも開けます。</p>
+</div>
+
+<h2>Windows で解凍する</h2>
+<ol>
+  <li><a href="/vault-zip/download.html">Vault-ZIP を入れます</a>（個人は無料です）。</li>
+  <li>RAR か 7z のファイルを右クリックして、「同名フォルダーに展開」を選びます。同じ名前のフォルダーができて、その中に入ります。中身が 1 つだけなら、フォルダーを作らずに取り出します。</li>
+  <li>パスワード付きなら、入力を求められます。入れたパスワードは、台帳に残すこともできます。</li>
+</ol>
+<figure class="shot"><img src="/assets/vault-zip/main.webp" alt="Vault-ZIP のメイン画面。右側の「ファイルを展開」から選べる" loading="lazy" width="2376" height="770"><figcaption>画面の「展開」に、ファイルを置いても始まります</figcaption></figure>
+
+<h2>スマートフォン（Android）で解凍する</h2>
+<ol>
+  <li><a href="https://play.google.com/store/apps/details?id=com.vaultzip.app" rel="noopener">Google Play</a> から Vault-ZIP を入れます。</li>
+  <li>「ファイルを展開」を押して、RAR か 7z のファイルを選びます。メールやチャットのファイルは、「共有」から「Vault-ZIP で展開」を選びます。</li>
+</ol>
+
+<h2>開けないとき</h2>
+<table>
+  <thead><tr><th>こんなとき</th><th>原因と、できること</th></tr></thead>
+  <tbody>
+    <tr><td>「.part1.rar」「.7z.001」のように、番号の付いたファイルがいくつもある</td><td>1 つの圧縮ファイルを分けたものです。<b>Vault-ZIP は対応していません。</b>7-Zip など、分割に対応したソフトを使ってください</td></tr>
+    <tr><td>拡張子が違う、付いていない</td><td>Vault-ZIP は、名前ではなく中身で形式を見分けるので、そのまま開けます。何のファイルか、調べるだけのこともできます</td></tr>
+    <tr><td>途中で「壊れている」と出る</td><td>ダウンロードが途中で切れていることがあります。もう一度受け取ってください</td></tr>
+    <tr><td>LZH や ISO のファイル</td><td>はじめの設定では開けません。Windows では、7-Zip などを Vault-ZIP の設定で登録すると開けます</td></tr>
+  </tbody>
+</table>
+
+<h2>対応している形式</h2>
+<p>ZIP、RAR（1.5〜7、RAR5）、7z、tar、tar.gz、tar.bz2、tar.xz、tar.zst、gz、bz2、xz、zst、CAB、MSI です。RAR と 7z は、開くだけです。Vault-ZIP が作れるのは ZIP だけです。</p>
+
+<h2>あわせて読む</h2>
+<ul>
+  <li><a href="/vault-zip/mojibake.html">ZIP を解凍したら、ファイル名が文字化けするとき</a></li>
+  <li><a href="/vault-zip/robust.html">届いたファイルを開くときの、Vault-ZIP の備え</a></li>
+</ul>

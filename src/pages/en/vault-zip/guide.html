@@ -1,0 +1,49 @@
+<!-- {"title": "How to use - Vault-ZIP", "description": "How to use Vault-ZIP: compress, extract, the ledger, the right-click menu and the command line.", "nav": "software", "section": "vault-zip", "page": "guide"} -->
+<h1>How to use</h1>
+<p class="lead">The common tasks, step by step.</p>
+<p>Looking for something in particular? Start here.</p>
+<ul>
+  <li><a href="/en/vault-zip/zip-password.html">How to password-protect a ZIP file</a></li>
+  <li><a href="/en/vault-zip/rar-7z.html">How to open RAR and 7z files</a></li>
+  <li><a href="/en/vault-zip/mojibake.html">When file names are garbled after unzipping</a></li>
+  <li><a href="/en/vault-zip/forgot-password.html">If you forgot a ZIP password</a></li>
+</ul>
+
+<h2>Make a ZIP</h2>
+<ol>
+  <li>Drag files or folders onto the Vault-ZIP window, or right-click them in File Explorer and choose "Compress with Vault-ZIP".</li>
+  <li>Choose how to set the password: generate a new one, use one you set up before, type one each time, or none (the default is in the settings).</li>
+  <li>Press compress. The ZIP is written and its password is recorded in the ledger.</li>
+</ol>
+<p class="note">To make one ZIP per item, use "Compress each separately with Vault-ZIP".</p>
+<figure class="shot"><img src="/assets/vault-zip/en/main.webp" alt="Main window: drag onto the left card, &quot;Compress&quot;, or use the buttons" loading="lazy"><figcaption>Main window: drag onto the left card, "Compress", or use the buttons</figcaption></figure>
+<figure class="shot"><img src="/assets/vault-zip/en/quick.webp" alt="The small panel after compressing from a right-click. The password is copied and cleared after a while" loading="lazy"><figcaption>The small panel after compressing from a right-click. The password is copied and cleared after a while</figcaption></figure>
+
+<h2>Open a ZIP (extract)</h2>
+<ol>
+  <li>Drag the archive onto the window, or right-click it and choose "Extract to folder with same name" (a folder named after the archive) or "Extract here".</li>
+  <li>ZIP files made by Vault-ZIP open with the ledger's password. For other archives, type the password.</li>
+  <li>If a file with the same name already exists, the new file gets " (2)" added by default (this is a setting).</li>
+</ol>
+<figure class="shot"><img src="/assets/vault-zip/en/main.webp" alt="The right card, &quot;Extract&quot;. &quot;What is this file?&quot; is here too" loading="lazy"><figcaption>The right card, "Extract". "What is this file?" is here too</figcaption></figure>
+
+<h2>Look up a password (the ledger)</h2>
+<p>The ledger lists the ZIP files you made; search by name or date. You may be asked to confirm it is you before a password is shown or copied. A copied password is cleared from the clipboard after a while.</p>
+<figure class="shot"><img src="/assets/vault-zip/en/ledger.webp" alt="The password ledger. Passwords stay hidden until you reveal one" loading="lazy"><figcaption>The password ledger. Passwords stay hidden until you reveal one</figcaption></figure>
+
+<h2>Keep the ledger safe</h2>
+<p>Get ready under Settings → "Ledger and backups". For everyday safety, set up a ledger key copy (the key alone) together with automatic ledger copies (the contents alone); restoring needs both. When you change PCs, write a backup with key (both in one file) and restore it on the new PC.</p>
+<figure class="shot"><img src="/assets/vault-zip/en/backup.webp" alt="Getting ready not to lose passwords: a ledger key copy and automatic ledger copies" loading="lazy"><figcaption>Getting ready not to lose passwords: a ledger key copy and automatic ledger copies</figcaption></figure>
+
+<h2>Add a password to a PDF</h2>
+<p>Drag a PDF onto the window, or right-click it and choose "Encrypt a PDF with Vault-ZIP". The password is recorded in the ledger.</p>
+<figure class="shot"><img src="/assets/vault-zip/en/pdf.webp" alt="The PDF screen: drop a PDF here or use the button" loading="lazy"><figcaption>The PDF screen: drop a PDF here or use the button</figcaption></figure>
+
+<h2>What is this file?</h2>
+<p>Right-click a file and choose "Find out what the file is with Vault-ZIP". A small window shows the type guessed from the content and which apps usually open it. It is not a safety verdict.</p>
+<figure class="shot"><img src="/assets/vault-zip/en/identify.webp" alt="The small result window. The file is named .dat, but its content says PNG" loading="lazy"><figcaption>The small result window. The file is named .dat, but its content says PNG</figcaption></figure>
+
+<h2>Command line</h2>
+<p><code>vault-zip-cli.exe</code> is in the install folder. Passwords are never written on the command line; pass them through standard input.</p>
+<pre><code>vault-zip-cli compress -i folder -o archive.zip --json</code></pre>
+<p><a href="/en/vault-zip/cli.html">Commands and exit codes →</a></p>

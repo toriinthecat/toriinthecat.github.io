@@ -1,0 +1,49 @@
+<!-- {"title": "使い方 - Vault-ZIP", "description": "Vault-ZIP の使い方。圧縮、展開、台帳、右クリックメニュー、コマンドライン版。", "nav": "software", "section": "vault-zip", "page": "guide"} -->
+<h1>使い方</h1>
+<p class="lead">よく使う操作を順に説明します。</p>
+<p>知りたいことが決まっているときは、こちらからどうぞ。</p>
+<ul>
+  <li><a href="/vault-zip/zip-password.html">パスワード付き ZIP の作り方</a></li>
+  <li><a href="/vault-zip/rar-7z.html">RAR・7z ファイルを解凍する方法</a></li>
+  <li><a href="/vault-zip/mojibake.html">ZIP を解凍したら、ファイル名が文字化けするとき</a></li>
+  <li><a href="/vault-zip/forgot-password.html">ZIP のパスワードを忘れたとき</a></li>
+</ul>
+
+<h2>ZIP を作る</h2>
+<ol>
+  <li>Vault-ZIP の画面に、ファイルやフォルダーをドラッグします。エクスプローラーで右クリックし、「Vault-ZIPで圧縮」を選んでもかまいません。</li>
+  <li>パスワードの付け方を選びます。新しく作る、決めておいたものを使う、毎回入力する、付けない、から選べます（既定は設定で決めます）。</li>
+  <li>「圧縮」を押すと ZIP ができ、パスワードが台帳に記録されます。</li>
+</ol>
+<p class="note">選んだものを 1 つずつ別の ZIP にしたいときは「個別に圧縮」を使います。</p>
+<figure class="shot"><img src="/assets/vault-zip/main.webp" alt="メイン画面。左の「圧縮」にドラッグするか、ボタンで選びます" loading="lazy"><figcaption>メイン画面。左の「圧縮」にドラッグするか、ボタンで選びます</figcaption></figure>
+<figure class="shot"><img src="/assets/vault-zip/quick.webp" alt="右クリックから圧縮したあとの小さな画面。パスワードはコピーされ、しばらくすると消えます" loading="lazy"><figcaption>右クリックから圧縮したあとの小さな画面。パスワードはコピーされ、しばらくすると消えます</figcaption></figure>
+
+<h2>ZIP を開く（展開）</h2>
+<ol>
+  <li>展開したいファイルを画面にドラッグするか、右クリックで「同名フォルダーに展開」（圧縮ファイルと同じ名前のフォルダーを作って展開）か「ここに展開」を選びます。</li>
+  <li>Vault-ZIP で作った ZIP は、台帳のパスワードで自動的に開きます。ほかの ZIP はパスワードを入力します。</li>
+  <li>展開先に同じ名前のファイルがあるときは、設定にしたがって、新しいファイルの名前に (2) を付けます（既定）。</li>
+</ol>
+<figure class="shot"><img src="/assets/vault-zip/main.webp" alt="右側の「展開」から選べます。「何のファイルか調べる」もここにあります" loading="lazy"><figcaption>右側の「展開」から選べます。「何のファイルか調べる」もここにあります</figcaption></figure>
+
+<h2>パスワードを確かめる（台帳）</h2>
+<p>「台帳」を開くと、作った ZIP の一覧が出ます。名前や日付で探せます。パスワードを見るときやコピーするときは、本人確認が求められることがあります。コピーしたパスワードは、しばらくするとクリップボードから消えます。</p>
+<figure class="shot"><img src="/assets/vault-zip/ledger.webp" alt="パスワードの台帳。パスワードは、見る操作をするまで伏せ字です" loading="lazy"><figcaption>パスワードの台帳。パスワードは、見る操作をするまで伏せ字です</figcaption></figure>
+
+<h2>台帳の備え</h2>
+<p>設定の「台帳とバックアップ」で備えます。ふだんは「台帳の鍵の控え」（鍵だけ）と「台帳の自動コピー」（中身だけ）を 1 組でそろえます。戻すときは両方が要ります。PC を替えるときは、鍵と中身を 1 つにまとめた「鍵ごとバックアップ」を書き出し、新しい PC で復元します。</p>
+<figure class="shot"><img src="/assets/vault-zip/backup.webp" alt="「パスワードを失わないための準備」。台帳の鍵の控えと台帳の自動コピーを設定できます" loading="lazy"><figcaption>「パスワードを失わないための準備」。台帳の鍵の控えと台帳の自動コピーを設定できます</figcaption></figure>
+
+<h2>PDF にパスワードを付ける</h2>
+<p>PDF を画面にドラッグするか、右クリックで「Vault-ZIPでPDFを暗号化」を選びます。パスワードは台帳に記録されます。</p>
+<figure class="shot"><img src="/assets/vault-zip/pdf.webp" alt="PDF の画面。ここにドロップするか、ボタンで選びます" loading="lazy"><figcaption>PDF の画面。ここにドロップするか、ボタンで選びます</figcaption></figure>
+
+<h2>何のファイルか調べる</h2>
+<p>右クリックで「Vault-ZIPで何のファイルか調べる」を選ぶと、結果だけの小さな画面が開きます。中身から推定した種類と、ふつう開くアプリが出ます。安全かどうかの判定ではありません。</p>
+<figure class="shot"><img src="/assets/vault-zip/identify.webp" alt="結果だけの小さな画面。拡張子が .dat でも、中身から PNG だと分かります" loading="lazy"><figcaption>結果だけの小さな画面。拡張子が .dat でも、中身から PNG だと分かります</figcaption></figure>
+
+<h2>コマンドライン版</h2>
+<p>インストール先に <code>vault-zip-cli.exe</code> があります。パスワードはコマンドラインに書かず、標準入力から渡します。</p>
+<pre><code>vault-zip-cli compress -i 資料フォルダ -o 資料.zip --json</code></pre>
+<p><a href="/vault-zip/cli.html">コマンドの一覧と終了コード →</a></p>

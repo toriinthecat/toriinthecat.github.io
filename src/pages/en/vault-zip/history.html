@@ -1,0 +1,163 @@
+<!-- {"title": "Release notes - Vault-ZIP", "description": "Vault-ZIP release notes.", "nav": "software", "section": "vault-zip", "page": "history"} -->
+<h1>Release notes</h1>
+<p class="lead">Newest first.</p>
+
+<h2>0.6.0 <small class="updated">December 27, 2026</small></h2>
+<ul>
+  <li><b>Android: jobs keep going when you close the app or turn the screen off.</b> Notifications show the progress and result of compressing, extracting and PDF work. On Android 16 and later the progress, such as "45%", also shows at the top left of the screen. Notifications on the lock screen show no file names.</li>
+  <li><b>Progress is now one figure from the start of a job to its end.</b> It no longer drops back to 0% on the way. The screen, the taskbar and the small panel show the same figure.</li>
+  <li>Linux: "About this app" now has "Check for updates". It looks for a new version only when you press it, and shows the command to run or the official website.</li>
+  <li>Android: a copied password no longer shows in Android's copy preview.</li>
+  <li>Android: fixed chosen files sometimes showing a number instead of their name.</li>
+  <li>Android: going back to the previous folder in the file chooser returns to where you were in the list.</li>
+  <li>Windows: fixed exporting settings, and similar saves, sometimes failing in locations longer than 260 characters.</li>
+  <li>Linux: removing the .deb with the install script no longer leaves items in the file manager's right-click menu.</li>
+  <li>The small panel now says why when your answer to a question could not be sent.</li>
+  <li>English: fixed counts such as "1 items" and labels that broke across lines.</li>
+  <li>Updated components to their latest stable versions.</li>
+  <li>The ledger's saved format is the same as in 0.5.1. The Windows and Linux versions of 0.5.1 are no longer offered.</li>
+</ul>
+
+<h2>0.5.1 <small class="updated">December 27, 2026</small></h2>
+<ul>
+  <li>Windows: fixed the uninstaller's "Also delete display data" option. If the folder with that data held a link to another folder, the files the link pointed to could be deleted too. Now only the link goes, and what it points to is left alone. The password ledger was never part of what this option deletes. If you want to remove an earlier version with this option, update to 0.5.1 or later first.</li>
+  <li>Windows: fixed the command line version (vault-zip-cli.exe) not starting on PCs without the Visual C++ runtime (VCRUNTIME140.dll). The part behind the Windows 11 right-click menu no longer needs it either. What they need is now built in, so there is nothing extra to install.</li>
+  <li>On Linux and Android it works the same as 0.5.0; only the version number was brought in line.</li>
+</ul>
+
+<h2>0.5.0 <small class="updated">December 27, 2026</small></h2>
+<ul>
+  <li><b>Compressing and extracting are faster.</b> Vault-ZIP now uses several CPU cores at once and a newer compression engine. On Windows, compared with the previous version (default level "Fast", AES-256, including the check after writing):
+    <ul>
+      <li>A folder of mixed files (3,122 files, 428 MB): compressing <b>about 7 times faster</b> (5.7 s → 0.8 s), extracting <b>about 2.4 times</b> (4.0 s → 1.6 s)</li>
+      <li>One 5 GB file: compressing <b>about 6 times faster</b> (35 s → 5.5 s), extracting <b>about 3 times</b> (12 s → 3.8 s)</li>
+      <li>3,000 small files (4 KB each): compressing <b>about 10 times faster</b> (3.4 s → 0.35 s), extracting <b>about 3.4 times</b> (2.8 s → 0.8 s)</li>
+      <li>Measured on our PC (Ryzen 5 5600X, NVMe SSD). The gain depends on your files, PC and disk. Half of the 5 GB file is data that does not compress.</li>
+    </ul>
+  </li>
+  <li>ZIP files that were altered so that part of the contents would be missing are now refused instead of extracted.</li>
+  <li>Compressing and extracting are faster on Android too.</li>
+  <li>The speed takes more memory: compressing one file now uses about 75 MB instead of about 15 MB. It does not grow with the size of the file.</li>
+  <li>New app icon.</li>
+  <li>Windows: a new installer. One button installs the app; if you already have it, the same button updates it in place.</li>
+  <li>A long password is shown in full instead of being cut off.</li>
+  <li>The descriptions of the compression levels now match the real speed and size.</li>
+  <li>When several archives are extracted together and one cannot start, the rest go on and you are told which one did not.</li>
+  <li>Fixed: some files in a RAR could be extracted with another file's contents, and links could make the whole extraction fail.</li>
+  <li>A damaged 7z file stops at the first error.</li>
+  <li>Fixed the free space check when several jobs run at once.</li>
+  <li>Windows: creating ZIPs and PDFs, moving extracted files and backing up the ledger work in places longer than 260 characters.</li>
+  <li>Windows: files dropped onto the app's icon are handled as if dropped onto its window.</li>
+  <li>Windows, Linux: the small panel no longer closes while you are sharing. What it says when completion notices are off now matches what it does.</li>
+  <li>Command line: the exit code of a successful run no longer changes when the reader of the output closes first.</li>
+  <li>Updated components to their latest stable versions.</li>
+  <li>The ledger is saved in the same format as in 0.4.0. Version 0.4.0 for Windows and Linux is no longer offered.</li>
+</ul>
+
+<h2>0.4.0 <small class="updated">December 20, 2026</small></h2>
+<ul>
+  <li><b>When extracting fails, Vault-ZIP now says why and what to do next</b>, such as "another app is using the file" or "no permission to write here", and shows the destination. If some files were already extracted, it says how many. The small panel on Windows and Linux has a "Try again" button.</li>
+  <li>Fixed extraction failing when another app, such as antivirus software, held a file for a moment. Vault-ZIP now waits briefly and goes on.</li>
+  <li>Fixed files going to the folder from the settings instead of the one you chose when extraction was retried, for example after entering the password again.</li>
+  <li>Fixed jobs requested right after the start that sometimes did not begin, and one failed request keeping the others from starting.</li>
+  <li>After extracting directly into a folder, the result shows what really happened, such as how many files were saved with "(2)" added.</li>
+  <li>ZIP files that grow to an extreme size are now also stopped by the ratio of the whole ZIP.</li>
+  <li>Windows: if the right-click menu could not be updated during installation, the installer says so and tells you how to fix it.</li>
+  <li>Command line: <code>--purge</code> with several PDFs now exits with 4 when an original could not be moved to the Recycle Bin. <code>policy</code> also lists administrator settings it could not read under <code>ignored</code>.</li>
+  <li>The ledger's format is the same as in 0.3.1. 0.3.1 for Windows and Linux is no longer offered.</li>
+</ul>
+
+<h2>0.3.1 <small class="updated">December 19, 2026</small></h2>
+<ul>
+  <li>Android: long compress and extract jobs are reworked so that Android is less likely to say the app isn't responding.</li>
+  <li>Android: touch and hold to choose files and folders together for one ZIP. They stay chosen when you open another folder (Android 11 or later; needs the "All files access" permission).</li>
+  <li>Android: after the guide at the first start, one screen sets access to files and the password for new ZIPs. You can skip both.</li>
+  <li>Windows, Linux: the version number now matches Android. Nothing changes in how you use it since 0.3.0.</li>
+  <li>The ledger's format is the same as in 0.3.0. 0.3.0 for Windows and Linux is no longer offered.</li>
+</ul>
+
+<h2>0.3.0 <small class="updated">December 18, 2026</small></h2>
+<ul>
+  <li>A short guide (four pages) opens the first time you start Vault-ZIP. You can open it again from "Getting started" in Help.</li>
+  <li>Controls work more alike across the app: the share menu, deleting a saved password (undo until you close the window), undoing "Clear" on the create card, choosing the password method, and a number field for the length. The PDF create card works the same way.</li>
+  <li>The ledger's format is the same as in 0.2.1. 0.2.1 is no longer offered.</li>
+</ul>
+<h2>0.2.1 <small class="updated">December 7, 2026</small></h2>
+<ul>
+  <li>Updated the components Vault-ZIP is built on (Tauri 2.13, the ZIP, 7z, RAR and PDF libraries and others) to their latest stable releases. Nothing changes in how you use it.</li>
+  <li>The ledger's format is the same as in 0.2.0. 0.2.0 is no longer offered.</li>
+</ul>
+
+<h2>0.2.0 <small class="updated">November 23, 2026</small></h2>
+<ul>
+  <li><b>Android: fixed saving backups and other files.</b> The save screen did not show its list of places (the ☰ at the top left) and stayed in Downloads; on a device without a Downloads folder, writing failed. You can now save anywhere in internal storage.</li>
+  <li>The ledger's safeguards and their settings are easier to understand: the "ledger key copy" (the key alone; formerly the recovery key) and the "automatic ledger copies" (the contents alone; formerly automatic backups) work as a pair, and the "backup with key" (both in one file; formerly the full backup) restores on its own. The settings are now three cards: keep it safe automatically, backup with key, and restore.</li>
+  <li>Renamed commands: <code>recovery-key export</code> is now <code>key-copy export</code>, and <code>backup restore</code> is now <code>auto-copy restore --key-copy … --copy …</code>. JSON warnings and <code>status</code> fields follow (<code>KEY_COPY_MISSING</code> and so on).</li>
+  <li>Android: "All files access" shows its real state with a button instead of a switch.</li>
+  <li>Android: the bottom bar no longer has "Search". Search the ledger in the ledger tab, and the settings with "Search settings".</li>
+  <li>Android: the mail template preview no longer runs off the right edge.</li>
+  <li>Before 1.0.0, the ledger's format and the commands may change without compatibility. 0.1.0 is no longer offered.</li>
+</ul>
+
+<h2>0.1.0 <small class="updated">November 6, 2026</small></h2>
+<ul>
+  <li>The Android version is now on Google Play.</li>
+  <li>First public release.</li>
+  <li>Create and extract password-protected (AES-256) ZIPs, with every password kept in a ledger.</li>
+  <li>Password-protect PDFs.</li>
+  <li>Identify files by their content, not their extension.</li>
+  <li>A command-line version (<code>vault-zip-cli</code>) for automation.</li>
+  <li>The screens are available in Japanese and English (switch it in the settings).</li>
+  <li>A new icon.</li>
+  <li>The portable version can also run with no passphrase.</li>
+  <li>Password fields have an eye icon to show or hide what you typed.</li>
+  <li>A ZIP that holds a single item is extracted without a folder named after it (you can turn this off in the settings).</li>
+</ul>
+
+<h3>Update of November 22, 2026 (build 7)</h3>
+<ul>
+  <li>In the right-click and right-drag menus, the item that makes a folder and extracts into it is now always "Extract to folder with same name". The menus no longer show the archive's name (Windows, Linux).</li>
+  <li>The "Right-click menu" settings are easier to read: one folding card each for the right-click, right-drag and PDF menus, with a line on what each item does.</li>
+</ul>
+
+<h3>Update of November 22, 2026 (build 6)</h3>
+<ul>
+  <li>When extraction goes to a fixed folder or a folder you choose each time, an archive holding a single folder no longer ends up as "report\report". Accessory files such as Thumbs.db are not counted.</li>
+  <li>When a folder with the same name already exists, extraction now follows the "When a file with the same name exists" setting (number the new one, rename the old one, or overwrite).</li>
+  <li>The right-click and right-drag menus say where files go: "Extract to "archive name"" and "Extract here". "Compress each" is not shown for a single file, nor "Find out what the file is" for folders only (Windows 11).</li>
+  <li>Android: with "All files access" turned on in the settings, files on the internal storage are extracted and compressed in place and saved next to the original, with no folder to choose each time.</li>
+  <li>Android: Vault-ZIP now appears under "Open with" in file apps. An archive opened this way is not written anywhere until you tap Extract.</li>
+</ul>
+<p>Other fixes:</p>
+<ul>
+  <li>An extraction request that arrived just as the app was closing could be dropped without running. Fixed.</li>
+</ul>
+
+<h3>Update of November 19, 2026 (build 5)</h3>
+<p>The screens were reviewed from top to bottom.</p>
+<ul>
+  <li>Compression, extraction and PDF results are shown on cards of the same shape, with the password, notices and details always in the same place.</li>
+  <li>When you create a ZIP, Vault-ZIP asks once whether it should have a password (starting on "no"). You can change the method on the create card and in the settings.</li>
+  <li>Ledger: every row has its own copy button. Selecting a row shows its password, note, files and details beside the list. Sorting is now a choice list.</li>
+  <li>A help page (F1) and a list of keyboard shortcuts (?). Ctrl+1 to 4 switch between the screens.</li>
+  <li>You can choose in the settings how long messages stay on screen.</li>
+  <li>Easier to use with a screen reader and the keyboard (labeled fields, one heading per screen, focus returns where you were). Reduced motion is respected.</li>
+  <li>Android: the back button steps back through screens and windows one at a time.</li>
+  <li>The English screens format dates, numbers and lists the English way.</li>
+  <li>Every component was updated to its latest version (including security updates).</li>
+</ul>
+<p>Other fixes:</p>
+<ul>
+  <li>Windows: fixed the right-click menu sometimes staying at the old version after an update. The new menu is used after you sign out and sign back in.</li>
+  <li>Android: "About" now shows the build number.</li>
+  <li>Android: crash reports are easier to trace to their cause (nothing more is sent).</li>
+</ul>
+
+<h3>Update of November 8, 2026 (build 4)</h3>
+<ul>
+  <li>Settings are now in 11 groups by what you want to do. On phones you pick a group from a list, and you can search the settings. Settings that are rarely changed are under "Advanced".</li>
+  <li>You can choose, item by item, what the right-click and right-drag menus show (Windows, Linux).</li>
+  <li>The right-drag menu has "Compress each here" (Windows).</li>
+  <li>An archive that contains links (symbolic links and the like) is no longer refused: everything else is extracted, the links are not created, and they are listed.</li>
+  <li>Android: fixed the app sometimes not opening from the share menu. PDF encryption now takes files up to 128 MB.</li>
+</ul>

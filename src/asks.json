@@ -1,0 +1,144 @@
+{
+  "_comment": "The needs and troubles that lead to a page. <!-- asks --> lists all groups, <!-- asks:<id> --> one. A question without `en` shows in Japanese only; `own` shows only in the program's own list.",
+  "orderEn": [
+    "vault-zip",
+    "icomender",
+    "piyoleap"
+  ],
+  "groups": [
+    {
+      "id": "vault-zip",
+      "name": {
+        "ja": "ZIP・圧縮ファイル",
+        "en": "ZIP and other archives"
+      },
+      "items": [
+        {
+          "url": "/vault-zip/zip-password.html",
+          "q": {
+            "ja": "パスワード付きの ZIP を作りたいのに、Windows だけでは作れなかった。",
+            "en": "You want a ZIP with a password, but Windows alone could not make one."
+          },
+          "a": {
+            "ja": "パスワード付き ZIP の作り方",
+            "en": "How to password-protect a ZIP"
+          }
+        },
+        {
+          "url": "/vault-zip/mojibake.html",
+          "q": {
+            "ja": "届いた ZIP を開いたら、ファイル名が文字化けしていた。",
+            "en": "You opened a ZIP, and the file names were nonsense."
+          },
+          "a": {
+            "ja": "文字化けの原因と直し方",
+            "en": "Why names get garbled, and the fix"
+          }
+        },
+        {
+          "url": "/vault-zip/forgot-password.html",
+          "q": {
+            "ja": "パスワードを付けた ZIP を、あとで開けなくなってしまった。",
+            "en": "You put a password on a ZIP, and now you cannot open it."
+          },
+          "a": {
+            "ja": "ZIP のパスワードを忘れたとき",
+            "en": "If you forgot a ZIP password"
+          }
+        },
+        {
+          "url": "/vault-zip/rar-7z.html",
+          "q": {
+            "ja": "RAR や 7z のファイルが届いたけれど、開き方が分からない。",
+            "en": "Someone sent a RAR or 7z file, and you are not sure how to open it."
+          },
+          "a": {
+            "ja": "RAR・7z を解凍する方法",
+            "en": "How to open RAR and 7z files"
+          }
+        },
+        {
+          "url": "/vault-zip/robust.html",
+          "q": {
+            "ja": "メールで届いたファイル、開いても大丈夫かな、と少し不安になる。",
+            "en": "A file came by email, and you are a little uneasy about opening it."
+          },
+          "a": {
+            "ja": "安心して使ってもらうための工夫",
+            "en": "Built with care"
+          },
+          "own": true
+        }
+      ]
+    },
+    {
+      "id": "piyoleap",
+      "name": {
+        "ja": "プログラミングを学ぶ",
+        "en": "Learning to code"
+      },
+      "items": [
+        {
+          "url": "/piyoleap/start.html",
+          "q": {
+            "ja": "プログラミングを始めたいけれど、何からやればいいか分からない。",
+            "en": "You want to learn to code, in Japanese."
+          },
+          "a": {
+            "ja": "プログラミングは、何から始めればいい？",
+            "en": "Where to start"
+          }
+        },
+        {
+          "url": "/piyoleap/rust.html",
+          "q": {
+            "ja": "Rust を、日本語で、やさしく学びたい。",
+            "en": "You want to learn Rust from the very first symbol."
+          },
+          "a": {
+            "ja": "Rust を日本語で学ぶ",
+            "en": "Learn Rust in Japanese"
+          }
+        },
+        {
+          "url": "/piyoleap/rust.html#ownership",
+          "q": {
+            "ja": "前に挫折した。所有権のところで分からなくなった。"
+          },
+          "a": {
+            "ja": "所有権を、わかりやすく"
+          }
+        },
+        {
+          "url": "/piyoleap/#phone",
+          "q": {
+            "ja": "パソコンを開く時間がない。スマホだけで勉強したい。"
+          },
+          "a": {
+            "ja": "スマホだけで、書いて覚える"
+          }
+        }
+      ]
+    },
+    {
+      "id": "icomender",
+      "name": {
+        "ja": "ゲームとパソコン",
+        "en": "Games and PC"
+      },
+      "items": [
+        {
+          "url": "/icomender/",
+          "q": {
+            "ja": "Steam のゲームのアイコンが、白い紙になった。",
+            "en": "Your Steam game icons turned into blank pages."
+          },
+          "a": {
+            "ja": "白いアイコンの直し方",
+            "en": "How to fix blank icons"
+          }
+        }
+      ]
+    }
+  ]
+}
