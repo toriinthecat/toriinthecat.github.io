@@ -2,6 +2,23 @@
 <h1>Release notes</h1>
 <p class="lead">Newest first.</p>
 
+<h2>0.6.1 <small class="updated">December 31, 2026</small></h2>
+<ul>
+  <li><b>The ledger and the settings now warn you when a broken device would cost you your passwords.</b> Getting them back takes a key copy and an automatic copy; you can add whichever is missing right there.</li>
+  <li><b>"Identify file" knows more kinds of files and answers faster.</b> It now names source code, configuration files and EUC-JP text. A short signature alone is no longer called certain.</li>
+  <li>"Identify file" now tells you when a ZIP has no password, or when only some of its files have one.</li>
+  <li>When the name is already taken, keeping both files by adding "(2)" is now the first choice, ahead of overwriting.</li>
+  <li>Larger text and buttons on phones.</li>
+  <li>Android: fixed a copied password sometimes staying on the clipboard after you switched apps. It is now cleared after the time you set. While you are in another app, this also clears anything else you copied in the meantime.</li>
+  <li>Android: new setting that keeps shown passwords out of screen sharing, recordings and screenshots (off by default).</li>
+  <li>Android and Linux: if free space is short, you are told how much more is needed before the job starts.</li>
+  <li>Android: when only the ledger's key was missing, the app crashed once before offering to restore it. It now offers that right away.</li>
+  <li>Fixed stopped and failed jobs being listed as "…" in the ledger.</li>
+  <li>Fixed the date in the names of key copies and backups, which could be off by a day depending on your time zone.</li>
+  <li>Updated components to their latest stable versions, including a fix for a vulnerability in a Linux component (zbus).</li>
+  <li>The Windows and Linux versions of 0.6.0 are no longer offered.</li>
+</ul>
+
 <h2>0.6.0 <small class="updated">December 27, 2026</small></h2>
 <ul>
   <li><b>Android: jobs keep going when you close the app or turn the screen off.</b> Notifications show the progress and result of compressing, extracting and PDF work. On Android 16 and later the progress, such as "45%", also shows at the top left of the screen. Notifications on the lock screen show no file names.</li>

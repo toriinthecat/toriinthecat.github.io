@@ -4,7 +4,7 @@
 <p>最新版 {{version}}（{{date}}）</p>
 <!-- get:vault-zip -->
 <div class="tell" data-for="windows linux android">
-<p data-for="windows"><b>ご注意：まだコード署名がないため、警告が出ることがありますが問題なく使えます。</b> <a href="#first-start">進み方と確かめ方</a></p>
+<p data-for="windows"><b>ご注意：まだコード署名がないため、Windows の警告が出ることがあります。</b> <a href="#first-start">進み方と確かめ方</a></p>
 <p>{{version}} はテスト版です。大切なファイルは、元のファイルのバックアップを取ってからお試しください。問題が見つかったら、<a href="mailto:support@toriinthecat.com">メール</a>でお知らせいただけるとうれしいです。</p>
 </div>
 </div></section>
@@ -83,7 +83,7 @@ sh install.sh --list      # 版の一覧</code></pre>
 
 
 <h2>アンインストール</h2>
-<p>「設定」→「アプリ」→「インストールされているアプリ」から Vault-ZIP をアンインストールします。アンインストールしても、パスワードの台帳と設定は残ります（消すかどうかを選ぶ画面はありません）。入れ直せば、そのまま続けて使えます。台帳ごと消したいときは、アンインストールのあとに、台帳のフォルダ（<code>%APPDATA%\VaultZip</code>）を自分で削除してください。削除は元に戻せません。</p>
+<p>「設定」→「アプリ」→「インストールされているアプリ」から Vault-ZIP をアンインストールします。アンインストールしても、パスワードの台帳と設定は残ります（アンインストールの画面で選べるのは「画面の表示データも消す」だけで、台帳は消えません）。入れ直せば、そのまま続けて使えます。台帳ごと消したいときは、アンインストールのあとに、台帳のフォルダ（<code>%APPDATA%\VaultZip</code>）を自分で削除してください。削除は元に戻せません。</p>
 <ul>
   <li><b>Linux</b>：deb は <code>sudo apt remove vault-zip</code>、スクリプトで入れたときは <code>sh install.sh --uninstall</code> で削除します。どちらも台帳（<code>~/.local/share/VaultZip</code>）は残ります。</li>
   <li><b>Android</b>：アプリをアンインストールすると、台帳も一緒に消えます（台帳は Google のバックアップや機種変更の引き継ぎに含めません）。残したいときは、先に設定の「台帳とバックアップ」→「鍵ごとバックアップ」で書き出し、デバイスの外に保存してください。</li>

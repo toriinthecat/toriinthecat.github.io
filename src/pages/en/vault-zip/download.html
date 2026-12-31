@@ -4,7 +4,7 @@
 <p>Latest version {{version}} ({{date}})</p>
 <!-- get:vault-zip -->
 <div class="tell" data-for="windows linux android">
-<p data-for="windows"><b>Note: there is no code signature yet, so you may see a warning, but it works fine.</b> <a href="#first-start">How to go on, and how to check the file</a></p>
+<p data-for="windows"><b>Note: there is no code signature yet, so Windows may show a warning.</b> <a href="#first-start">How to go on, and how to check the file</a></p>
 <p>{{version}} is a test version. Please keep a backup of important files first. If you find a problem, please tell us by <a href="mailto:support@toriinthecat.com">email</a>.</p>
 </div>
 </div></section>
@@ -83,7 +83,7 @@ sh install.sh --list      # list versions</code></pre>
 
 
 <h2>Uninstalling</h2>
-<p>Uninstall Vault-ZIP from Settings → Apps → Installed apps. Uninstalling keeps your password ledger and settings (there is no screen asking whether to delete them), so a reinstall carries on where you left off. To remove the ledger too, delete its folder (<code>%APPDATA%\VaultZip</code>) yourself after uninstalling. This cannot be undone.</p>
+<p>Uninstall Vault-ZIP from Settings → Apps → Installed apps. Uninstalling keeps your password ledger and settings (the uninstaller only offers "Also delete display data", which leaves the ledger alone), so a reinstall carries on where you left off. To remove the ledger too, delete its folder (<code>%APPDATA%\VaultZip</code>) yourself after uninstalling. This cannot be undone.</p>
 <ul>
   <li><b>Linux</b>: remove the deb with <code>sudo apt remove vault-zip</code>, or a script install with <code>sh install.sh --uninstall</code>. Either way the ledger (<code>~/.local/share/VaultZip</code>) is kept.</li>
   <li><b>Android</b>: uninstalling the app deletes the ledger with it (the ledger is never included in Google backups or device transfers). To keep it, first write it under Settings → "Ledger and backups" → "Backup with key" and save the file off the device.</li>

@@ -7,7 +7,7 @@
 <!-- get:vault-zip -->
 <p class="also">No ads. No account. <a href="/en/vault-zip/download.html#files">Other systems and portable</a></p>
 <div class="tell" data-for="windows linux android">
-<p data-for="windows"><b>Note: there is no code signature yet, so you may see a warning, but it works fine.</b> <a href="/en/vault-zip/download.html#first-start">How to go on, and how to check the file</a></p>
+<p data-for="windows"><b>Note: there is no code signature yet, so Windows may show a warning.</b> <a href="/en/vault-zip/download.html#first-start">How to go on, and how to check the file</a></p>
 <p>{{version}} is a test version. Please keep a backup of important files first. If you find a problem, please tell us by <a href="mailto:support@toriinthecat.com">email</a>.</p>
 </div>
 </div>
@@ -30,14 +30,15 @@
   <li><span>Compressing</span><b>4.8–7.0×</b><small>as fast, on average</small></li>
   <li><span>Extracting</span><b>3.4–7.2×</b><small>as fast, on average</small></li>
 </ul>
-<p class="speed-h">Time to compress 3,122 mixed files, 428 MB</p>
+<p class="speed-h">One example: time to compress 3,122 mixed files, 428 MB (the figures above are averages of every set)</p>
+<p><button type="button" class="race">Run it at real speed (about 10 seconds)</button></p>
 <ul class="speed x">
-  <li class="us"><span>Vault-ZIP <small>Fast (default)</small></span><span>0.82 s</span><i style="width:8.0%"></i></li>
-  <li class="us"><span>Vault-ZIP <small>Normal</small></span><span>1.09 s</span><i style="width:10.6%"></i></li>
-  <li><span>Tool A</span><span>6.21 s</span><i style="width:59.9%"></i></li>
-  <li><span>Tool C</span><span>6.80 s</span><i style="width:65.6%"></i></li>
-  <li><span>Tool B</span><span>7.65 s</span><i style="width:73.8%"></i></li>
-  <li><span>Tool D</span><span>10.4 s</span><i style="width:100.0%"></i></li>
+  <li class="us"><span>Vault-ZIP <small>Fast (default)</small></span><span>0.82 s</span><i style="--s:0.82s;width:8.0%"></i></li>
+  <li class="us"><span>Vault-ZIP <small>Normal</small></span><span>1.09 s</span><i style="--s:1.09s;width:10.6%"></i></li>
+  <li><span>Tool A</span><span>6.21 s</span><i style="--s:6.21s;width:59.9%"></i></li>
+  <li><span>Tool C</span><span>6.80 s</span><i style="--s:6.80s;width:65.6%"></i></li>
+  <li><span>Tool B</span><span>7.65 s</span><i style="--s:7.65s;width:73.8%"></i></li>
+  <li><span>Tool D</span><span>10.4 s</span><i style="--s:10.4s;width:100.0%"></i></li>
 </ul>
 <p><b>Against the ZIP feature built into Windows 11, it was 10.8 times faster at compressing and 9.3 times faster at extracting</b> (ZIPs without a password, on average). <a href="/en/vault-zip/compare.html#windows">See the results&nbsp;→</a></p>
 <p>Vault-ZIP uses several CPU cores at once, and we used AI to tune which components to combine, and how, for speed. AI was used only in development; there is no AI in the app.</p>

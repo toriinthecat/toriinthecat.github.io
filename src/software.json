@@ -11,6 +11,7 @@
       "id": "vault-zip",
       "name": "Vault-ZIP",
       "status": "available",
+      "beta": true,
       "category": "UtilitiesApplication",
       "icon": "/assets/icons/vault-zip.webp",
       "kind": {
@@ -96,16 +97,16 @@
         ]
       ],
       "release": {
-        "version": "0.6.0",
+        "version": "0.6.1",
         "build": 1,
-        "date": "2026-12-27",
+        "date": "2026-12-31",
         "base": "https://dl.toriinthecat.com/releases/{v}/",
         "files": [
           {
             "key": "setup",
             "name": "Vault-ZIP_{v}_x64-setup.exe",
             "mb": "15.4",
-            "sha256": "3bc0712d8630182be9c7e44e12da03d0d36810e7fad1331e80acb0f6e3c5e2bf",
+            "sha256": "929f5e03860d974e9b36ccd6113c7b7acf67de4c5bc368394d55b485baf0f11c",
             "label": {
               "ja": "Windows（インストーラー版）",
               "en": "Windows (installer)"
@@ -118,8 +119,8 @@
           {
             "key": "portable",
             "name": "Vault-ZIP-{v}-portable-win-x64.zip",
-            "mb": "22.3",
-            "sha256": "6590c0bae44bd1edc12c169df0e269a6717af366f80bcc59971182fae24a30c6",
+            "mb": "22.4",
+            "sha256": "b2fcdeabda49ac12aee773771d4e03462600a68248e5e94c1d4aa9f077685aae",
             "label": {
               "ja": "Windows（ポータブル版）",
               "en": "Windows (portable)"
@@ -132,8 +133,8 @@
           {
             "key": "msi",
             "name": "Vault-ZIP_{v}_x64_ja-JP.msi",
-            "mb": "22.3",
-            "sha256": "bd0a4893a07e02aee3669e5536c0d84f4d3abcf6448a97b8fa10408fecc074cb",
+            "mb": "22.4",
+            "sha256": "90a2cd12d074dfe4acfdea06d415c87f6cb03210a95567a8843518debb6b2e44",
             "label": {
               "ja": "Windows（組織向け MSI）",
               "en": "Windows (MSI for organizations)"
@@ -146,8 +147,8 @@
           {
             "key": "deb",
             "name": "Vault-ZIP_{v}_amd64.deb",
-            "mb": "24.2",
-            "sha256": "b9dfc14755cedf5ecffa6d9ec90506c9101286b4acb97d6bd6d582f0edc5ac7e",
+            "mb": "24.3",
+            "sha256": "344844a6a4ae8bbc0d509d58b5877353c785f5259d54b8058ed9cfb8cf123d52",
             "label": {
               "ja": "Linux（deb）",
               "en": "Linux (deb)"
@@ -160,8 +161,8 @@
           {
             "key": "appimage",
             "name": "Vault-ZIP_{v}_amd64.AppImage",
-            "mb": "96.9",
-            "sha256": "e3afead28ca9a007603fbc3a058c5438fc8a6f8e8d0650dcd66ecff4b4e52de1",
+            "mb": "97.0",
+            "sha256": "e4cc9fb41bdab791ba574d49e2f8025b33b0fbeddde5b03fa76e9b05b6fc92a6",
             "label": {
               "ja": "Linux（AppImage）",
               "en": "Linux (AppImage)"
@@ -174,8 +175,8 @@
           {
             "key": "cli",
             "name": "vault-zip-cli-{v}-linux-x64.tar.gz",
-            "mb": "9.8",
-            "sha256": "0441f39fd35f622b06a6f8f8091299f48ef0b616402a3cc3005313c50e12c9f2",
+            "mb": "9.9",
+            "sha256": "235351ad892cefb69c3179a825062ba0d55837da48955a3f55b40cf0999cfd99",
             "label": {
               "ja": "Linux（コマンドライン）",
               "en": "Linux (command line)"

@@ -46,6 +46,7 @@ const T = {
     ],
     stepAlt: "Windows の警告の画面。「詳細情報」を押します",
     store: "ストアから入れます。",
+    beta: "いまはテスト版です。大切なファイルは、バックアップを取ってからお試しください。",
     devlogTitle: "開発記、書いています（note）",
     devlogText: "ソフトができるまでの過程を、note に書いています。どう設計したか、どこでつまずいたか、どうやって確かめたか、なぜそう決めたか。うまくいかなかったことも、そのまま書いています。",
     devlogButton: "note で開発記を読む",
@@ -84,6 +85,7 @@ const T = {
     ],
     stepAlt: "The Windows warning (in Japanese). Click “More info”",
     store: "Install from the store.",
+    beta: "This is a test version. Please keep a backup of important files.",
     devlogTitle: "A development journal on note",
     devlogText: "On note (in Japanese) we write about how the software comes together: how it was designed, where it got stuck, how it was tested and why things were decided, including what did not work.",
     devlogButton: "Read the journal on note",
@@ -148,7 +150,8 @@ function pic(src, alt, { lazy = true, cls = "" } = {}) {
 // The get buttons of a program. With `for`, only the one that fits the visitor's system shows (a
 // small script in <head> names the system; nothing is sent). Without the script, Windows and
 // Android show. The styles do the rest: see [data-for] in site.css.
-function getButtons(id, lang) {
+// A program marked `beta` says so under its button; `beta: false` where the page says it at length.
+function getButtons(id, lang, { beta = true } = {}) {
   const s = byId(id);
   if (!s.get?.length) return `<p class="soon">${T[lang].coming}</p>`;
   return `<div class="get">\n${s.get
@@ -159,7 +162,7 @@ function getButtons(id, lang) {
       const href = checkUrl(f ? fileUrl(s, f) : g.url);
       return `<a class="btn"${only} href="${href}"${g.for === "windows" ? " data-started" : ""} rel="noopener">${g.label[lang]}<small>${g.sub[lang].replace("{mb}", f?.mb ?? "")}</small></a>`;
     })
-    .join("\n")}\n</div>`;
+    .join("\n")}\n</div>${s.beta && beta ? `\n<p class="beta">${T[lang].beta}</p>` : ""}`;
 }
 
 function alsoLinks(s, lang, more) {
@@ -265,6 +268,8 @@ function sizeOf(src) {
 
 const COPY_SCRIPT = `<script>document.addEventListener("click",function(e){var b=e.target.closest(".cmd-copy");if(!b)return;var t=b.getAttribute("data-copy"),l=b.textContent;function ok(){b.textContent=b.getAttribute("data-done");setTimeout(function(){b.textContent=l;},2000);}function sel(){var c=b.closest(".cmd").querySelector("code"),r=document.createRange();r.selectNodeContents(c);var s=getSelection();s.removeAllRanges();s.addRange(r);}if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok,sel);}else{sel();}});</script>`;
 const ZOOM_SCRIPT = `<script>document.addEventListener("keydown",function(e){if(e.key==="Escape"&&location.hash.indexOf("#zoom-")===0){location.hash="_";}});</script>`;
+// The speed bars run in real time when asked.
+const RACE_SCRIPT = `<script>document.addEventListener("click",function(e){var b=e.target.closest(".race");if(!b)return;var l=b.closest("p").nextElementSibling;l.classList.remove("run");void l.offsetWidth;l.classList.add("run");});</script>`;
 // The visitor's system, for the get button that fits. Read in the browser only.
 const SYSTEM_SCRIPT = `<script>(function(u){var o=/Android|CrOS/.test(u)?"android":/iPhone|iPad|Macintosh/.test(u)?"mac":/Windows/.test(u)?"windows":/Linux|X11/.test(u)?"linux":"";if(o)document.documentElement.setAttribute("data-os",o);})(navigator.userAgent);</script>`;
 // The download itself is the link's own work; this only shows what to do next.
@@ -281,7 +286,7 @@ function expand(body, lang) {
     .replace(/<!-- asks(?::([a-z-]+))? -->/g, (_, id) => askList(lang, id))
     .replace(/<!-- id:([a-z-]+) -->/g, (_, id) => idBlock(byId(id), lang, `<h1>${esc(byId(id).name)}</h1>`))
     .replace(/<!-- picture:([a-z-]+) -->/g, (_, id) => pictureOf(byId(id), lang, { lazy: false }))
-    .replace(/<!-- get:([a-z-]+) -->/g, (_, id) => getButtons(id, lang))
+    .replace(/<!-- get:([a-z-]+) -->/g, (_, id) => getButtons(id, lang, { beta: !body.includes('class="tell"') }))
     .replace(/<!-- also:([a-z-]+) -->/g, (_, id) => alsoLinks(byId(id), lang, false))
     .replace(/<!-- started -->/g, () => startedPanel(lang))
     .replace(/<!-- steps -->/g, () => steps(lang))
@@ -449,6 +454,8 @@ function layout({ lang, meta, body, url, otherUrl }) {
     ? `<a class="lang" href="${otherUrl}" hreflang="${lang === "ja" ? "en" : "ja"}" lang="${lang === "ja" ? "en" : "ja"}">${t.other}</a>`
     : "";
   let main = html.trim();
+  // An answer page has the button right below its answer too, for a reader who came from a search.
+  if (meta.crumb && s.status === "available") main = main.replace(/<div class="answer">[\s\S]*?<\/div>/, (x) => `${x}\n${getButtons(s.id, lang)}`);
   if (!meta.wide) {
     const name = s && meta.page !== "index" ? `<p class="crumb"><a href="${pageHref(s, "index", lang)}">${pic(s.icon, "", { lazy: false })}${s.name}</a></p>\n` : "";
     // An answer page ends with the way to get the program.
@@ -456,7 +463,7 @@ function layout({ lang, meta, body, url, otherUrl }) {
     main = `<div class="in read">\n${name}${main}${get}\n${menus.more}\n</div>`;
   } else if (menus.more) main += `\n<section class="sec"><div class="in">${menus.more}</div></section>`;
   const used = main + tail;
-  const scripts = [body.includes("data-copy=") && COPY_SCRIPT, used.includes("data-started") && used.includes('id="after"') && STARTED_SCRIPT].filter(Boolean);
+  const scripts = [used.includes('class="race"') && RACE_SCRIPT, body.includes("data-copy=") && COPY_SCRIPT, used.includes("data-started") && used.includes('id="after"') && STARTED_SCRIPT].filter(Boolean);
   const nav = t.nav.map(([key, href, label]) => `<a href="${href}"${meta.nav === key ? ' aria-current="true"' : ""}>${label}</a>`).join("");
   return `<!doctype html>
 <html lang="${lang}">

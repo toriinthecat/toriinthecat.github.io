@@ -1,11 +1,11 @@
-<!-- {"title": "圧縮・解凍ソフトの速さと機能の比較 - Vault-ZIP", "description": "圧縮・解凍ソフト 4 本、Windows 11 標準と Vault-ZIP の、圧縮・展開の時間と ZIP の大きさの比較（負けた条件と測り方つき）。Windows 標準の ZIP 機能との、パスワードや対応形式の違いも表にまとめました。", "nav": "software", "section": "vault-zip", "page": "compare"} -->
+<!-- {"title": "圧縮・解凍ソフトの速さと機能の比較 - Vault-ZIP", "description": "圧縮・解凍ソフト 4 本、Windows 11 標準と Vault-ZIP の、圧縮・解凍の時間と ZIP の大きさの比較（負けた条件と測り方つき）。Windows 標準の ZIP 機能との、パスワードや対応形式の違いも表にまとめました。", "nav": "software", "section": "vault-zip", "page": "compare"} -->
 <h1>圧縮・解凍ソフトの速さと機能をくらべる</h1>
 <p class="lead">圧縮と解凍の時間を、広く使われている 4 本のソフトと測ってくらべました。うしろの表では、「パスワード付きの ZIP を作って、あとでちゃんと開ける」ための方法をまとめています。</p>
 
 <h2 id="speed">速さくらべ</h2>
-<p>広く使われている圧縮ソフト 4 本と、同じ PC、同じファイルでくらべました。<b>平均で、圧縮は 4.8〜7.0 倍、展開は 3.4〜7.2 倍</b>の速さでした。Vault-ZIP の「標準」と、4 本の最初の設定との比較です。</p>
+<p>広く使われている圧縮ソフト 4 本と、同じ PC、同じファイルでくらべました。<b>平均で、圧縮は 4.8〜7.0 倍、解凍は 3.4〜7.2 倍</b>の速さでした。Vault-ZIP の「標準」と、4 本の最初の設定との比較です。</p>
 <table class="speed-sum">
-  <thead><tr><th>相手</th><th>圧縮</th><th>展開</th><th>大きさ</th></tr></thead>
+  <thead><tr><th>相手</th><th>圧縮</th><th>解凍</th><th>大きさ</th></tr></thead>
   <tbody>
     <tr><th>ソフトA</th><td><b>4.8</b> 倍</td><td><b>3.4</b> 倍</td><td>+2.3 %</td></tr>
     <tr><th>ソフトB</th><td><b>6.7</b> 倍</td><td><b>5.2</b> 倍</td><td>−0.9 %</td></tr>
@@ -13,7 +13,7 @@
     <tr><th>ソフトD</th><td><b>6.9</b> 倍</td><td><b>7.2</b> 倍</td><td>−1.2 %</td></tr>
   </tbody>
 </table>
-<p class="note">「圧縮」と「展開」は、Vault-ZIP が何倍速いかです。「大きさ」は、相手の ZIP とくらべた Vault-ZIP の ZIP の大きさです。マイナスのほうが小さくなります。</p>
+<p class="note">「圧縮」と「解凍」は、Vault-ZIP が何倍速いかです。「大きさ」は、相手の ZIP とくらべた Vault-ZIP の ZIP の大きさです。マイナスのほうが小さくなります。</p>
 <p><b>負けた条件もあります。</b>小さいファイルがたくさんあるときの圧縮は、ソフトA のほうが速い結果でした。ZIP の大きさも、ソフトA とソフトC のほうが平均で 2.3 % 小さくなります。</p>
 <h3>文章 <small>148 個、288 MB</small></h3>
 <p class="speed-h">圧縮（時間と、できた ZIP の大きさ）</p>
@@ -35,7 +35,7 @@
   <li><span>ソフトB</span><span>7.65 秒</span><span>158.5 MB</span><i style="width:73.8%"></i></li>
   <li><span>ソフトD</span><span>10.4 秒</span><span>159.2 MB</span><i style="width:100.0%"></i></li>
 </ul>
-<p class="speed-h">展開（時間）</p>
+<p class="speed-h">解凍（時間）</p>
 <ul class="speed x">
   <li class="us"><span>Vault-ZIP</span><span>1.67 秒</span><i style="width:17.2%"></i></li>
   <li><span>ソフトA</span><span>5.58 秒</span><i style="width:57.3%"></i></li>
@@ -53,7 +53,7 @@
   <li><span>ソフトB</span><span>3.44 秒</span><span>8.9 MB</span><i style="width:42.4%"></i></li>
   <li><span>ソフトD</span><span>8.10 秒</span><span>8.9 MB</span><i style="width:100.0%"></i></li>
 </ul>
-<p class="speed-h">展開（時間）</p>
+<p class="speed-h">解凍（時間）</p>
 <ul class="speed x">
   <li class="us"><span>Vault-ZIP</span><span>0.84 秒</span><i style="width:9.2%"></i></li>
   <li><span>ソフトA</span><span>2.77 秒</span><i style="width:30.1%"></i></li>
@@ -71,7 +71,7 @@
   <li><span>ソフトD</span><span>3.03 秒</span><span>174.3 MB</span><i style="width:95.1%"></i></li>
   <li><span>ソフトB</span><span>3.18 秒</span><span>174.1 MB</span><i style="width:100.0%"></i></li>
 </ul>
-<p class="speed-h">展開（時間）</p>
+<p class="speed-h">解凍（時間）</p>
 <ul class="speed x">
   <li class="us"><span>Vault-ZIP</span><span>0.15 秒</span><i style="width:7.6%"></i></li>
   <li><span>ソフトA</span><span>0.96 秒</span><i style="width:49.5%"></i></li>
@@ -89,7 +89,7 @@
   <li><span>ソフトA</span><span>27.4 秒</span><span>335.6 MB</span><i style="width:94.8%"></i></li>
   <li><span>ソフトC</span><span>28.9 秒</span><span>335.6 MB</span><i style="width:100.0%"></i></li>
 </ul>
-<p class="speed-h">展開（時間）</p>
+<p class="speed-h">解凍（時間）</p>
 <ul class="speed x">
   <li class="us"><span>Vault-ZIP</span><span>0.70 秒</span><i style="width:28.2%"></i></li>
   <li><span>ソフトA</span><span>1.40 秒</span><i style="width:56.6%"></i></li>
@@ -97,10 +97,10 @@
   <li><span>ソフトD</span><span>2.20 秒</span><i style="width:88.7%"></i></li>
   <li><span>ソフトB</span><span>2.48 秒</span><i style="width:100.0%"></i></li>
 </ul>
-<p class="note">2026 年 12 月、作者の PC 1 台（Ryzen 5 5600X、メモリ 32 GB、NVMe SSD、Windows 11）で、それぞれのその時点の版を使って測りました。各 5 回の中央値で、平均は倍率の幾何平均です。どれも AES-256 のパスワード付き ZIP で、展開では同じ ZIP を全部のソフトで開きました。「文章」の展開は測っていません。Vault-ZIP の圧縮の時間は、作った後の確認を含みます。ソフトC は、画面を使わず、圧縮の部品だけを動かして測りました。ソフトD は、パスワードの画面で OK を押したところから測りました。どちらも起動の時間を含みません。ソフトA とソフトC は、中の圧縮の部品が同じ系統です。結果は、ファイルや PC によって変わります。</p>
+<p class="note">2026 年 12 月、作者の PC 1 台（Ryzen 5 5600X、メモリ 32 GB、NVMe SSD、Windows 11）で、それぞれのその時点の版を使って測りました。各 5 回の中央値で、平均は倍率の幾何平均です。どれも AES-256 のパスワード付き ZIP で、解凍では同じ ZIP を全部のソフトで開きました。「文章」の解凍は測っていません。Vault-ZIP の圧縮の時間は、作った後の確認を含みます。ソフトC は、画面を使わず、圧縮の部品だけを動かして測りました。ソフトD は、パスワードの画面で OK を押したところから測りました。どちらも起動の時間を含みません。ソフトA とソフトC は、中の圧縮の部品が同じ系統です。結果は、ファイルや PC によって変わります。</p>
 
 <h2 id="windows">Windows 11 標準との速さくらべ</h2>
-<p>Windows 11 標準の ZIP 機能とも、同じ PC、同じファイルでくらべました。どちらもパスワードなしの ZIP です。<b>平均で、圧縮は 10.8 倍、展開は 9.3 倍</b>の速さでした。圧縮は、Vault-ZIP の「標準」との比較です。</p>
+<p>Windows 11 標準の ZIP 機能とも、同じ PC、同じファイルでくらべました。どちらもパスワードなしの ZIP です。<b>平均で、圧縮は 10.8 倍、解凍は 9.3 倍</b>の速さでした。圧縮は、Vault-ZIP の「標準」との比較です。</p>
 <p><b>負けた条件もあります。</b>はじめの設定の「速度優先」では、「文章」の ZIP が 12 %、「いろいろなファイル」の ZIP が 9 % 大きくなります。「標準」なら、大きさはほぼ同じです。</p>
 <h3>文章 <small>148 個、288 MB</small></h3>
 <p class="speed-h">圧縮（時間と、できた ZIP の大きさ）</p>
@@ -116,7 +116,7 @@
   <li class="us"><span>Vault-ZIP <small>標準</small></span><span>0.78 秒</span><span>159.9 MB</span><i style="width:8.2%"></i></li>
   <li><span>Windows 11 標準</span><span>9.54 秒</span><span>159.2 MB</span><i style="width:100.0%"></i></li>
 </ul>
-<p class="speed-h">展開（時間）</p>
+<p class="speed-h">解凍（時間）</p>
 <ul class="speed x">
   <li class="us"><span>Vault-ZIP</span><span>1.76 秒</span><i style="width:15.6%"></i></li>
   <li><span>Windows 11 標準</span><span>11.3 秒</span><i style="width:100.0%"></i></li>
@@ -128,7 +128,7 @@
   <li class="us"><span>Vault-ZIP <small>標準</small></span><span>0.11 秒</span><span>8.5 MB</span><i style="width:20.2%"></i></li>
   <li><span>Windows 11 標準</span><span>0.54 秒</span><span>8.9 MB</span><i style="width:100.0%"></i></li>
 </ul>
-<p class="speed-h">展開（時間）</p>
+<p class="speed-h">解凍（時間）</p>
 <ul class="speed x">
   <li class="us"><span>Vault-ZIP</span><span>0.82 秒</span><i style="width:11.1%"></i></li>
   <li><span>Windows 11 標準</span><span>7.33 秒</span><i style="width:100.0%"></i></li>
@@ -140,7 +140,7 @@
   <li class="us"><span>Vault-ZIP <small>標準</small></span><span>0.41 秒</span><span>172.4 MB</span><i style="width:6.4%"></i></li>
   <li><span>Windows 11 標準</span><span>6.44 秒</span><span>174.3 MB</span><i style="width:100.0%"></i></li>
 </ul>
-<p class="speed-h">展開（時間）</p>
+<p class="speed-h">解凍（時間）</p>
 <ul class="speed x">
   <li class="us"><span>Vault-ZIP</span><span>0.13 秒</span><i style="width:5.2%"></i></li>
   <li><span>Windows 11 標準</span><span>2.45 秒</span><i style="width:100.0%"></i></li>
@@ -152,7 +152,7 @@
   <li class="us"><span>Vault-ZIP <small>標準</small></span><span>0.90 秒</span><span>339.8 MB</span><i style="width:7.5%"></i></li>
   <li><span>Windows 11 標準</span><span>12.0 秒</span><span>344.6 MB</span><i style="width:100.0%"></i></li>
 </ul>
-<p class="speed-h">展開（時間）</p>
+<p class="speed-h">解凍（時間）</p>
 <ul class="speed x">
   <li class="us"><span>Vault-ZIP</span><span>0.50 秒</span><i style="width:14.8%"></i></li>
   <li><span>Windows 11 標準</span><span>3.36 秒</span><i style="width:100.0%"></i></li>
@@ -162,47 +162,47 @@
 <div class="table-scroll">
 <table class="compare">
   <thead>
-    <tr><th></th><th>Vault-ZIP</th><th>Windows 標準の ZIP 機能</th><th>一般的な圧縮・展開ソフト</th></tr>
+    <tr><th></th><th>Vault-ZIP</th><th>Windows 標準の ZIP 機能</th><th>一般的な圧縮・解凍ソフト</th></tr>
   </thead>
   <tbody>
     <tr><th colspan="4" class="group">暗号化とパスワード</th></tr>
-    <tr><th>パスワード付きの ZIP を作る</th><td data-label="Vault-ZIP" class="yes">AES-256 だけ</td><td data-label="Windows 標準の ZIP 機能" class="no">作れない</td><td data-label="一般的な圧縮・展開ソフト">多くは作れる。古い ZipCrypto 方式が既定のものもある</td></tr>
-    <tr><th>パスワードの記録</th><td data-label="Vault-ZIP" class="yes">暗号化した台帳に自動で記録</td><td data-label="Windows 標準の ZIP 機能" class="no">なし</td><td data-label="一般的な圧縮・展開ソフト">多くはなし（自分で管理）</td></tr>
-    <tr><th>自分で作った ZIP を開く</th><td data-label="Vault-ZIP" class="yes">台帳のパスワードで、入力なしに開く</td><td data-label="Windows 標準の ZIP 機能">毎回入力</td><td data-label="一般的な圧縮・展開ソフト">毎回入力</td></tr>
-    <tr><th>パスワードの表示</th><td data-label="Vault-ZIP" class="yes">本人確認のあとだけ。画面共有に写さない設定あり</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・展開ソフト">ソフトによる</td></tr>
-    <tr><th>コマンドラインでのパスワード</th><td data-label="Vault-ZIP" class="yes">標準入力だけ（ログやプロセス一覧に残らない）</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・展開ソフト">引数で渡す方式のものが多い</td></tr>
+    <tr><th>パスワード付きの ZIP を作る</th><td data-label="Vault-ZIP" class="yes">AES-256 だけ</td><td data-label="Windows 標準の ZIP 機能" class="no">作れない</td><td data-label="一般的な圧縮・解凍ソフト">多くは作れる。古い ZipCrypto 方式が既定のものもある</td></tr>
+    <tr><th>パスワードの記録</th><td data-label="Vault-ZIP" class="yes">暗号化した台帳に自動で記録</td><td data-label="Windows 標準の ZIP 機能" class="no">なし</td><td data-label="一般的な圧縮・解凍ソフト">多くはなし（自分で管理）</td></tr>
+    <tr><th>自分で作った ZIP を開く</th><td data-label="Vault-ZIP" class="yes">台帳のパスワードで、入力なしに開く</td><td data-label="Windows 標準の ZIP 機能">毎回入力</td><td data-label="一般的な圧縮・解凍ソフト">毎回入力</td></tr>
+    <tr><th>パスワードの表示</th><td data-label="Vault-ZIP" class="yes">本人確認のあとだけ。画面共有に写さない設定あり</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・解凍ソフト">ソフトによる</td></tr>
+    <tr><th>コマンドラインでのパスワード</th><td data-label="Vault-ZIP" class="yes">標準入力だけ（ログやプロセス一覧に残らない）</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・解凍ソフト">引数で渡す方式のものが多い</td></tr>
 
     <tr><th colspan="4" class="group">作るとき</th></tr>
-    <tr><th>作った後の確認</th><td data-label="Vault-ZIP" class="yes">全ファイルを読み直して確かめる（既定でオン）</td><td data-label="Windows 標準の ZIP 機能" class="no">なし</td><td data-label="一般的な圧縮・展開ソフト">手動のテスト機能があるものが多い</td></tr>
-    <tr><th>既存のファイル</th><td data-label="Vault-ZIP" class="yes">はじめの設定では上書きしない（(2) を付ける）。設定で選べる</td><td data-label="Windows 標準の ZIP 機能">確認して上書き</td><td data-label="一般的な圧縮・展開ソフト">ソフトによる</td></tr>
+    <tr><th>作った後の確認</th><td data-label="Vault-ZIP" class="yes">全ファイルを読み直して確かめる（既定でオン）</td><td data-label="Windows 標準の ZIP 機能" class="no">なし</td><td data-label="一般的な圧縮・解凍ソフト">手動のテスト機能があるものが多い</td></tr>
+    <tr><th>既存のファイル</th><td data-label="Vault-ZIP" class="yes">はじめの設定では上書きしない（(2) を付ける）。設定で選べる</td><td data-label="Windows 標準の ZIP 機能">確認して上書き</td><td data-label="一般的な圧縮・解凍ソフト">ソフトによる</td></tr>
 
-    <tr><th colspan="4" class="group">展開するとき</th></tr>
-    <tr><th>形式の見分け方</th><td data-label="Vault-ZIP" class="yes">中身で見分ける</td><td data-label="Windows 標準の ZIP 機能">ZIP。新しい Windows 11 では 7z、RAR、tar も（拡張子で判断）</td><td data-label="一般的な圧縮・展開ソフト">多くは拡張子と中身</td></tr>
-    <tr><th>フォルダーの外に書かせる名前</th><td data-label="Vault-ZIP" class="yes">書く前に止める</td><td data-label="Windows 標準の ZIP 機能">（未確認）</td><td data-label="一般的な圧縮・展開ソフト">多くは対策あり。版によって差がある</td></tr>
-    <tr><th>見えない文字で拡張子を偽る名前</th><td data-label="Vault-ZIP" class="yes">置き換えて知らせる</td><td data-label="Windows 標準の ZIP 機能">そのまま</td><td data-label="一般的な圧縮・展開ソフト">ソフトによる</td></tr>
-    <tr><th>ZIP 爆弾</th><td data-label="Vault-ZIP" class="yes">書いた量を自分で数えて止める</td><td data-label="Windows 標準の ZIP 機能">（未確認）</td><td data-label="一般的な圧縮・展開ソフト">ソフトによる</td></tr>
-    <tr><th>古い日本語（Shift_JIS）の名前</th><td data-label="Vault-ZIP" class="yes">自動で見分ける</td><td data-label="Windows 標準の ZIP 機能">日本語の Windows なら読める</td><td data-label="一般的な圧縮・展開ソフト">日本製のソフトは多くが対応</td></tr>
-    <tr><th>Mac の付属ファイル（__MACOSX）</th><td data-label="Vault-ZIP" class="yes">作らない（設定で変更可）</td><td data-label="Windows 標準の ZIP 機能">そのまま出る</td><td data-label="一般的な圧縮・展開ソフト">ソフトによる</td></tr>
+    <tr><th colspan="4" class="group">解凍するとき</th></tr>
+    <tr><th>形式の見分け方</th><td data-label="Vault-ZIP" class="yes">中身で見分ける</td><td data-label="Windows 標準の ZIP 機能">ZIP。新しい Windows 11 では 7z、RAR、tar も（拡張子で判断）</td><td data-label="一般的な圧縮・解凍ソフト">多くは拡張子と中身</td></tr>
+    <tr><th>フォルダーの外に書かせる名前</th><td data-label="Vault-ZIP" class="yes">書く前に止める</td><td data-label="Windows 標準の ZIP 機能">（未確認）</td><td data-label="一般的な圧縮・解凍ソフト">多くは対策あり。版によって差がある</td></tr>
+    <tr><th>見えない文字で拡張子を偽る名前</th><td data-label="Vault-ZIP" class="yes">置き換えて知らせる</td><td data-label="Windows 標準の ZIP 機能">そのまま</td><td data-label="一般的な圧縮・解凍ソフト">ソフトによる</td></tr>
+    <tr><th>ZIP 爆弾</th><td data-label="Vault-ZIP" class="yes">書いた量を自分で数えて止める</td><td data-label="Windows 標準の ZIP 機能">（未確認）</td><td data-label="一般的な圧縮・解凍ソフト">ソフトによる</td></tr>
+    <tr><th>古い日本語（Shift_JIS）の名前</th><td data-label="Vault-ZIP" class="yes">自動で見分ける</td><td data-label="Windows 標準の ZIP 機能">日本語の Windows なら読める</td><td data-label="一般的な圧縮・解凍ソフト">日本製のソフトは多くが対応</td></tr>
+    <tr><th>Mac の付属ファイル（__MACOSX）</th><td data-label="Vault-ZIP" class="yes">作らない（設定で変更可）</td><td data-label="Windows 標準の ZIP 機能">そのまま出る</td><td data-label="一般的な圧縮・解凍ソフト">ソフトによる</td></tr>
 
     <tr><th colspan="4" class="group">作りと通信</th></tr>
-    <tr><th>主な開発言語</th><td data-label="Vault-ZIP" class="yes">Rust（一部の部品は C/C++）</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・展開ソフト">C や C++ のものが多い</td></tr>
-    <tr><th>自動の通信（更新の確認、利用状況の送信）</th><td data-label="Vault-ZIP" class="yes">なし</td><td data-label="Windows 標準の ZIP 機能">OS の一部として更新</td><td data-label="一般的な圧縮・展開ソフト">自動で更新を確認するものが多い</td></tr>
-    <tr><th>広告・利用者の追跡</th><td data-label="Vault-ZIP" class="yes">なし</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・展開ソフト">ソフトによる（無料版に広告が出るものもある）</td></tr>
-    <tr><th>壊れたファイルを大量に与える試験（ファジング）の公開</th><td data-label="Vault-ZIP" class="yes">結果を公開</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・展開ソフト">ソフトによる</td></tr>
-    <tr><th>部品の一覧（SBOM）</th><td data-label="Vault-ZIP" class="yes">同梱</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・展開ソフト">まだ少ない</td></tr>
+    <tr><th>主な開発言語</th><td data-label="Vault-ZIP" class="yes">Rust（一部の部品は C/C++）</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・解凍ソフト">C や C++ のものが多い</td></tr>
+    <tr><th>自動の通信（更新の確認、利用状況の送信）</th><td data-label="Vault-ZIP" class="yes">なし</td><td data-label="Windows 標準の ZIP 機能">OS の一部として更新</td><td data-label="一般的な圧縮・解凍ソフト">自動で更新を確認するものが多い</td></tr>
+    <tr><th>広告・利用者の追跡</th><td data-label="Vault-ZIP" class="yes">なし</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・解凍ソフト">ソフトによる（無料版に広告が出るものもある）</td></tr>
+    <tr><th>壊れたファイルを大量に与える試験（ファジング）の公開</th><td data-label="Vault-ZIP" class="yes">結果を公開</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・解凍ソフト">ソフトによる</td></tr>
+    <tr><th>部品の一覧（SBOM）</th><td data-label="Vault-ZIP" class="yes">同梱</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・解凍ソフト">まだ少ない</td></tr>
 
     <tr><th colspan="4" class="group">組織で使うとき</th></tr>
-    <tr><th>管理者のルール</th><td data-label="Vault-ZIP" class="yes">パスワードなしの禁止、確認の強制など。グループポリシー、Intune</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・展開ソフト">ソフトによる</td></tr>
-    <tr><th>料金</th><td data-label="Vault-ZIP">個人・教育機関は無料。組織は 1 台 1,000 円（買い切り）</td><td data-label="Windows 標準の ZIP 機能">OS に付属</td><td data-label="一般的な圧縮・展開ソフト">無料から有料まで</td></tr>
+    <tr><th>管理者のルール</th><td data-label="Vault-ZIP" class="yes">パスワードなしの禁止、確認の強制など。グループポリシー、Intune</td><td data-label="Windows 標準の ZIP 機能">—</td><td data-label="一般的な圧縮・解凍ソフト">ソフトによる</td></tr>
+    <tr><th>料金</th><td data-label="Vault-ZIP">個人・教育機関は無料。組織は 1 台 1,000 円（買い切り）</td><td data-label="Windows 標準の ZIP 機能">OS に付属</td><td data-label="一般的な圧縮・解凍ソフト">無料から有料まで</td></tr>
   </tbody>
 </table>
 </div>
 
-<p class="note">「一般的な圧縮・展開ソフト」の欄は、よく使われるソフトに多い傾向を書いたもので、ソフトや版によって違います。お使いのソフトの説明をご確認ください。「Windows 標準の ZIP 機能」は Windows 11 のエクスプローラーで、「（未確認）」はまだ試していない項目です。</p>
+<p class="note">「一般的な圧縮・解凍ソフト」の欄は、よく使われるソフトに多い傾向を書いたもので、ソフトや版によって違います。お使いのソフトの説明をご確認ください。「Windows 標準の ZIP 機能」は Windows 11 のエクスプローラーで、「（未確認）」はまだ試していない項目です。</p>
 
 <h2>Vault-ZIP が苦手なこと</h2>
 <ul>
-  <li>RAR や 7z の形式で<b>作る</b>こと（Vault-ZIP が作るのは ZIP だけです。展開はできます）。</li>
+  <li>RAR や 7z の形式で<b>作る</b>こと（Vault-ZIP が作るのは ZIP だけです。解凍はできます）。</li>
   <li>ZIP の中のファイル名まで隠すこと（ZIP の決まりでできません。<a href="/vault-zip/robust.html">安心して使ってもらうための工夫</a>の最後を見てください）。</li>
   <li>Mac と iPhone で使うこと（今は Windows、Linux、Android で使えます）。</li>
 </ul>

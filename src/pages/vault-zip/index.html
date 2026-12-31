@@ -7,7 +7,7 @@
 <!-- get:vault-zip -->
 <p class="also">広告なし。会員登録なし。 <a href="/vault-zip/download.html#files">ほかの OS・ポータブル版</a></p>
 <div class="tell" data-for="windows linux android">
-<p data-for="windows"><b>ご注意：まだコード署名がないため、警告が出ることがありますが問題なく使えます。</b> <a href="/vault-zip/download.html#first-start">進み方と確かめ方</a></p>
+<p data-for="windows"><b>ご注意：まだコード署名がないため、Windows の警告が出ることがあります。</b> <a href="/vault-zip/download.html#first-start">進み方と確かめ方</a></p>
 <p>{{version}} はテスト版です。大切なファイルは、元のファイルのバックアップを取ってからお試しください。問題が見つかったら、<a href="mailto:support@toriinthecat.com">メール</a>でお知らせいただけるとうれしいです。</p>
 </div>
 </div>
@@ -17,7 +17,7 @@
 <h2>忘れても、Vault-ZIP は覚えています</h2>
 <p>作った ZIP のパスワードは、日時・ファイル名・メモと一緒に、暗号化した台帳へ自動で残ります。台帳は、使っているデバイスの中だけに保存します。</p>
 <div class="shots">
-  <figure><img src="/assets/vault-zip/main.webp" alt="Vault-ZIP のメイン画面。左に圧縮、右に展開のボタン" loading="lazy" width="2376" height="770"><figcaption>メイン画面。ファイルを置くだけで始まります</figcaption></figure>
+  <figure><img src="/assets/vault-zip/main.webp" alt="Vault-ZIP のメイン画面。左に圧縮、右に「展開」のボタン" loading="lazy" width="2376" height="770"><figcaption>メイン画面。ファイルを置くだけで始まります</figcaption></figure>
   <figure><img src="/assets/vault-zip/ledger.webp" alt="作った ZIP とパスワードの一覧。パスワードは伏せ字" loading="lazy" width="2376" height="1240"><figcaption>パスワードの台帳</figcaption></figure>
   <figure><img src="/assets/vault-zip/quick.webp" alt="右クリックから圧縮したあとの小さな画面" loading="lazy" width="720" height="432"><figcaption>右クリックから圧縮したときの小さな画面</figcaption></figure>
   <figure><img src="/assets/vault-zip/identify.webp" alt="拡張子が .dat のファイルを、中身から PNG と見分けた結果" loading="lazy"><figcaption>何のファイルか調べた結果</figcaption></figure>
@@ -30,14 +30,15 @@
   <li><span>圧縮</span><b>4.8〜7.0 倍</b><small>の速さ（平均）</small></li>
   <li><span>解凍</span><b>3.4〜7.2 倍</b><small>の速さ（平均）</small></li>
 </ul>
-<p class="speed-h">いろいろなファイル 3,122 個、428 MB の圧縮にかかった時間</p>
+<p class="speed-h">1 組の例：いろいろなファイル 3,122 個、428 MB の圧縮にかかった時間（上の倍率は、全部の組の平均です）</p>
+<p><button type="button" class="race">実際の速さで動かす（約 10 秒）</button></p>
 <ul class="speed x">
-  <li class="us"><span>Vault-ZIP <small>速度優先（既定）</small></span><span>0.82 秒</span><i style="width:8.0%"></i></li>
-  <li class="us"><span>Vault-ZIP <small>標準</small></span><span>1.09 秒</span><i style="width:10.6%"></i></li>
-  <li><span>ソフトA</span><span>6.21 秒</span><i style="width:59.9%"></i></li>
-  <li><span>ソフトC</span><span>6.80 秒</span><i style="width:65.6%"></i></li>
-  <li><span>ソフトB</span><span>7.65 秒</span><i style="width:73.8%"></i></li>
-  <li><span>ソフトD</span><span>10.4 秒</span><i style="width:100.0%"></i></li>
+  <li class="us"><span>Vault-ZIP <small>速度優先（既定）</small></span><span>0.82 秒</span><i style="--s:0.82s;width:8.0%"></i></li>
+  <li class="us"><span>Vault-ZIP <small>標準</small></span><span>1.09 秒</span><i style="--s:1.09s;width:10.6%"></i></li>
+  <li><span>ソフトA</span><span>6.21 秒</span><i style="--s:6.21s;width:59.9%"></i></li>
+  <li><span>ソフトC</span><span>6.80 秒</span><i style="--s:6.80s;width:65.6%"></i></li>
+  <li><span>ソフトB</span><span>7.65 秒</span><i style="--s:7.65s;width:73.8%"></i></li>
+  <li><span>ソフトD</span><span>10.4 秒</span><i style="--s:10.4s;width:100.0%"></i></li>
 </ul>
 <p><b>Windows 11 標準の ZIP 機能とくらべると、圧縮は 10.8&nbsp;倍、解凍は 9.3&nbsp;倍</b>の速さでした（パスワードなしの ZIP、平均）。<a href="/vault-zip/compare.html#windows">くわしい結果&nbsp;→</a></p>
 <p>複数の CPU コアを同時に使い、どの部品をどう組み合わせると速いかを、AI でチューニングしました。AI を使ったのは開発のときだけで、アプリに AI は入っていません。</p>
@@ -74,13 +75,13 @@
 <h3>圧縮する</h3>
 <ul class="features">
   <li><b>パスワード付きの ZIP を作る</b>AES-256（WinZip AES 形式）で暗号化します。7-Zip や Windows 11 のエクスプローラーなど、この形式に対応したソフトで開けます。</li>
-  <li><b>右クリックからすぐに</b>エクスプローラーの右クリックで、圧縮、展開、調べるができます。Windows 11 の新しいメニューにも出ます。</li>
+  <li><b>右クリックからすぐに</b>エクスプローラーの右クリックで、圧縮、解凍、調べるができます。Windows 11 の新しいメニューにも出ます。</li>
   <li><b>PDF にもパスワード</b>PDF に AES-256 のパスワードを付けて、台帳に記録します。</li>
 </ul>
 <h3>解凍する</h3>
 <ul class="features">
-  <li><b>開く前に中身をのぞく</b>ZIP、7z、RAR の中身の一覧を、展開しないで見られます。</li>
-  <li><b>文字化けしにくい</b>古い Windows で作った日本語の名前や、Mac で作った名前も、きれいにそろえて展開します。</li>
+  <li><b>開く前に中身をのぞく</b>ZIP、7z、RAR の中身の一覧を、解凍しないで見られます。</li>
+  <li><b>文字化けしにくい</b>古い Windows で作った日本語の名前や、Mac で作った名前も、きれいにそろえて解凍します。</li>
   <li><b>怪しいファイルから守る</b>フォルダーの外に書き出そうとするファイルや、開くと巨大になるファイルを止めます。見えない文字で拡張子をごまかした名前も、置き換えてお知らせします。</li>
   <li><b>何のファイルか調べる</b>拡張子ではなく中身から、ファイルの種類と、ふつう何のアプリで開くかを教えてくれます。ファイルは開きません。</li>
   <li><b>だまって上書きしません</b>同じ名前のファイルがあれば、はじめの設定では (2) を付けて両方を残します。上書きするかどうかは、設定で選べます。</li>
